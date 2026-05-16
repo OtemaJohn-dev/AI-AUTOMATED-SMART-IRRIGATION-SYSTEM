@@ -1,0 +1,9 @@
+pandas
+streamlit
+torch
+torchvision
+langchain
+langgraph
+pyserial
+Joblib
+langchain-groq

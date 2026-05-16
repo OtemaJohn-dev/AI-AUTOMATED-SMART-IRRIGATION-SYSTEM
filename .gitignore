@@ -1,0 +1,20 @@
+# Environment variables
+testing/.env
+testing/.env.*
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+assistant_decisions.jsonl
+
+# Streamlit secrets
+.streamlit/secrets.toml

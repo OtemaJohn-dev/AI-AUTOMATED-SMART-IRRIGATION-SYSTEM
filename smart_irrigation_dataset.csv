@@ -1,0 +1,5001 @@
+SoilMoisture(%),Temperature(C),Humidity(%),TimeOfDay,IrrigationDecision
+100,32.63,37.37,Midday,No Water
+41,28.52,77.9,Morning,No Water
+53,16.83,82.39,Evening,No Water
+97,39.92,62.12,Evening,No Water
+58,31.28,86.12,Evening,Water
+74,17.25,72.62,Midday,No Water
+88,25.3,22.65,Midday,No Water
+56,23.9,53.89,Midday,No Water
+19,19.63,28.69,Midday,Water
+80,31.16,28.46,Morning,No Water
+60,36.8,81.77,Midday,No Water
+44,22.21,89.04,Midday,No Water
+40,39.6,97.26,Morning,Water
+28,30.68,61.6,Midday,Water
+99,23.28,92.72,Midday,No Water
+53,35.81,45.16,Evening,Water
+20,39.76,39.49,Morning,Water
+60,35.44,22.36,Morning,No Water
+51,37.96,26.82,Evening,Water
+81,15.48,83.59,Midday,No Water
+19,21.02,23.29,Evening,Water
+40,28.12,98.16,Midday,No Water
+60,31.88,97.81,Morning,No Water
+6,34.9,31.9,Evening,Water
+68,38.26,65.72,Midday,No Water
+6,18.68,59.36,Morning,Water
+53,32.91,79.49,Midday,Water
+17,36.45,90.05,Morning,Water
+44,35.25,88.83,Evening,Water
+50,28.39,68.95,Evening,No Water
+2,39.71,99.46,Morning,Water
+34,35.03,31.66,Evening,Water
+54,18.29,92.89,Midday,No Water
+20,34.58,51.62,Midday,Water
+5,32.71,25.49,Morning,Water
+61,18.77,39.67,Midday,No Water
+49,24.47,90.54,Evening,No Water
+42,37.48,83.88,Morning,Water
+30,17.81,63.05,Midday,No Water
+69,36.24,33.03,Evening,No Water
+18,26.22,25.86,Evening,Water
+85,29.64,88.78,Morning,No Water
+33,24.66,70.43,Evening,No Water
+48,25.23,95.78,Midday,No Water
+72,37.83,99.11,Midday,No Water
+91,37.18,73.34,Morning,No Water
+36,27.4,78.06,Morning,No Water
+24,35.5,53.85,Evening,Water
+5,21.81,75.47,Morning,Water
+15,17.05,20.51,Midday,Water
+55,30.46,29.54,Midday,Water
+21,37.57,54.14,Midday,Water
+48,19.83,42.01,Morning,Water
+45,18.18,94.87,Midday,No Water
+6,36.67,37.83,Evening,Water
+55,27.77,28.19,Midday,Water
+14,35.15,24.22,Midday,Water
+50,16.1,66.38,Evening,No Water
+16,31.35,32.22,Morning,Water
+98,19.68,33.64,Midday,No Water
+69,29.58,59.37,Evening,No Water
+99,30.36,21.04,Midday,No Water
+85,28.8,29.75,Midday,No Water
+89,39.88,98.71,Midday,No Water
+85,19.41,84.78,Midday,No Water
+64,38.89,96.55,Morning,No Water
+22,31.63,38.71,Evening,Water
+64,35.03,61.64,Midday,No Water
+5,15.02,71.44,Morning,Water
+8,17.93,38.63,Evening,Water
+62,34.95,52.28,Evening,No Water
+77,24.8,23.08,Evening,No Water
+54,21.58,90.1,Midday,No Water
+99,31.42,89.94,Evening,No Water
+68,38.91,20.11,Evening,No Water
+34,21.72,41.55,Midday,Water
+61,19.01,39.62,Evening,No Water
+40,25.33,76.49,Midday,No Water
+31,16.34,26.09,Morning,Water
+31,15.72,35.89,Morning,Water
+81,33.22,50.45,Morning,No Water
+74,30.09,73.08,Morning,No Water
+27,20.37,76.5,Evening,Water
+18,29.5,54.77,Evening,Water
+17,35.3,83.8,Morning,Water
+55,38.51,68.05,Midday,Water
+82,27.94,76.03,Morning,No Water
+39,15.47,30.76,Midday,Water
+82,37.99,43.18,Evening,No Water
+77,39.32,70.93,Midday,No Water
+18,23.16,39.64,Morning,Water
+26,38.99,69.98,Midday,Water
+23,38.7,34.45,Evening,Water
+74,37.96,52.02,Evening,No Water
+68,19.8,49.12,Evening,No Water
+82,38.85,69.12,Midday,No Water
+22,19.97,79.8,Morning,Water
+86,39.27,72.23,Evening,No Water
+18,34.35,96.63,Evening,Water
+19,15.09,53.17,Midday,Water
+10,29.99,29.08,Midday,Water
+57,36.8,98.06,Morning,Water
+5,15.95,40.45,Evening,Water
+58,37.31,84.52,Morning,Water
+46,28.53,97.03,Morning,No Water
+79,36.39,33.02,Evening,No Water
+89,34.6,62.05,Evening,No Water
+1,31.81,79.06,Midday,Water
+89,24.49,76.96,Evening,No Water
+23,21.43,23.77,Midday,Water
+34,30.83,86.66,Midday,Water
+39,26.88,24.14,Midday,Water
+12,18.96,95.08,Evening,Water
+38,21.95,87.54,Evening,No Water
+70,22.52,94.66,Morning,No Water
+97,35.04,20.82,Midday,No Water
+21,32.79,46.57,Evening,Water
+52,32.74,56.42,Evening,Water
+41,23.69,85.23,Midday,No Water
+51,20.12,83.46,Morning,No Water
+45,35.53,27.41,Morning,Water
+58,30.94,57.63,Midday,Water
+86,39.93,62.7,Morning,No Water
+38,20.98,69.52,Morning,No Water
+16,29.87,74.07,Morning,Water
+95,32.46,78.76,Morning,No Water
+22,22.0,20.06,Morning,Water
+58,27.15,90.75,Midday,No Water
+100,37.89,43.3,Morning,No Water
+50,27.57,94.04,Evening,No Water
+93,20.81,52.65,Morning,No Water
+97,38.64,78.75,Evening,No Water
+58,27.26,56.11,Evening,No Water
+80,36.79,88.2,Morning,No Water
+49,34.52,27.1,Midday,Water
+91,21.03,39.29,Evening,No Water
+81,20.33,37.68,Midday,No Water
+1,22.8,23.78,Midday,Water
+96,35.99,28.11,Midday,No Water
+72,20.96,60.11,Evening,No Water
+76,37.03,80.43,Evening,No Water
+56,24.19,40.25,Midday,Water
+57,23.36,53.24,Midday,No Water
+81,36.67,25.12,Midday,No Water
+66,22.76,77.89,Evening,No Water
+97,19.07,35.37,Evening,No Water
+69,23.43,90.91,Evening,No Water
+72,33.28,21.16,Midday,No Water
+28,20.86,47.34,Morning,Water
+94,37.81,49.38,Evening,No Water
+87,20.54,35.72,Evening,No Water
+18,24.49,47.9,Midday,Water
+73,32.51,94.9,Evening,No Water
+56,39.41,36.2,Midday,Water
+93,18.02,79.82,Morning,No Water
+43,23.04,61.45,Evening,No Water
+25,18.7,43.18,Midday,Water
+38,24.61,35.84,Midday,Water
+23,23.47,23.95,Evening,Water
+42,29.72,63.76,Morning,No Water
+22,34.33,70.4,Morning,Water
+80,34.08,71.89,Morning,No Water
+35,31.8,49.08,Midday,Water
+48,31.75,21.98,Midday,Water
+31,37.61,45.6,Morning,Water
+43,25.37,91.96,Evening,No Water
+50,31.77,84.63,Evening,Water
+92,24.54,24.7,Midday,No Water
+18,36.92,59.44,Midday,Water
+28,16.87,28.42,Midday,Water
+87,25.23,86.65,Morning,No Water
+23,22.41,96.93,Midday,Water
+27,33.21,58.11,Evening,Water
+71,37.44,38.72,Evening,No Water
+50,26.83,69.1,Midday,No Water
+93,20.35,70.36,Morning,No Water
+76,30.81,62.6,Morning,No Water
+73,21.92,90.0,Evening,No Water
+52,16.72,62.19,Evening,No Water
+2,24.91,78.62,Morning,Water
+42,16.33,20.32,Evening,Water
+89,36.52,53.82,Evening,No Water
+95,19.97,66.64,Evening,No Water
+51,15.72,60.91,Midday,No Water
+4,18.83,84.53,Midday,Water
+74,38.12,32.08,Morning,No Water
+18,20.24,79.99,Morning,Water
+97,19.74,52.86,Evening,No Water
+97,28.08,63.74,Morning,No Water
+55,25.35,74.72,Midday,No Water
+9,19.16,22.55,Morning,Water
+91,18.74,66.5,Morning,No Water
+25,39.34,49.38,Evening,Water
+21,20.3,91.4,Evening,Water
+63,31.87,80.72,Midday,No Water
+98,31.26,35.95,Midday,No Water
+15,28.67,94.09,Evening,Water
+56,29.26,38.54,Evening,Water
+49,18.93,64.32,Evening,No Water
+3,36.99,73.86,Evening,Water
+1,35.11,64.41,Morning,Water
+81,31.6,38.33,Morning,No Water
+36,28.35,23.04,Midday,Water
+24,27.23,76.94,Morning,Water
+96,25.94,46.33,Evening,No Water
+51,23.43,51.68,Evening,No Water
+16,15.25,21.72,Midday,Water
+68,33.54,57.38,Midday,No Water
+27,19.65,91.82,Midday,Water
+50,20.97,35.93,Evening,Water
+27,34.49,75.94,Midday,Water
+93,38.61,57.61,Midday,No Water
+100,25.09,94.0,Morning,No Water
+2,20.21,26.22,Midday,Water
+80,28.87,37.88,Morning,No Water
+85,38.3,44.74,Morning,No Water
+76,25.14,50.4,Morning,No Water
+91,29.46,64.65,Evening,No Water
+48,38.32,40.65,Morning,Water
+95,27.34,28.83,Evening,No Water
+100,27.67,21.56,Morning,No Water
+99,23.1,21.11,Morning,No Water
+63,18.89,58.18,Evening,No Water
+85,39.02,62.02,Midday,No Water
+30,27.47,81.92,Evening,No Water
+37,31.79,80.83,Midday,Water
+39,36.71,32.91,Morning,Water
+74,27.79,41.62,Morning,No Water
+75,15.17,61.52,Morning,No Water
+64,25.4,98.13,Midday,No Water
+58,39.23,74.64,Morning,Water
+83,25.42,30.54,Morning,No Water
+16,27.12,39.25,Morning,Water
+50,15.12,56.8,Morning,No Water
+77,32.42,55.51,Evening,No Water
+21,39.06,92.44,Midday,Water
+2,19.17,32.59,Evening,Water
+11,32.77,67.46,Evening,Water
+28,22.35,78.86,Evening,Water
+24,36.06,56.73,Morning,Water
+85,39.2,54.21,Evening,No Water
+52,39.62,46.17,Midday,Water
+56,37.77,75.88,Midday,Water
+41,25.55,33.33,Morning,Water
+83,15.97,59.23,Morning,No Water
+73,32.23,28.6,Midday,No Water
+96,24.66,97.85,Midday,No Water
+67,34.62,68.38,Morning,No Water
+83,28.67,84.09,Morning,No Water
+38,19.45,49.69,Morning,Water
+40,36.76,35.17,Midday,Water
+60,15.83,46.31,Evening,No Water
+94,16.47,97.35,Midday,No Water
+66,39.45,28.4,Midday,No Water
+6,15.81,78.15,Midday,Water
+5,26.46,52.15,Evening,Water
+73,39.99,58.19,Midday,No Water
+35,32.23,92.54,Morning,Water
+38,30.95,29.37,Evening,Water
+53,24.86,55.37,Midday,No Water
+76,36.2,62.07,Morning,No Water
+64,19.9,87.61,Evening,No Water
+44,34.16,50.27,Evening,Water
+47,29.78,83.64,Evening,No Water
+57,29.73,57.59,Morning,No Water
+8,30.72,88.22,Morning,Water
+21,19.08,56.77,Midday,Water
+30,29.03,26.61,Evening,Water
+69,37.35,37.76,Midday,No Water
+10,30.39,35.88,Midday,Water
+79,39.21,80.65,Morning,No Water
+15,16.06,46.62,Morning,Water
+54,31.16,91.11,Morning,Water
+38,28.12,26.61,Evening,Water
+93,37.7,21.76,Midday,No Water
+31,22.08,48.47,Morning,Water
+4,30.26,75.63,Morning,Water
+79,28.33,31.43,Morning,No Water
+77,31.98,24.69,Evening,No Water
+88,16.19,92.63,Evening,No Water
+78,24.84,78.2,Morning,No Water
+61,22.53,26.69,Midday,No Water
+30,29.22,40.9,Midday,Water
+75,28.37,26.02,Morning,No Water
+96,30.63,38.63,Morning,No Water
+56,32.82,85.61,Evening,Water
+50,28.48,82.34,Midday,No Water
+94,15.65,21.04,Evening,No Water
+90,24.32,35.45,Midday,No Water
+95,34.23,25.13,Morning,No Water
+61,21.93,48.65,Morning,No Water
+37,20.53,75.1,Midday,No Water
+22,21.47,20.42,Midday,Water
+29,16.06,22.27,Morning,Water
+47,20.01,52.28,Evening,No Water
+5,34.52,92.12,Evening,Water
+38,20.42,85.14,Midday,No Water
+22,35.43,85.66,Midday,Water
+21,24.28,68.01,Evening,Water
+96,33.69,57.81,Evening,No Water
+51,25.63,21.2,Morning,Water
+63,17.13,52.28,Morning,No Water
+31,24.05,22.27,Morning,Water
+30,36.39,78.71,Morning,Water
+54,18.14,26.67,Morning,Water
+74,28.25,51.27,Midday,No Water
+22,37.72,22.17,Morning,Water
+9,22.02,80.33,Evening,Water
+44,18.42,36.91,Morning,Water
+19,26.91,29.03,Evening,Water
+39,33.79,87.11,Midday,Water
+21,38.55,65.37,Midday,Water
+58,37.94,24.46,Midday,Water
+48,27.41,39.44,Morning,Water
+12,36.98,91.77,Midday,Water
+58,35.39,79.06,Evening,Water
+63,33.15,39.24,Morning,No Water
+60,28.06,77.38,Midday,No Water
+38,33.94,25.43,Morning,Water
+81,37.34,75.69,Morning,No Water
+44,16.18,58.53,Evening,No Water
+61,30.93,78.81,Midday,No Water
+95,19.44,74.8,Midday,No Water
+33,26.9,24.9,Morning,Water
+61,20.96,39.98,Midday,No Water
+87,28.59,43.68,Midday,No Water
+17,18.99,74.57,Midday,Water
+27,28.99,33.0,Midday,Water
+93,20.27,71.4,Morning,No Water
+36,31.71,72.02,Morning,Water
+99,24.54,96.87,Evening,No Water
+74,27.47,65.9,Evening,No Water
+2,39.04,88.06,Evening,Water
+25,15.12,83.01,Evening,Water
+98,17.14,85.82,Evening,No Water
+40,36.1,79.34,Midday,Water
+47,29.66,83.16,Evening,No Water
+67,23.3,69.74,Morning,No Water
+77,18.74,74.46,Morning,No Water
+58,31.8,32.86,Morning,Water
+17,15.43,97.89,Evening,Water
+29,38.42,25.56,Midday,Water
+14,16.73,77.76,Evening,Water
+26,23.25,48.75,Morning,Water
+36,32.73,85.72,Midday,Water
+32,38.74,39.56,Evening,Water
+24,31.69,66.17,Morning,Water
+22,35.19,42.93,Morning,Water
+28,22.99,30.24,Morning,Water
+38,17.35,23.35,Morning,Water
+29,25.91,21.91,Morning,Water
+15,38.62,30.28,Evening,Water
+2,35.9,92.75,Morning,Water
+100,20.89,38.14,Morning,No Water
+2,33.75,42.44,Morning,Water
+86,24.66,64.67,Midday,No Water
+91,15.12,70.46,Morning,No Water
+89,32.39,34.61,Morning,No Water
+81,30.54,92.09,Evening,No Water
+91,31.22,36.31,Midday,No Water
+43,22.65,43.88,Evening,Water
+62,38.73,94.15,Evening,No Water
+33,39.49,46.48,Midday,Water
+82,38.7,88.61,Morning,No Water
+47,22.62,61.66,Midday,No Water
+33,21.44,63.39,Midday,No Water
+2,16.2,53.82,Evening,Water
+75,33.36,26.83,Midday,No Water
+58,33.73,38.91,Midday,Water
+30,35.36,40.66,Morning,Water
+81,37.6,44.68,Evening,No Water
+65,37.07,76.59,Midday,No Water
+23,16.77,59.87,Evening,Water
+92,29.61,25.18,Evening,No Water
+29,24.53,87.34,Midday,Water
+70,38.95,91.97,Midday,No Water
+37,19.33,98.61,Evening,No Water
+1,36.19,36.64,Midday,Water
+14,36.53,92.06,Midday,Water
+3,29.03,55.17,Evening,Water
+25,24.98,57.93,Evening,Water
+79,16.81,94.3,Midday,No Water
+91,36.7,65.6,Morning,No Water
+16,20.57,68.67,Midday,Water
+1,31.16,24.21,Morning,Water
+24,25.19,69.86,Morning,Water
+84,35.18,77.25,Morning,No Water
+29,19.83,67.32,Evening,Water
+6,36.05,71.7,Morning,Water
+47,19.54,20.22,Morning,Water
+57,37.52,38.77,Morning,Water
+70,18.07,48.32,Evening,No Water
+24,34.38,77.74,Evening,Water
+49,21.05,69.66,Midday,No Water
+0,35.59,21.39,Evening,Water
+46,38.67,40.63,Evening,Water
+27,18.14,75.46,Morning,Water
+100,28.31,52.48,Midday,No Water
+82,16.88,52.17,Midday,No Water
+12,19.59,66.8,Morning,Water
+42,33.75,26.34,Midday,Water
+75,34.99,34.42,Morning,No Water
+15,29.48,63.95,Midday,Water
+21,25.79,54.0,Midday,Water
+16,24.31,62.19,Midday,Water
+90,25.29,73.21,Evening,No Water
+64,20.91,44.23,Morning,No Water
+92,37.09,78.33,Evening,No Water
+36,17.17,40.36,Midday,Water
+80,26.83,33.49,Morning,No Water
+40,28.98,71.54,Midday,No Water
+10,16.18,35.14,Evening,Water
+82,32.96,89.64,Morning,No Water
+82,20.45,21.33,Morning,No Water
+39,33.8,28.21,Midday,Water
+35,33.95,35.03,Midday,Water
+96,33.26,30.45,Morning,No Water
+88,18.17,28.9,Midday,No Water
+60,35.79,81.11,Morning,No Water
+38,32.38,77.18,Evening,Water
+76,17.97,63.26,Morning,No Water
+96,34.72,58.73,Evening,No Water
+56,20.63,45.25,Evening,Water
+87,26.57,45.56,Morning,No Water
+99,22.36,98.61,Evening,No Water
+31,21.97,92.77,Midday,No Water
+61,24.58,24.73,Midday,No Water
+2,33.16,33.39,Evening,Water
+37,20.89,50.44,Evening,No Water
+92,15.22,46.32,Midday,No Water
+40,28.04,71.09,Morning,No Water
+42,34.8,38.27,Morning,Water
+92,34.42,25.14,Midday,No Water
+14,38.55,66.35,Evening,Water
+50,30.88,61.87,Midday,Water
+80,16.78,23.76,Midday,No Water
+70,34.72,86.63,Evening,No Water
+89,16.62,42.21,Evening,No Water
+94,28.51,87.67,Midday,No Water
+70,33.3,64.33,Midday,No Water
+96,39.72,59.82,Morning,No Water
+3,22.45,36.66,Midday,Water
+77,35.59,56.87,Evening,No Water
+10,18.89,44.41,Morning,Water
+45,22.29,94.64,Evening,No Water
+25,19.02,56.06,Midday,Water
+41,31.63,88.07,Morning,Water
+83,15.63,68.7,Evening,No Water
+10,28.0,29.11,Midday,Water
+87,35.93,90.13,Morning,No Water
+89,29.92,45.91,Morning,No Water
+44,32.59,60.06,Evening,Water
+85,23.07,76.45,Midday,No Water
+85,25.36,59.02,Evening,No Water
+23,23.01,68.21,Evening,Water
+44,28.34,29.03,Midday,Water
+31,29.39,53.97,Midday,No Water
+12,22.75,75.0,Evening,Water
+93,37.59,30.49,Midday,No Water
+67,24.02,36.1,Midday,No Water
+68,29.77,31.28,Morning,No Water
+83,16.05,64.28,Morning,No Water
+40,39.93,31.79,Midday,Water
+17,36.38,42.81,Midday,Water
+32,25.22,76.67,Morning,No Water
+45,36.18,87.82,Midday,Water
+90,19.66,72.71,Evening,No Water
+43,35.06,58.15,Morning,Water
+40,26.52,31.67,Evening,Water
+3,25.26,79.63,Midday,Water
+75,17.69,67.27,Morning,No Water
+93,31.58,42.95,Morning,No Water
+31,32.98,65.59,Morning,Water
+5,36.49,90.76,Morning,Water
+68,34.68,38.92,Midday,No Water
+59,29.2,66.38,Morning,No Water
+98,28.81,72.49,Morning,No Water
+21,30.42,55.13,Morning,Water
+73,17.55,59.54,Midday,No Water
+32,21.34,71.1,Evening,No Water
+11,21.33,27.78,Evening,Water
+98,17.77,39.02,Evening,No Water
+12,34.7,76.86,Evening,Water
+21,18.26,36.02,Midday,Water
+77,37.94,81.01,Evening,No Water
+62,36.27,97.5,Morning,No Water
+62,17.25,76.93,Midday,No Water
+66,16.36,45.83,Midday,No Water
+60,33.74,88.53,Evening,No Water
+93,30.1,45.86,Morning,No Water
+54,32.47,94.61,Morning,Water
+47,24.34,24.66,Morning,Water
+32,36.67,97.61,Evening,Water
+48,19.54,75.97,Midday,No Water
+13,17.14,57.09,Midday,Water
+57,39.74,60.31,Evening,Water
+74,21.82,99.33,Midday,No Water
+59,15.75,68.81,Midday,No Water
+81,39.75,99.17,Midday,No Water
+53,29.5,75.5,Evening,No Water
+11,18.24,71.32,Midday,Water
+20,30.39,32.17,Evening,Water
+34,22.54,45.7,Morning,Water
+68,34.64,30.29,Midday,No Water
+34,30.11,91.56,Morning,Water
+82,18.4,91.93,Midday,No Water
+15,30.93,84.79,Midday,Water
+38,23.52,75.55,Midday,No Water
+33,39.19,69.67,Evening,Water
+51,26.7,66.21,Midday,No Water
+60,28.12,49.19,Morning,No Water
+45,36.05,36.56,Morning,Water
+96,35.53,62.68,Morning,No Water
+48,36.1,89.73,Morning,Water
+16,16.4,20.4,Evening,Water
+4,33.65,57.99,Midday,Water
+67,26.44,28.2,Evening,No Water
+11,32.47,68.16,Evening,Water
+32,25.46,54.37,Midday,No Water
+69,19.5,39.25,Evening,No Water
+40,27.28,89.13,Morning,No Water
+94,26.11,85.38,Morning,No Water
+6,24.48,64.98,Midday,Water
+22,25.17,50.67,Midday,Water
+18,22.04,51.07,Midday,Water
+10,20.57,97.76,Midday,Water
+39,25.45,30.81,Morning,Water
+65,29.85,57.82,Midday,No Water
+97,35.89,34.8,Evening,No Water
+38,29.94,41.27,Morning,Water
+55,36.08,70.72,Morning,Water
+5,31.71,56.16,Midday,Water
+47,21.47,66.34,Morning,No Water
+43,25.73,30.64,Evening,Water
+15,34.81,62.81,Morning,Water
+71,32.57,28.68,Midday,No Water
+40,20.7,70.81,Evening,No Water
+12,28.34,93.83,Morning,Water
+32,30.4,29.74,Evening,Water
+17,26.42,73.23,Evening,Water
+25,32.54,50.06,Evening,Water
+26,17.63,65.52,Morning,Water
+48,15.2,26.25,Morning,Water
+79,30.57,80.54,Midday,No Water
+33,33.92,78.1,Midday,Water
+6,22.09,20.44,Morning,Water
+80,37.09,39.95,Midday,No Water
+51,32.47,24.88,Evening,Water
+95,34.38,49.2,Evening,No Water
+63,32.94,71.58,Midday,No Water
+3,17.58,87.58,Midday,Water
+70,37.45,72.76,Midday,No Water
+54,23.87,98.16,Midday,No Water
+25,24.92,28.87,Morning,Water
+34,38.73,90.02,Evening,Water
+21,20.96,83.82,Midday,Water
+27,15.95,58.23,Midday,Water
+76,32.52,79.97,Morning,No Water
+63,29.27,54.15,Morning,No Water
+25,34.23,27.54,Evening,Water
+92,21.7,50.55,Morning,No Water
+82,34.42,34.05,Midday,No Water
+46,27.82,91.58,Midday,No Water
+7,21.53,40.92,Morning,Water
+60,31.58,47.44,Midday,No Water
+38,26.86,57.62,Morning,No Water
+57,22.24,73.29,Midday,No Water
+4,24.46,20.96,Morning,Water
+90,34.98,84.79,Evening,No Water
+50,34.55,48.8,Midday,Water
+37,38.47,64.73,Midday,Water
+25,29.17,79.68,Evening,Water
+8,20.97,27.2,Morning,Water
+25,17.48,52.34,Evening,Water
+1,17.4,26.0,Morning,Water
+73,33.28,56.95,Evening,No Water
+52,18.37,80.38,Evening,No Water
+93,26.83,93.74,Midday,No Water
+50,32.08,35.64,Evening,Water
+95,36.81,95.51,Midday,No Water
+47,29.29,53.79,Evening,No Water
+52,17.78,55.31,Morning,No Water
+9,38.8,81.96,Midday,Water
+29,29.22,48.34,Morning,Water
+48,39.98,89.47,Morning,Water
+3,34.99,84.41,Midday,Water
+8,36.28,47.14,Morning,Water
+85,32.75,62.38,Morning,No Water
+26,37.88,44.71,Evening,Water
+60,25.19,84.56,Morning,No Water
+70,32.3,62.27,Midday,No Water
+27,37.82,74.95,Midday,Water
+20,23.09,45.17,Midday,Water
+22,17.44,33.96,Morning,Water
+3,27.39,36.87,Midday,Water
+40,33.07,34.88,Morning,Water
+47,25.11,83.61,Evening,No Water
+92,38.7,39.31,Midday,No Water
+67,17.25,29.47,Evening,No Water
+93,26.98,90.88,Evening,No Water
+45,36.43,40.07,Evening,Water
+66,29.21,68.02,Midday,No Water
+86,26.75,95.32,Morning,No Water
+91,15.29,82.63,Evening,No Water
+62,38.89,33.5,Evening,No Water
+36,31.4,70.78,Morning,Water
+44,33.66,51.65,Midday,Water
+54,27.36,68.08,Evening,No Water
+71,29.64,67.37,Morning,No Water
+8,33.06,32.73,Morning,Water
+7,35.48,69.07,Morning,Water
+93,27.91,55.86,Evening,No Water
+95,18.43,25.41,Evening,No Water
+14,17.98,29.29,Midday,Water
+89,27.72,35.6,Evening,No Water
+83,36.05,69.7,Morning,No Water
+80,38.45,24.31,Evening,No Water
+16,35.48,94.75,Midday,Water
+83,33.83,20.15,Morning,No Water
+23,22.03,42.16,Evening,Water
+47,38.64,85.71,Evening,Water
+76,38.86,99.94,Morning,No Water
+21,37.41,94.88,Morning,Water
+51,15.61,69.27,Morning,No Water
+78,24.05,24.93,Evening,No Water
+6,35.06,81.12,Morning,Water
+50,15.17,55.31,Midday,No Water
+2,24.03,88.93,Morning,Water
+42,20.26,61.67,Midday,No Water
+58,25.89,67.07,Midday,No Water
+17,26.57,44.37,Morning,Water
+85,24.29,70.97,Midday,No Water
+59,37.53,73.25,Midday,Water
+62,18.82,91.18,Morning,No Water
+57,23.93,92.67,Morning,No Water
+4,21.31,54.44,Evening,Water
+2,25.98,71.13,Midday,Water
+50,26.45,59.11,Morning,No Water
+12,34.27,61.27,Morning,Water
+74,32.45,54.59,Midday,No Water
+68,34.75,41.68,Morning,No Water
+39,39.08,72.18,Midday,Water
+68,21.65,87.23,Midday,No Water
+67,21.75,47.91,Evening,No Water
+12,37.73,78.88,Midday,Water
+80,38.04,58.33,Midday,No Water
+92,26.91,90.67,Evening,No Water
+0,15.73,94.14,Evening,Water
+28,20.72,45.71,Midday,Water
+91,16.12,66.28,Morning,No Water
+62,21.36,58.31,Evening,No Water
+54,36.99,81.32,Morning,Water
+57,17.85,49.01,Morning,Water
+6,28.36,45.25,Evening,Water
+72,33.85,64.02,Morning,No Water
+35,15.69,41.64,Midday,Water
+37,16.38,49.01,Morning,Water
+80,39.44,73.53,Midday,No Water
+37,21.46,25.35,Evening,Water
+0,17.0,57.18,Morning,Water
+79,36.58,69.43,Midday,No Water
+51,19.41,49.03,Midday,Water
+68,21.6,67.17,Evening,No Water
+79,37.33,51.25,Morning,No Water
+11,33.35,49.32,Midday,Water
+78,26.23,50.02,Evening,No Water
+83,32.49,58.28,Evening,No Water
+13,24.55,69.28,Midday,Water
+44,22.31,96.33,Evening,No Water
+3,34.26,31.36,Midday,Water
+12,23.94,94.79,Morning,Water
+65,34.95,25.79,Midday,No Water
+4,23.16,63.96,Morning,Water
+57,27.69,57.17,Midday,No Water
+40,15.54,91.66,Midday,No Water
+80,15.58,99.02,Evening,No Water
+87,31.2,36.68,Morning,No Water
+64,28.65,46.71,Evening,No Water
+90,28.17,85.97,Morning,No Water
+27,27.25,77.36,Midday,Water
+74,22.3,60.63,Evening,No Water
+51,39.03,91.07,Evening,Water
+22,18.47,30.26,Evening,Water
+5,27.23,25.61,Midday,Water
+75,28.67,77.7,Evening,No Water
+75,22.11,45.43,Midday,No Water
+100,32.93,84.97,Midday,No Water
+24,27.37,81.15,Midday,Water
+11,33.94,48.75,Midday,Water
+54,27.82,52.89,Midday,No Water
+42,34.54,68.8,Morning,Water
+85,20.24,23.74,Midday,No Water
+13,19.19,97.69,Evening,Water
+14,28.42,74.89,Midday,Water
+47,17.84,35.41,Morning,Water
+76,29.07,87.74,Morning,No Water
+96,22.2,56.5,Evening,No Water
+3,28.49,21.42,Evening,Water
+63,20.28,25.0,Evening,No Water
+83,19.26,40.97,Morning,No Water
+88,32.57,81.96,Midday,No Water
+89,24.99,49.79,Midday,No Water
+59,19.23,97.47,Evening,No Water
+86,16.08,77.41,Morning,No Water
+8,26.07,71.12,Evening,Water
+3,16.93,41.14,Midday,Water
+32,15.34,53.76,Evening,No Water
+11,29.24,98.89,Midday,Water
+35,15.63,56.74,Morning,No Water
+10,35.91,58.2,Midday,Water
+33,35.72,59.95,Evening,Water
+36,29.53,73.8,Midday,No Water
+79,37.77,73.2,Morning,No Water
+4,29.92,56.48,Midday,Water
+99,26.1,49.79,Midday,No Water
+48,32.98,96.72,Midday,Water
+7,29.6,62.05,Midday,Water
+4,23.93,87.27,Morning,Water
+75,15.2,20.84,Midday,No Water
+9,30.51,60.96,Morning,Water
+99,33.82,50.57,Midday,No Water
+10,31.98,32.23,Midday,Water
+96,16.96,43.8,Evening,No Water
+43,16.44,75.26,Midday,No Water
+76,24.87,35.55,Evening,No Water
+3,28.41,83.17,Midday,Water
+95,27.07,68.33,Midday,No Water
+31,38.9,22.22,Morning,Water
+35,28.16,48.97,Midday,Water
+26,19.51,21.61,Evening,Water
+84,25.86,40.55,Morning,No Water
+34,19.76,61.87,Midday,No Water
+83,36.71,47.81,Evening,No Water
+90,25.93,54.31,Morning,No Water
+51,37.58,60.32,Evening,Water
+33,16.93,84.59,Midday,No Water
+89,30.97,57.15,Evening,No Water
+13,36.36,86.49,Midday,Water
+7,35.22,34.57,Morning,Water
+91,24.25,74.18,Midday,No Water
+63,30.8,58.83,Evening,No Water
+8,39.84,31.98,Evening,Water
+65,37.53,20.6,Evening,No Water
+53,16.05,77.06,Evening,No Water
+21,30.3,55.18,Midday,Water
+86,37.99,83.87,Morning,No Water
+48,15.78,46.29,Morning,Water
+0,16.36,92.8,Morning,Water
+58,22.69,86.38,Evening,No Water
+69,23.14,58.43,Morning,No Water
+52,17.32,37.19,Evening,Water
+41,19.97,73.75,Morning,No Water
+1,34.82,69.9,Morning,Water
+49,38.32,50.6,Evening,Water
+52,15.24,63.18,Morning,No Water
+12,20.74,28.01,Evening,Water
+0,36.64,30.24,Midday,Water
+13,23.05,96.36,Evening,Water
+2,38.97,66.09,Morning,Water
+29,37.75,53.09,Morning,Water
+10,25.36,46.54,Midday,Water
+5,27.07,66.36,Morning,Water
+92,38.84,56.85,Morning,No Water
+21,23.28,57.46,Morning,Water
+48,20.22,39.07,Evening,Water
+42,31.23,59.2,Evening,Water
+51,30.65,99.01,Morning,Water
+39,26.35,79.42,Morning,No Water
+27,37.51,40.35,Morning,Water
+66,28.26,72.77,Midday,No Water
+0,32.65,95.99,Morning,Water
+4,27.16,38.18,Midday,Water
+18,17.44,64.35,Morning,Water
+33,33.94,44.42,Evening,Water
+32,16.12,88.19,Morning,No Water
+1,36.52,63.05,Morning,Water
+97,26.14,87.8,Evening,No Water
+71,33.79,94.56,Evening,No Water
+42,23.3,21.03,Morning,Water
+55,34.56,66.41,Morning,Water
+36,16.1,85.44,Morning,No Water
+78,33.48,59.27,Morning,No Water
+41,24.89,49.32,Midday,Water
+57,24.02,43.38,Morning,Water
+65,35.9,64.78,Evening,No Water
+6,24.16,86.31,Midday,Water
+18,34.97,40.27,Evening,Water
+41,34.42,60.49,Midday,Water
+38,34.95,32.58,Morning,Water
+33,27.5,94.25,Evening,No Water
+57,35.68,75.81,Midday,Water
+86,31.84,69.8,Morning,No Water
+36,21.69,91.2,Midday,No Water
+75,26.26,71.99,Evening,No Water
+40,25.79,42.77,Midday,Water
+37,19.97,81.96,Evening,No Water
+88,20.63,66.66,Evening,No Water
+39,34.07,94.99,Morning,Water
+15,20.63,37.85,Midday,Water
+9,27.57,48.5,Morning,Water
+19,24.96,98.03,Midday,Water
+27,25.87,90.61,Evening,Water
+98,24.01,66.2,Evening,No Water
+25,19.15,98.19,Morning,Water
+12,35.15,43.38,Midday,Water
+91,19.38,29.53,Evening,No Water
+19,23.16,80.55,Evening,Water
+20,26.71,79.38,Midday,Water
+69,19.71,77.46,Evening,No Water
+55,18.14,78.15,Evening,No Water
+57,16.27,32.29,Midday,Water
+75,33.63,29.87,Midday,No Water
+36,19.59,35.16,Evening,Water
+47,25.91,97.65,Morning,No Water
+65,36.29,66.96,Midday,No Water
+33,25.15,67.41,Evening,No Water
+52,28.19,97.91,Evening,No Water
+55,35.02,27.37,Evening,Water
+38,28.67,27.02,Morning,Water
+11,39.09,98.45,Evening,Water
+96,35.35,37.9,Evening,No Water
+5,16.7,43.74,Midday,Water
+22,30.65,68.21,Midday,Water
+47,29.95,33.74,Evening,Water
+25,34.84,54.87,Midday,Water
+13,17.4,34.13,Morning,Water
+37,17.1,33.29,Morning,Water
+28,35.29,80.98,Midday,Water
+18,16.19,54.35,Midday,Water
+39,36.08,21.78,Evening,Water
+68,23.42,64.75,Midday,No Water
+77,26.83,57.02,Midday,No Water
+7,28.18,85.67,Midday,Water
+53,19.01,23.51,Midday,Water
+96,31.59,55.59,Morning,No Water
+61,22.03,98.85,Morning,No Water
+33,33.94,88.03,Evening,Water
+75,17.96,55.61,Evening,No Water
+28,34.05,82.41,Evening,Water
+36,37.96,67.59,Midday,Water
+24,27.85,80.32,Morning,Water
+45,21.13,98.19,Morning,No Water
+50,37.15,31.62,Midday,Water
+60,34.92,98.22,Morning,No Water
+27,36.66,70.23,Morning,Water
+28,34.23,63.25,Morning,Water
+58,18.92,72.59,Morning,No Water
+70,28.8,30.64,Midday,No Water
+26,17.66,38.37,Midday,Water
+51,29.87,40.93,Evening,Water
+62,20.49,44.61,Midday,No Water
+87,28.41,69.88,Morning,No Water
+55,27.22,81.36,Midday,No Water
+44,31.07,84.71,Morning,Water
+86,30.12,99.2,Evening,No Water
+80,39.97,56.39,Evening,No Water
+1,39.37,29.85,Midday,Water
+46,32.67,76.65,Morning,Water
+61,15.88,50.09,Midday,No Water
+2,33.26,97.47,Morning,Water
+77,33.16,49.01,Morning,No Water
+29,38.71,98.68,Evening,Water
+22,37.83,35.16,Midday,Water
+24,33.28,43.13,Midday,Water
+15,23.37,57.51,Evening,Water
+45,32.45,24.45,Morning,Water
+79,26.55,65.6,Morning,No Water
+30,36.93,73.37,Midday,Water
+3,37.19,25.41,Morning,Water
+94,29.0,33.84,Evening,No Water
+68,36.1,66.66,Midday,No Water
+100,27.47,43.3,Midday,No Water
+16,24.84,87.12,Evening,Water
+98,18.05,76.38,Morning,No Water
+24,27.76,91.58,Evening,Water
+1,23.94,93.23,Evening,Water
+45,38.56,96.13,Evening,Water
+11,24.33,89.98,Morning,Water
+43,31.86,52.76,Evening,Water
+46,27.44,73.41,Morning,No Water
+68,29.0,30.45,Evening,No Water
+2,29.02,50.0,Evening,Water
+35,31.99,58.53,Midday,Water
+73,27.36,98.59,Midday,No Water
+39,28.68,57.4,Midday,No Water
+80,31.44,25.42,Morning,No Water
+13,21.7,64.92,Morning,Water
+50,21.68,51.15,Morning,No Water
+23,32.49,50.87,Midday,Water
+64,19.74,31.31,Morning,No Water
+93,32.73,96.02,Morning,No Water
+56,26.5,44.21,Evening,Water
+25,30.31,28.88,Morning,Water
+78,35.97,59.28,Morning,No Water
+40,16.64,50.46,Midday,No Water
+77,33.18,30.67,Morning,No Water
+99,39.47,20.79,Midday,No Water
+42,29.19,67.25,Midday,No Water
+18,23.3,37.55,Evening,Water
+20,31.68,58.17,Evening,Water
+66,15.91,74.74,Midday,No Water
+87,37.61,60.16,Evening,No Water
+9,35.74,95.6,Morning,Water
+12,21.59,55.79,Midday,Water
+71,23.87,82.65,Evening,No Water
+85,37.03,91.11,Morning,No Water
+12,39.56,73.35,Midday,Water
+36,20.3,97.71,Evening,No Water
+26,33.02,35.93,Midday,Water
+68,22.09,77.35,Evening,No Water
+56,34.74,62.15,Midday,Water
+9,32.99,85.16,Evening,Water
+97,37.61,44.39,Morning,No Water
+19,24.11,50.93,Midday,Water
+93,32.85,99.58,Evening,No Water
+44,36.44,60.54,Midday,Water
+32,20.76,44.82,Evening,Water
+50,29.84,95.03,Midday,No Water
+10,28.89,54.43,Midday,Water
+69,28.5,69.98,Evening,No Water
+83,35.67,22.02,Midday,No Water
+52,21.41,60.59,Morning,No Water
+74,33.39,66.15,Midday,No Water
+34,27.82,97.06,Morning,No Water
+88,38.23,82.67,Evening,No Water
+85,32.97,68.03,Morning,No Water
+92,27.44,74.0,Morning,No Water
+51,16.03,46.87,Midday,Water
+45,28.5,66.75,Midday,No Water
+84,16.21,66.61,Evening,No Water
+22,16.52,57.43,Morning,Water
+4,33.86,49.04,Midday,Water
+30,22.04,41.47,Midday,Water
+63,18.92,66.26,Evening,No Water
+23,27.72,38.35,Morning,Water
+14,27.95,93.56,Morning,Water
+33,23.3,57.35,Evening,No Water
+88,27.06,51.24,Morning,No Water
+83,29.93,82.23,Midday,No Water
+8,28.74,50.12,Midday,Water
+26,27.48,80.3,Evening,Water
+23,36.61,34.98,Morning,Water
+81,39.61,49.86,Morning,No Water
+72,15.94,88.25,Evening,No Water
+74,30.85,91.86,Evening,No Water
+68,29.6,22.25,Midday,No Water
+94,39.45,74.13,Morning,No Water
+33,23.04,93.64,Midday,No Water
+25,25.84,98.85,Evening,Water
+20,22.32,60.66,Morning,Water
+99,37.38,48.76,Morning,No Water
+62,22.65,57.48,Midday,No Water
+4,32.92,75.46,Midday,Water
+65,20.84,63.44,Evening,No Water
+66,28.45,64.61,Midday,No Water
+28,32.96,63.7,Midday,Water
+12,19.94,75.07,Evening,Water
+15,31.3,95.54,Morning,Water
+35,35.47,57.43,Midday,Water
+56,34.39,55.12,Evening,Water
+63,38.99,21.93,Morning,No Water
+84,24.4,44.34,Midday,No Water
+1,38.22,63.67,Midday,Water
+9,15.28,67.67,Morning,Water
+38,30.99,92.43,Morning,Water
+3,28.13,46.33,Morning,Water
+80,24.58,63.49,Evening,No Water
+77,38.96,78.39,Midday,No Water
+61,36.58,23.4,Morning,No Water
+88,24.78,62.79,Evening,No Water
+59,35.77,71.04,Midday,Water
+83,15.13,92.41,Evening,No Water
+0,24.32,91.37,Evening,Water
+23,16.63,54.74,Morning,Water
+72,37.24,60.93,Evening,No Water
+28,30.37,96.01,Morning,Water
+66,18.33,66.67,Midday,No Water
+57,15.88,58.68,Morning,No Water
+63,28.94,87.64,Evening,No Water
+15,22.2,49.1,Morning,Water
+27,15.77,69.63,Evening,Water
+29,35.29,89.1,Morning,Water
+32,26.36,61.72,Midday,No Water
+17,27.47,86.98,Midday,Water
+63,28.68,62.66,Evening,No Water
+8,26.93,69.1,Midday,Water
+0,27.02,48.16,Morning,Water
+63,21.84,24.66,Morning,No Water
+85,34.67,50.47,Midday,No Water
+25,33.37,38.29,Morning,Water
+75,34.82,74.87,Midday,No Water
+23,24.15,36.78,Morning,Water
+30,30.9,65.46,Midday,Water
+56,27.86,32.31,Morning,Water
+23,24.44,55.0,Evening,Water
+86,19.84,57.7,Evening,No Water
+45,36.64,89.04,Evening,Water
+56,26.44,85.24,Morning,No Water
+85,20.85,53.28,Evening,No Water
+71,23.28,68.12,Midday,No Water
+75,30.89,43.33,Evening,No Water
+88,32.96,77.78,Morning,No Water
+61,17.88,68.13,Morning,No Water
+16,23.96,94.35,Midday,Water
+83,39.79,48.32,Evening,No Water
+56,31.93,89.65,Midday,Water
+78,20.73,68.46,Midday,No Water
+61,38.44,37.0,Evening,No Water
+44,33.8,99.91,Morning,Water
+93,32.58,92.49,Midday,No Water
+17,32.79,69.22,Evening,Water
+89,30.53,30.35,Morning,No Water
+77,39.36,59.27,Midday,No Water
+42,17.36,53.05,Midday,No Water
+20,18.22,93.28,Midday,Water
+53,37.59,95.3,Morning,Water
+40,15.17,62.3,Midday,No Water
+7,20.46,74.69,Evening,Water
+17,30.17,69.1,Morning,Water
+50,33.38,38.2,Midday,Water
+38,27.45,32.04,Midday,Water
+3,30.37,42.32,Evening,Water
+8,32.13,85.66,Morning,Water
+16,35.68,29.59,Morning,Water
+17,17.41,38.99,Evening,Water
+57,27.92,41.94,Morning,Water
+61,21.0,62.3,Morning,No Water
+1,30.52,80.19,Midday,Water
+50,18.53,67.58,Midday,No Water
+99,15.66,72.43,Morning,No Water
+83,34.26,62.11,Evening,No Water
+39,25.73,69.28,Evening,No Water
+12,38.75,72.75,Evening,Water
+33,35.39,62.84,Morning,Water
+25,23.82,26.05,Morning,Water
+2,16.46,78.63,Evening,Water
+49,29.01,96.43,Evening,No Water
+73,36.82,66.46,Morning,No Water
+56,38.45,21.96,Morning,Water
+35,36.19,38.14,Evening,Water
+93,18.06,41.5,Evening,No Water
+4,36.5,72.75,Morning,Water
+71,27.17,34.26,Midday,No Water
+14,30.99,35.43,Evening,Water
+2,38.34,26.42,Evening,Water
+39,38.22,26.12,Morning,Water
+59,23.58,55.75,Midday,No Water
+88,34.49,87.27,Evening,No Water
+57,20.77,48.25,Morning,Water
+95,23.33,81.74,Evening,No Water
+53,33.82,27.15,Evening,Water
+64,28.98,73.62,Evening,No Water
+10,37.61,81.27,Midday,Water
+95,21.55,95.71,Evening,No Water
+87,19.09,43.03,Morning,No Water
+72,23.47,90.31,Evening,No Water
+77,33.59,81.87,Midday,No Water
+32,22.86,98.2,Morning,No Water
+1,17.78,43.38,Midday,Water
+6,28.6,43.7,Morning,Water
+84,20.39,93.75,Morning,No Water
+91,33.38,46.28,Evening,No Water
+52,24.8,52.28,Evening,No Water
+93,39.19,93.31,Evening,No Water
+1,33.84,38.92,Midday,Water
+36,37.97,76.84,Morning,Water
+53,20.1,28.31,Midday,Water
+30,33.5,91.61,Evening,Water
+81,27.65,50.02,Evening,No Water
+65,17.34,30.37,Midday,No Water
+95,31.33,74.22,Morning,No Water
+1,34.17,25.57,Midday,Water
+92,30.44,51.71,Evening,No Water
+68,25.32,34.99,Morning,No Water
+25,31.76,62.85,Midday,Water
+80,27.2,97.51,Morning,No Water
+85,34.19,30.44,Midday,No Water
+59,35.32,49.6,Evening,Water
+31,19.26,93.8,Midday,No Water
+8,18.31,29.11,Evening,Water
+7,22.98,23.04,Evening,Water
+81,35.89,96.99,Morning,No Water
+9,19.44,73.86,Evening,Water
+1,23.3,40.89,Evening,Water
+32,26.91,93.58,Midday,No Water
+6,28.11,20.14,Morning,Water
+73,39.43,75.7,Midday,No Water
+48,39.2,79.07,Morning,Water
+1,18.95,47.55,Morning,Water
+55,28.22,61.92,Morning,No Water
+28,27.82,86.85,Evening,Water
+41,38.8,35.67,Morning,Water
+25,21.07,26.62,Midday,Water
+50,27.01,86.44,Midday,No Water
+37,34.22,40.17,Evening,Water
+4,26.5,67.31,Evening,Water
+34,36.96,54.48,Midday,Water
+43,21.24,31.6,Morning,Water
+12,31.5,47.86,Midday,Water
+52,20.24,64.55,Midday,No Water
+29,19.38,48.64,Evening,Water
+89,38.91,97.78,Evening,No Water
+56,38.16,44.95,Midday,Water
+84,28.86,96.23,Morning,No Water
+82,34.16,52.0,Midday,No Water
+79,28.2,40.55,Morning,No Water
+59,37.68,59.69,Morning,Water
+88,32.8,61.95,Evening,No Water
+90,24.44,35.71,Morning,No Water
+96,35.2,85.29,Morning,No Water
+20,21.59,83.09,Morning,Water
+9,26.9,50.2,Morning,Water
+33,38.58,44.68,Evening,Water
+4,33.29,37.31,Midday,Water
+91,26.17,87.16,Morning,No Water
+89,36.31,95.26,Morning,No Water
+59,38.75,36.3,Evening,Water
+41,33.31,27.85,Midday,Water
+50,22.93,88.3,Morning,No Water
+91,19.29,32.81,Midday,No Water
+42,21.72,93.63,Midday,No Water
+10,29.24,73.48,Evening,Water
+19,38.97,89.89,Morning,Water
+24,27.76,25.24,Morning,Water
+30,35.51,62.0,Morning,Water
+29,33.72,59.58,Evening,Water
+59,16.27,86.23,Midday,No Water
+51,22.96,40.01,Midday,Water
+38,30.98,73.25,Morning,Water
+20,16.62,49.24,Evening,Water
+58,29.01,82.2,Midday,No Water
+51,32.92,57.71,Midday,Water
+42,39.04,37.93,Morning,Water
+89,35.48,50.53,Evening,No Water
+56,38.64,20.3,Morning,Water
+14,35.31,30.67,Midday,Water
+76,26.0,58.61,Midday,No Water
+40,35.86,89.78,Evening,Water
+69,30.18,62.34,Midday,No Water
+18,23.74,85.39,Morning,Water
+27,18.09,53.18,Midday,Water
+5,36.99,23.98,Midday,Water
+82,16.18,54.94,Midday,No Water
+48,29.38,63.26,Evening,No Water
+77,34.38,57.17,Morning,No Water
+49,32.41,93.91,Morning,Water
+18,37.87,99.24,Midday,Water
+27,18.49,73.41,Midday,Water
+17,33.76,31.28,Evening,Water
+93,28.86,28.1,Midday,No Water
+21,36.48,96.26,Morning,Water
+42,34.27,36.85,Midday,Water
+53,26.73,31.65,Midday,Water
+43,16.59,41.54,Morning,Water
+30,18.87,69.03,Evening,No Water
+62,34.67,60.45,Morning,No Water
+16,34.7,54.64,Evening,Water
+30,29.61,87.22,Evening,No Water
+30,15.89,66.32,Midday,No Water
+6,32.0,62.45,Morning,Water
+56,30.33,58.96,Morning,Water
+67,16.36,78.95,Midday,No Water
+10,33.15,77.32,Midday,Water
+20,20.58,21.13,Evening,Water
+30,16.13,59.44,Evening,No Water
+9,39.91,75.27,Midday,Water
+17,28.32,51.36,Evening,Water
+25,37.02,72.15,Midday,Water
+32,21.32,84.8,Morning,No Water
+4,18.93,27.88,Midday,Water
+54,38.9,94.32,Evening,Water
+75,23.97,94.0,Evening,No Water
+100,17.87,36.19,Midday,No Water
+26,28.14,48.69,Morning,Water
+54,15.68,59.44,Evening,No Water
+22,37.87,40.35,Midday,Water
+63,33.87,45.25,Midday,No Water
+28,34.01,72.7,Morning,Water
+93,21.6,40.67,Evening,No Water
+15,32.27,22.69,Morning,Water
+60,26.82,24.17,Midday,No Water
+24,27.42,69.96,Evening,Water
+56,19.46,96.03,Evening,No Water
+78,35.61,67.56,Morning,No Water
+5,23.33,96.55,Midday,Water
+89,19.97,53.73,Evening,No Water
+99,38.43,29.02,Midday,No Water
+96,39.11,36.95,Morning,No Water
+42,39.23,75.49,Morning,Water
+91,22.88,88.9,Morning,No Water
+59,23.83,83.89,Midday,No Water
+9,39.35,91.64,Evening,Water
+16,35.45,33.0,Midday,Water
+62,28.12,62.36,Evening,No Water
+4,30.62,48.3,Evening,Water
+81,16.19,21.28,Evening,No Water
+54,39.15,36.76,Evening,Water
+53,26.05,56.64,Midday,No Water
+23,36.47,88.9,Evening,Water
+9,26.65,34.36,Midday,Water
+16,22.67,82.49,Evening,Water
+76,39.28,35.34,Morning,No Water
+28,25.36,94.23,Midday,Water
+85,30.87,25.84,Morning,No Water
+7,33.72,51.15,Evening,Water
+91,37.89,87.13,Evening,No Water
+31,15.7,75.06,Midday,No Water
+94,31.1,23.86,Midday,No Water
+87,15.63,42.06,Evening,No Water
+31,16.3,58.76,Morning,No Water
+87,24.19,20.92,Evening,No Water
+16,15.62,68.71,Morning,Water
+36,15.42,57.3,Morning,No Water
+64,34.76,41.8,Midday,No Water
+65,25.06,56.89,Morning,No Water
+95,23.53,84.98,Morning,No Water
+63,35.42,71.86,Midday,No Water
+12,29.16,44.64,Morning,Water
+54,26.84,77.34,Evening,No Water
+23,17.64,41.52,Morning,Water
+70,16.94,47.65,Midday,No Water
+4,18.11,40.9,Midday,Water
+1,20.06,37.33,Morning,Water
+95,33.45,30.57,Evening,No Water
+97,21.35,42.99,Evening,No Water
+81,18.58,32.67,Midday,No Water
+57,19.95,44.18,Evening,Water
+100,15.22,47.55,Midday,No Water
+85,17.58,84.39,Evening,No Water
+63,15.36,56.2,Midday,No Water
+68,32.57,87.41,Morning,No Water
+0,27.48,76.88,Evening,Water
+0,27.64,87.08,Midday,Water
+49,26.55,75.74,Morning,No Water
+6,15.22,59.42,Morning,Water
+60,28.34,28.14,Morning,No Water
+98,20.1,87.68,Morning,No Water
+96,35.6,57.81,Midday,No Water
+27,37.87,58.5,Midday,Water
+73,39.03,90.49,Evening,No Water
+32,33.28,86.14,Morning,Water
+66,35.84,62.28,Midday,No Water
+2,36.13,34.4,Morning,Water
+34,33.89,95.94,Midday,Water
+97,18.4,66.32,Morning,No Water
+68,29.92,90.54,Morning,No Water
+85,18.42,98.55,Morning,No Water
+21,29.63,33.61,Morning,Water
+21,36.23,75.91,Evening,Water
+100,21.44,20.9,Evening,No Water
+55,28.57,25.96,Midday,Water
+49,17.59,85.52,Morning,No Water
+28,36.76,20.89,Midday,Water
+25,29.53,55.12,Midday,Water
+48,38.4,97.51,Midday,Water
+5,19.47,61.84,Morning,Water
+87,36.59,31.27,Evening,No Water
+1,33.33,71.89,Morning,Water
+84,33.48,31.25,Midday,No Water
+77,22.77,47.36,Midday,No Water
+63,28.7,81.25,Morning,No Water
+35,31.18,61.44,Midday,Water
+71,25.17,68.11,Evening,No Water
+13,22.11,28.72,Morning,Water
+49,28.36,38.11,Morning,Water
+42,34.79,42.39,Morning,Water
+7,25.84,69.93,Evening,Water
+0,28.5,72.96,Morning,Water
+53,35.44,95.81,Morning,Water
+55,19.42,36.53,Morning,Water
+70,35.03,84.04,Evening,No Water
+91,25.28,55.3,Morning,No Water
+83,17.31,32.53,Midday,No Water
+99,38.46,84.27,Evening,No Water
+12,36.86,52.82,Midday,Water
+20,17.28,50.76,Evening,Water
+68,36.54,32.03,Midday,No Water
+97,30.19,64.98,Midday,No Water
+37,33.31,75.25,Evening,Water
+36,31.13,88.39,Midday,Water
+61,30.26,55.93,Midday,No Water
+18,18.01,77.27,Morning,Water
+19,35.23,52.88,Midday,Water
+46,29.59,54.79,Morning,No Water
+1,31.7,70.5,Midday,Water
+27,39.77,25.53,Morning,Water
+35,37.82,64.87,Midday,Water
+77,38.59,96.93,Morning,No Water
+87,24.57,35.96,Evening,No Water
+86,34.11,74.13,Evening,No Water
+31,33.11,65.3,Midday,Water
+56,31.44,37.73,Midday,Water
+4,17.93,53.81,Evening,Water
+44,16.74,76.14,Evening,No Water
+55,39.93,37.19,Morning,Water
+98,34.44,37.56,Midday,No Water
+56,32.54,61.59,Evening,Water
+24,38.46,48.84,Morning,Water
+98,39.74,66.64,Evening,No Water
+77,35.26,73.14,Midday,No Water
+38,20.46,85.54,Evening,No Water
+31,29.12,63.28,Midday,No Water
+5,31.85,28.74,Evening,Water
+89,17.08,68.55,Evening,No Water
+12,27.02,27.57,Evening,Water
+90,17.46,95.63,Evening,No Water
+4,36.49,37.73,Midday,Water
+44,37.3,64.79,Morning,Water
+65,20.95,70.61,Evening,No Water
+37,20.34,37.41,Morning,Water
+27,22.94,73.32,Midday,Water
+42,22.93,58.78,Evening,No Water
+61,38.86,30.41,Midday,No Water
+94,28.73,59.79,Morning,No Water
+60,23.32,95.15,Morning,No Water
+42,18.57,49.8,Morning,Water
+38,17.85,57.16,Midday,No Water
+74,37.76,34.34,Midday,No Water
+97,16.55,89.96,Evening,No Water
+4,18.29,57.2,Midday,Water
+52,17.1,72.26,Morning,No Water
+40,17.13,34.46,Morning,Water
+90,28.6,38.63,Midday,No Water
+77,34.94,38.92,Evening,No Water
+80,20.9,86.01,Morning,No Water
+81,35.82,84.05,Morning,No Water
+98,17.05,35.65,Midday,No Water
+22,17.32,58.36,Morning,Water
+61,32.04,92.57,Morning,No Water
+86,29.18,25.65,Midday,No Water
+54,38.33,64.93,Evening,Water
+89,26.14,79.7,Morning,No Water
+69,17.34,58.79,Morning,No Water
+4,24.48,90.88,Morning,Water
+94,28.14,65.04,Evening,No Water
+42,31.74,56.96,Morning,Water
+51,23.73,32.78,Evening,Water
+50,16.59,88.01,Morning,No Water
+75,15.61,51.98,Evening,No Water
+25,39.05,40.64,Evening,Water
+2,31.94,81.73,Morning,Water
+5,23.89,37.85,Evening,Water
+86,29.49,93.44,Evening,No Water
+69,16.33,43.18,Midday,No Water
+37,18.93,53.48,Evening,No Water
+46,16.93,35.84,Midday,Water
+26,33.29,68.79,Morning,Water
+4,25.6,20.47,Evening,Water
+26,35.41,97.49,Midday,Water
+16,24.01,48.18,Morning,Water
+43,20.12,96.11,Evening,No Water
+76,21.66,35.05,Midday,No Water
+32,27.05,73.1,Evening,No Water
+47,26.02,62.19,Morning,No Water
+15,29.53,99.19,Evening,Water
+90,30.72,28.91,Morning,No Water
+92,30.65,64.86,Morning,No Water
+65,34.94,47.12,Morning,No Water
+16,23.08,79.25,Evening,Water
+29,15.98,79.75,Midday,Water
+59,27.5,37.99,Midday,Water
+23,18.22,73.99,Midday,Water
+74,22.58,91.56,Morning,No Water
+31,24.09,49.41,Morning,Water
+35,19.96,95.03,Evening,No Water
+4,16.01,97.98,Morning,Water
+5,39.43,51.31,Midday,Water
+57,33.11,20.24,Evening,Water
+34,38.94,47.08,Morning,Water
+54,30.11,87.88,Evening,Water
+93,18.7,31.3,Midday,No Water
+78,15.63,65.26,Midday,No Water
+77,32.01,63.04,Morning,No Water
+0,18.91,80.34,Evening,Water
+51,19.49,58.55,Midday,No Water
+50,37.28,77.16,Midday,Water
+37,32.04,53.75,Evening,Water
+16,36.0,64.49,Evening,Water
+89,21.77,51.94,Evening,No Water
+74,27.65,62.9,Midday,No Water
+49,20.63,54.42,Morning,No Water
+18,32.93,78.03,Midday,Water
+32,28.9,78.12,Evening,No Water
+25,18.42,77.63,Evening,Water
+75,19.44,50.83,Morning,No Water
+15,29.52,30.94,Evening,Water
+45,36.71,60.84,Morning,Water
+37,34.88,58.87,Morning,Water
+30,34.21,65.98,Evening,Water
+68,20.69,36.33,Morning,No Water
+13,39.86,92.61,Evening,Water
+12,34.1,89.47,Midday,Water
+55,31.57,85.9,Evening,Water
+73,31.42,99.56,Midday,No Water
+99,29.05,29.2,Evening,No Water
+78,23.24,34.35,Morning,No Water
+51,20.8,33.48,Evening,Water
+72,25.86,41.49,Midday,No Water
+92,17.32,85.92,Evening,No Water
+48,36.31,87.75,Midday,Water
+70,19.91,79.66,Morning,No Water
+72,30.43,63.11,Evening,No Water
+29,38.4,94.77,Morning,Water
+38,33.45,50.26,Morning,Water
+33,36.13,55.59,Midday,Water
+51,22.63,26.05,Midday,Water
+12,37.67,48.28,Morning,Water
+9,15.53,46.25,Morning,Water
+93,21.78,43.44,Morning,No Water
+54,23.14,70.91,Midday,No Water
+45,33.26,86.49,Evening,Water
+19,31.33,44.57,Midday,Water
+86,31.04,66.49,Evening,No Water
+59,25.5,54.71,Morning,No Water
+4,30.83,49.79,Evening,Water
+9,33.33,60.58,Morning,Water
+74,24.51,62.39,Midday,No Water
+71,30.58,22.78,Midday,No Water
+8,20.09,27.16,Midday,Water
+8,21.04,77.16,Midday,Water
+18,39.21,54.04,Evening,Water
+62,22.58,28.73,Evening,No Water
+3,37.02,29.85,Midday,Water
+15,23.65,62.0,Midday,Water
+35,24.31,75.51,Evening,No Water
+81,16.75,24.18,Evening,No Water
+70,19.79,68.02,Midday,No Water
+15,33.02,73.05,Midday,Water
+26,34.55,51.18,Evening,Water
+89,32.87,37.66,Morning,No Water
+84,38.19,24.11,Morning,No Water
+3,38.81,24.57,Evening,Water
+76,28.02,73.36,Midday,No Water
+60,30.91,54.54,Evening,No Water
+54,21.12,97.9,Morning,No Water
+15,24.98,53.69,Midday,Water
+52,30.04,55.4,Midday,Water
+72,33.82,71.63,Evening,No Water
+69,33.0,43.6,Midday,No Water
+6,30.09,63.2,Morning,Water
+48,16.61,24.6,Midday,Water
+93,37.67,74.91,Evening,No Water
+56,20.14,80.93,Evening,No Water
+16,16.06,76.83,Evening,Water
+49,17.08,69.61,Morning,No Water
+23,30.88,95.71,Evening,Water
+14,17.78,42.71,Evening,Water
+36,21.22,79.65,Morning,No Water
+63,30.21,79.6,Midday,No Water
+23,18.32,95.29,Evening,Water
+2,38.7,91.99,Evening,Water
+77,22.17,58.16,Midday,No Water
+12,20.05,55.45,Midday,Water
+68,19.82,30.57,Morning,No Water
+5,21.55,55.7,Midday,Water
+24,26.82,61.3,Evening,Water
+80,19.02,70.89,Midday,No Water
+91,37.09,39.4,Midday,No Water
+21,18.64,75.42,Morning,Water
+14,25.97,68.71,Morning,Water
+43,31.28,89.11,Midday,Water
+33,36.9,97.11,Morning,Water
+46,35.26,23.37,Evening,Water
+88,15.46,86.74,Evening,No Water
+79,30.75,83.48,Morning,No Water
+95,23.21,77.98,Evening,No Water
+51,24.72,80.47,Morning,No Water
+28,37.55,91.58,Evening,Water
+2,18.8,95.02,Morning,Water
+19,37.1,74.9,Morning,Water
+85,19.25,55.33,Morning,No Water
+63,21.51,65.59,Morning,No Water
+89,25.02,93.76,Midday,No Water
+94,15.04,46.94,Morning,No Water
+69,37.18,70.97,Evening,No Water
+2,23.92,27.06,Evening,Water
+36,38.04,53.65,Midday,Water
+75,15.65,91.77,Morning,No Water
+25,32.5,90.37,Morning,Water
+2,20.61,62.76,Midday,Water
+6,35.4,76.64,Morning,Water
+55,21.6,75.57,Morning,No Water
+43,37.42,50.57,Evening,Water
+59,26.87,52.63,Evening,No Water
+56,18.11,93.5,Evening,No Water
+99,37.65,57.48,Morning,No Water
+74,36.31,83.31,Morning,No Water
+19,32.81,57.89,Evening,Water
+16,37.72,69.34,Midday,Water
+73,38.19,76.56,Evening,No Water
+93,16.89,88.08,Morning,No Water
+73,25.36,26.13,Evening,No Water
+32,19.1,79.39,Midday,No Water
+91,33.7,24.7,Evening,No Water
+74,37.68,95.61,Morning,No Water
+11,20.38,39.94,Midday,Water
+72,31.26,32.73,Midday,No Water
+59,35.35,76.27,Morning,Water
+27,32.37,87.52,Midday,Water
+6,34.74,79.87,Midday,Water
+27,20.55,93.85,Evening,Water
+16,39.42,41.31,Midday,Water
+25,19.91,55.75,Evening,Water
+47,25.39,67.24,Evening,No Water
+1,22.25,96.92,Evening,Water
+78,31.61,82.14,Midday,No Water
+19,27.33,77.86,Evening,Water
+16,30.57,42.69,Midday,Water
+79,31.94,38.19,Midday,No Water
+3,29.05,43.07,Midday,Water
+62,33.47,76.83,Midday,No Water
+59,38.71,91.05,Midday,Water
+55,39.59,53.09,Morning,Water
+94,31.3,47.46,Midday,No Water
+91,38.91,60.41,Morning,No Water
+88,18.29,98.53,Morning,No Water
+3,26.03,50.84,Midday,Water
+36,21.73,52.45,Evening,No Water
+59,15.8,96.82,Midday,No Water
+40,17.79,33.03,Midday,Water
+21,30.01,33.91,Evening,Water
+61,19.69,75.12,Midday,No Water
+22,20.09,53.6,Evening,Water
+16,17.03,40.29,Evening,Water
+32,39.6,97.27,Morning,Water
+59,22.37,63.51,Evening,No Water
+52,17.01,52.42,Evening,No Water
+86,23.33,60.58,Morning,No Water
+7,22.41,31.12,Morning,Water
+30,20.99,56.07,Midday,No Water
+40,28.27,92.49,Morning,No Water
+57,38.49,87.42,Evening,Water
+28,24.61,47.73,Midday,Water
+78,37.01,52.53,Morning,No Water
+85,20.69,27.02,Midday,No Water
+72,25.56,52.95,Morning,No Water
+5,33.08,25.61,Evening,Water
+75,33.18,21.83,Midday,No Water
+84,24.65,47.56,Midday,No Water
+62,34.64,20.91,Evening,No Water
+83,22.8,60.25,Morning,No Water
+22,28.01,53.13,Midday,Water
+100,30.99,24.19,Midday,No Water
+36,27.66,72.11,Morning,No Water
+50,29.02,26.03,Morning,Water
+66,28.36,60.0,Morning,No Water
+34,17.23,37.76,Midday,Water
+82,17.03,73.84,Midday,No Water
+47,26.15,73.85,Morning,No Water
+47,30.24,40.4,Midday,Water
+93,36.27,27.07,Evening,No Water
+89,31.2,54.71,Midday,No Water
+90,33.07,91.99,Morning,No Water
+72,20.22,50.91,Evening,No Water
+87,34.66,50.34,Morning,No Water
+7,37.15,97.97,Midday,Water
+82,31.63,96.15,Midday,No Water
+3,26.84,69.25,Morning,Water
+9,21.24,28.4,Morning,Water
+4,23.17,36.64,Evening,Water
+26,25.24,74.9,Midday,Water
+31,15.26,75.87,Morning,No Water
+21,22.84,29.57,Evening,Water
+66,29.26,58.36,Midday,No Water
+55,27.89,95.92,Evening,No Water
+57,20.85,33.71,Midday,Water
+16,32.56,29.18,Morning,Water
+27,20.95,68.37,Evening,Water
+12,35.76,43.52,Evening,Water
+11,22.99,39.84,Evening,Water
+21,15.51,45.03,Morning,Water
+76,31.92,91.57,Morning,No Water
+74,34.83,46.89,Midday,No Water
+89,24.3,60.35,Midday,No Water
+16,19.78,63.29,Midday,Water
+22,34.03,93.24,Morning,Water
+65,19.14,80.2,Midday,No Water
+12,21.15,27.62,Evening,Water
+0,19.16,66.23,Morning,Water
+5,17.12,33.5,Evening,Water
+70,37.23,66.02,Midday,No Water
+7,16.33,90.73,Morning,Water
+56,17.91,64.42,Midday,No Water
+55,35.07,35.49,Evening,Water
+2,19.8,89.34,Morning,Water
+5,15.1,46.27,Evening,Water
+55,39.15,52.83,Morning,Water
+49,19.57,40.21,Evening,Water
+86,34.57,22.9,Midday,No Water
+79,38.24,54.03,Morning,No Water
+69,33.85,62.45,Midday,No Water
+49,24.69,73.61,Evening,No Water
+9,21.04,93.12,Evening,Water
+99,22.22,23.71,Midday,No Water
+71,38.56,77.85,Evening,No Water
+89,20.74,86.46,Midday,No Water
+19,39.29,48.22,Evening,Water
+79,27.07,88.97,Morning,No Water
+31,22.49,93.27,Morning,No Water
+15,29.14,36.52,Evening,Water
+57,22.9,92.91,Midday,No Water
+89,36.23,83.35,Midday,No Water
+25,21.95,42.81,Morning,Water
+52,37.0,80.4,Morning,Water
+64,36.84,43.03,Midday,No Water
+60,34.68,35.95,Midday,No Water
+37,20.5,97.3,Morning,No Water
+5,35.42,59.17,Morning,Water
+34,28.35,22.48,Morning,Water
+5,26.97,91.12,Midday,Water
+94,22.46,97.18,Morning,No Water
+14,28.04,58.82,Morning,Water
+90,18.45,36.31,Evening,No Water
+2,29.85,38.77,Morning,Water
+39,16.39,21.69,Evening,Water
+21,24.8,59.27,Evening,Water
+55,23.56,46.87,Midday,Water
+28,21.29,91.44,Morning,Water
+72,18.27,37.24,Midday,No Water
+83,19.42,70.76,Morning,No Water
+18,38.2,41.74,Evening,Water
+12,15.83,21.52,Morning,Water
+47,39.39,61.53,Midday,Water
+67,31.97,43.93,Evening,No Water
+79,36.79,60.48,Evening,No Water
+41,15.06,63.02,Morning,No Water
+35,29.58,66.58,Midday,No Water
+51,18.53,89.62,Morning,No Water
+31,36.37,20.68,Midday,Water
+75,19.84,43.37,Morning,No Water
+14,26.6,27.78,Midday,Water
+38,39.77,75.68,Morning,Water
+74,37.53,38.3,Evening,No Water
+93,39.61,58.64,Midday,No Water
+54,23.0,57.69,Midday,No Water
+53,20.73,84.81,Evening,No Water
+43,37.46,53.11,Morning,Water
+27,21.22,52.48,Morning,Water
+73,26.9,30.79,Evening,No Water
+78,15.81,43.44,Evening,No Water
+76,25.71,89.4,Evening,No Water
+95,38.55,48.95,Evening,No Water
+19,22.97,32.04,Evening,Water
+38,20.35,32.64,Midday,Water
+58,35.3,74.77,Morning,Water
+27,29.88,23.29,Midday,Water
+52,36.15,71.77,Midday,Water
+50,16.48,78.74,Midday,No Water
+12,15.38,43.65,Midday,Water
+87,21.24,63.73,Evening,No Water
+98,31.43,53.2,Midday,No Water
+27,21.19,22.89,Midday,Water
+88,24.63,46.76,Morning,No Water
+12,26.5,24.54,Midday,Water
+53,28.17,84.56,Morning,No Water
+49,21.17,38.83,Morning,Water
+84,39.74,22.64,Midday,No Water
+86,33.57,62.84,Evening,No Water
+30,20.14,92.35,Midday,No Water
+48,33.69,42.2,Midday,Water
+22,24.95,49.71,Morning,Water
+12,34.45,81.62,Midday,Water
+88,17.23,58.42,Morning,No Water
+9,17.9,21.36,Midday,Water
+62,37.46,58.76,Midday,No Water
+36,36.19,58.8,Midday,Water
+47,23.3,36.98,Midday,Water
+93,27.14,90.43,Evening,No Water
+1,25.52,48.11,Midday,Water
+25,15.46,26.2,Midday,Water
+89,26.58,33.85,Morning,No Water
+19,22.17,87.14,Evening,Water
+19,34.02,27.52,Evening,Water
+74,31.89,40.53,Morning,No Water
+48,31.32,81.33,Evening,Water
+18,24.61,21.83,Midday,Water
+96,31.53,82.4,Morning,No Water
+84,39.2,49.61,Evening,No Water
+49,34.24,59.41,Midday,Water
+0,30.11,94.91,Midday,Water
+83,31.62,70.67,Midday,No Water
+17,17.19,89.7,Evening,Water
+12,31.17,88.88,Evening,Water
+40,31.16,42.92,Evening,Water
+73,21.44,75.7,Evening,No Water
+49,38.08,47.68,Morning,Water
+99,31.09,37.82,Morning,No Water
+32,24.61,80.55,Midday,No Water
+74,26.72,27.3,Evening,No Water
+29,28.6,77.18,Midday,Water
+69,18.08,42.73,Evening,No Water
+31,26.93,67.32,Midday,No Water
+68,20.49,36.69,Evening,No Water
+1,39.32,85.05,Morning,Water
+27,16.07,98.37,Morning,Water
+9,34.9,91.23,Evening,Water
+43,38.74,80.66,Evening,Water
+84,16.18,56.07,Midday,No Water
+83,19.95,85.44,Morning,No Water
+87,34.35,48.81,Evening,No Water
+79,35.82,38.49,Morning,No Water
+89,34.05,43.85,Morning,No Water
+71,23.04,58.96,Evening,No Water
+89,27.81,77.21,Morning,No Water
+38,15.43,99.5,Evening,No Water
+51,17.64,60.36,Morning,No Water
+86,37.92,67.65,Morning,No Water
+64,29.17,37.72,Midday,No Water
+19,21.91,76.22,Midday,Water
+53,27.78,57.1,Morning,No Water
+4,31.4,35.43,Midday,Water
+92,35.87,96.43,Evening,No Water
+66,28.33,20.12,Midday,No Water
+46,35.99,88.01,Midday,Water
+59,30.26,57.54,Midday,Water
+41,29.23,22.3,Midday,Water
+12,22.86,88.7,Midday,Water
+78,21.57,64.15,Midday,No Water
+30,33.28,85.83,Evening,Water
+60,28.64,60.8,Midday,No Water
+3,33.18,99.94,Evening,Water
+93,17.56,28.53,Evening,No Water
+8,18.08,89.63,Morning,Water
+29,30.98,95.86,Morning,Water
+31,28.18,29.95,Evening,Water
+100,36.05,53.14,Morning,No Water
+13,37.38,20.63,Evening,Water
+35,31.64,34.65,Morning,Water
+76,32.41,23.64,Evening,No Water
+84,26.63,39.91,Midday,No Water
+85,30.2,68.87,Evening,No Water
+88,15.05,71.06,Midday,No Water
+36,25.05,28.54,Midday,Water
+46,19.43,53.38,Morning,No Water
+57,22.43,31.34,Midday,Water
+64,20.8,60.97,Morning,No Water
+100,22.09,59.63,Evening,No Water
+30,28.3,61.16,Evening,No Water
+77,28.44,70.56,Midday,No Water
+95,28.39,97.61,Evening,No Water
+99,36.37,42.97,Evening,No Water
+93,17.46,82.86,Midday,No Water
+89,27.3,56.77,Evening,No Water
+57,38.14,84.86,Evening,Water
+59,33.55,93.25,Evening,Water
+17,22.46,59.0,Morning,Water
+18,34.4,74.91,Morning,Water
+19,20.75,37.79,Morning,Water
+12,18.48,68.75,Evening,Water
+54,39.7,53.0,Morning,Water
+17,37.95,75.93,Morning,Water
+85,39.9,33.17,Evening,No Water
+23,28.76,56.9,Morning,Water
+33,29.52,55.14,Morning,No Water
+58,18.75,31.83,Evening,Water
+28,26.28,74.8,Morning,Water
+2,17.06,80.67,Midday,Water
+64,15.93,68.76,Evening,No Water
+12,25.54,32.05,Evening,Water
+22,25.8,29.32,Evening,Water
+87,20.39,53.44,Evening,No Water
+44,23.93,93.41,Morning,No Water
+64,18.76,61.04,Morning,No Water
+27,32.48,90.14,Midday,Water
+98,20.8,68.28,Morning,No Water
+42,21.57,29.2,Midday,Water
+85,37.02,84.99,Evening,No Water
+67,33.43,63.71,Midday,No Water
+61,20.63,99.73,Evening,No Water
+15,39.6,51.01,Midday,Water
+14,26.01,30.59,Midday,Water
+68,35.55,21.75,Morning,No Water
+23,36.12,45.69,Midday,Water
+64,39.57,48.17,Midday,No Water
+22,30.14,91.07,Midday,Water
+2,23.15,66.02,Midday,Water
+23,30.28,31.04,Morning,Water
+86,20.66,80.3,Evening,No Water
+40,38.14,63.29,Evening,Water
+60,19.14,75.85,Morning,No Water
+80,20.78,44.56,Evening,No Water
+58,23.35,88.48,Evening,No Water
+33,23.0,91.63,Morning,No Water
+66,19.96,50.22,Evening,No Water
+77,37.5,72.79,Morning,No Water
+65,34.77,39.47,Midday,No Water
+37,22.85,78.28,Midday,No Water
+78,30.67,60.2,Midday,No Water
+82,16.88,46.66,Midday,No Water
+76,22.77,49.13,Midday,No Water
+87,27.66,71.03,Morning,No Water
+31,32.88,34.41,Morning,Water
+61,18.95,60.63,Morning,No Water
+57,25.64,95.09,Midday,No Water
+2,36.3,85.83,Morning,Water
+86,30.1,61.56,Midday,No Water
+87,27.05,69.76,Morning,No Water
+19,23.67,98.66,Evening,Water
+100,30.02,43.45,Evening,No Water
+65,24.47,27.59,Midday,No Water
+14,17.0,28.61,Evening,Water
+48,20.47,29.08,Morning,Water
+44,27.19,49.36,Evening,Water
+13,39.34,76.18,Evening,Water
+86,23.46,91.81,Midday,No Water
+49,30.45,86.54,Midday,Water
+42,23.3,97.6,Midday,No Water
+91,39.48,49.34,Evening,No Water
+48,27.8,69.8,Morning,No Water
+62,27.07,28.62,Evening,No Water
+32,35.2,23.34,Morning,Water
+99,34.23,88.27,Midday,No Water
+53,32.59,78.77,Midday,Water
+56,15.65,64.81,Midday,No Water
+99,29.81,58.07,Midday,No Water
+25,23.27,38.22,Evening,Water
+12,24.59,68.49,Evening,Water
+96,18.17,33.86,Morning,No Water
+57,39.71,45.37,Morning,Water
+46,23.69,60.52,Morning,No Water
+73,27.76,71.62,Midday,No Water
+33,31.75,43.11,Evening,Water
+5,35.35,32.91,Midday,Water
+69,36.58,65.52,Evening,No Water
+38,26.81,27.46,Morning,Water
+76,27.9,64.09,Midday,No Water
+19,25.61,28.34,Midday,Water
+93,15.91,70.6,Evening,No Water
+98,25.4,67.12,Evening,No Water
+43,32.72,58.66,Midday,Water
+39,17.19,46.93,Evening,Water
+56,30.52,24.89,Midday,Water
+54,25.97,68.13,Evening,No Water
+91,31.37,56.17,Evening,No Water
+16,24.81,53.81,Morning,Water
+60,35.05,79.27,Morning,No Water
+75,33.02,91.11,Morning,No Water
+29,22.53,21.87,Evening,Water
+25,22.22,87.18,Morning,Water
+24,39.77,89.94,Morning,Water
+32,26.39,52.43,Evening,No Water
+58,15.69,51.21,Morning,No Water
+64,25.48,65.09,Morning,No Water
+3,31.31,59.65,Midday,Water
+98,31.81,73.33,Morning,No Water
+64,28.56,88.4,Midday,No Water
+32,38.83,38.02,Midday,Water
+7,30.81,69.12,Midday,Water
+57,29.59,68.84,Morning,No Water
+91,30.78,49.76,Morning,No Water
+26,39.46,41.93,Evening,Water
+12,33.1,29.62,Morning,Water
+28,25.96,21.98,Evening,Water
+42,36.36,88.85,Midday,Water
+83,20.18,49.51,Midday,No Water
+5,17.54,75.23,Morning,Water
+75,19.83,72.92,Morning,No Water
+96,39.68,35.96,Evening,No Water
+22,36.62,50.17,Morning,Water
+43,27.58,97.25,Morning,No Water
+92,29.62,34.0,Morning,No Water
+76,15.03,24.02,Morning,No Water
+56,22.32,56.38,Morning,No Water
+80,36.86,96.24,Evening,No Water
+75,32.42,34.27,Morning,No Water
+93,33.69,30.1,Evening,No Water
+27,18.66,42.26,Evening,Water
+63,33.67,78.68,Morning,No Water
+95,34.63,52.09,Midday,No Water
+17,39.76,67.04,Midday,Water
+88,38.76,75.98,Evening,No Water
+67,38.49,43.47,Evening,No Water
+53,38.2,35.97,Morning,Water
+2,32.84,69.43,Morning,Water
+79,18.47,38.97,Evening,No Water
+18,21.99,65.51,Evening,Water
+80,27.41,96.42,Morning,No Water
+36,20.68,96.32,Evening,No Water
+17,28.59,42.43,Morning,Water
+55,18.07,45.52,Midday,Water
+92,24.96,43.01,Morning,No Water
+81,30.79,82.1,Morning,No Water
+75,20.8,72.55,Morning,No Water
+80,31.1,56.22,Morning,No Water
+4,36.77,21.38,Midday,Water
+73,39.92,70.69,Morning,No Water
+2,32.13,35.19,Evening,Water
+54,27.98,53.44,Midday,No Water
+7,23.8,57.85,Evening,Water
+32,22.84,20.71,Morning,Water
+92,23.32,44.84,Morning,No Water
+70,18.96,47.53,Evening,No Water
+35,16.81,59.59,Evening,No Water
+41,31.13,66.36,Evening,Water
+48,32.6,45.65,Evening,Water
+11,38.7,44.14,Morning,Water
+63,31.95,56.63,Morning,No Water
+45,21.27,68.4,Morning,No Water
+54,17.32,37.55,Morning,Water
+29,35.74,71.45,Midday,Water
+3,28.83,56.03,Midday,Water
+83,24.85,58.48,Evening,No Water
+24,33.23,55.71,Evening,Water
+2,27.18,93.72,Midday,Water
+45,19.8,27.96,Morning,Water
+82,34.1,40.92,Morning,No Water
+31,16.22,25.33,Midday,Water
+11,30.19,57.99,Evening,Water
+75,17.32,99.91,Midday,No Water
+93,18.97,95.17,Morning,No Water
+94,28.27,39.84,Morning,No Water
+24,23.73,58.7,Evening,Water
+39,39.48,29.88,Evening,Water
+64,21.1,50.79,Midday,No Water
+86,16.02,85.3,Midday,No Water
+27,17.95,99.63,Evening,Water
+25,29.76,45.4,Morning,Water
+74,18.84,38.38,Evening,No Water
+73,26.68,80.55,Morning,No Water
+86,37.89,36.07,Evening,No Water
+68,28.8,36.46,Morning,No Water
+40,34.64,23.61,Morning,Water
+33,27.73,41.94,Morning,Water
+6,17.13,76.58,Evening,Water
+8,39.25,96.02,Midday,Water
+86,37.63,64.56,Midday,No Water
+46,34.92,85.07,Morning,Water
+51,16.46,75.53,Morning,No Water
+83,38.87,40.21,Evening,No Water
+18,32.59,54.63,Evening,Water
+97,38.56,30.99,Morning,No Water
+72,30.23,60.22,Morning,No Water
+48,26.77,59.72,Evening,No Water
+47,38.27,22.78,Morning,Water
+73,21.77,47.58,Evening,No Water
+87,24.01,20.28,Midday,No Water
+23,32.18,39.84,Evening,Water
+100,22.4,49.93,Midday,No Water
+75,32.9,68.8,Midday,No Water
+14,21.45,79.17,Morning,Water
+87,29.65,38.81,Midday,No Water
+0,38.47,20.96,Evening,Water
+48,30.78,64.73,Evening,Water
+26,39.4,22.18,Midday,Water
+78,38.67,66.18,Midday,No Water
+21,23.55,23.0,Evening,Water
+32,33.91,56.08,Morning,Water
+92,28.57,74.94,Evening,No Water
+43,18.82,83.71,Midday,No Water
+94,20.14,35.95,Midday,No Water
+59,31.6,53.68,Morning,Water
+9,20.94,34.41,Morning,Water
+26,33.77,31.04,Morning,Water
+75,18.33,96.8,Evening,No Water
+58,23.46,32.75,Evening,Water
+10,18.22,82.22,Morning,Water
+85,27.73,87.5,Evening,No Water
+79,35.58,86.31,Midday,No Water
+29,20.27,25.13,Morning,Water
+58,37.91,35.0,Morning,Water
+26,26.92,65.71,Evening,Water
+67,32.51,48.19,Evening,No Water
+77,38.92,70.76,Morning,No Water
+77,39.06,77.46,Evening,No Water
+78,34.27,65.72,Morning,No Water
+94,38.66,64.68,Evening,No Water
+99,20.43,34.79,Morning,No Water
+10,23.58,74.53,Evening,Water
+89,34.71,99.58,Midday,No Water
+75,37.4,73.79,Midday,No Water
+1,27.47,45.6,Evening,Water
+96,19.64,24.3,Evening,No Water
+29,29.28,70.07,Midday,Water
+86,29.59,89.47,Midday,No Water
+43,34.87,65.96,Midday,Water
+28,35.25,29.83,Evening,Water
+50,31.36,78.61,Evening,Water
+76,35.54,54.66,Evening,No Water
+23,15.02,39.22,Midday,Water
+41,28.93,32.05,Evening,Water
+20,34.15,80.26,Morning,Water
+21,30.28,91.75,Evening,Water
+100,30.76,33.44,Morning,No Water
+6,31.92,25.9,Morning,Water
+83,21.82,35.04,Midday,No Water
+10,25.09,70.6,Evening,Water
+31,33.56,63.04,Morning,Water
+83,23.7,40.86,Morning,No Water
+39,38.99,59.72,Morning,Water
+44,32.18,24.7,Midday,Water
+68,19.8,39.21,Midday,No Water
+51,33.81,96.75,Evening,Water
+35,24.1,21.75,Morning,Water
+26,24.56,78.95,Evening,Water
+9,38.89,74.81,Morning,Water
+37,19.28,27.32,Evening,Water
+93,33.07,29.64,Midday,No Water
+29,27.38,91.84,Midday,Water
+13,38.47,94.36,Midday,Water
+99,30.27,80.67,Morning,No Water
+99,24.23,22.09,Morning,No Water
+19,19.83,37.08,Morning,Water
+93,16.49,24.31,Evening,No Water
+38,38.08,63.19,Midday,Water
+41,18.26,49.22,Midday,Water
+64,22.72,24.52,Midday,No Water
+68,23.8,49.49,Evening,No Water
+84,34.45,55.99,Morning,No Water
+88,33.82,77.08,Midday,No Water
+61,34.13,64.34,Midday,No Water
+49,26.03,45.27,Midday,Water
+89,16.86,36.6,Morning,No Water
+44,15.15,48.81,Evening,Water
+11,24.7,78.87,Midday,Water
+80,21.69,36.72,Morning,No Water
+28,38.95,76.78,Evening,Water
+12,19.15,92.02,Evening,Water
+44,22.99,20.91,Midday,Water
+96,38.46,82.98,Morning,No Water
+100,23.68,84.18,Morning,No Water
+74,21.67,25.06,Evening,No Water
+21,32.79,30.97,Evening,Water
+2,39.8,38.71,Midday,Water
+9,21.18,48.12,Midday,Water
+90,24.47,99.23,Midday,No Water
+49,39.96,39.05,Morning,Water
+6,16.79,91.76,Midday,Water
+28,28.39,66.54,Morning,Water
+79,17.77,90.86,Midday,No Water
+56,24.53,74.74,Midday,No Water
+81,18.87,95.47,Midday,No Water
+82,21.71,78.68,Evening,No Water
+47,26.15,27.11,Morning,Water
+90,26.28,28.75,Evening,No Water
+68,36.86,28.89,Morning,No Water
+42,17.81,66.86,Morning,No Water
+81,18.62,87.68,Midday,No Water
+17,29.04,33.67,Evening,Water
+59,38.64,37.17,Morning,Water
+59,23.44,72.78,Morning,No Water
+38,24.2,58.16,Evening,No Water
+22,36.69,34.05,Midday,Water
+72,35.62,57.42,Morning,No Water
+38,20.16,37.55,Morning,Water
+93,39.61,25.15,Evening,No Water
+25,37.62,49.37,Midday,Water
+73,20.62,41.12,Midday,No Water
+77,23.0,74.61,Evening,No Water
+38,32.2,34.21,Morning,Water
+5,35.19,29.96,Morning,Water
+92,39.21,44.28,Morning,No Water
+87,23.58,28.04,Morning,No Water
+34,25.35,43.08,Morning,Water
+51,35.08,54.1,Evening,Water
+49,35.21,97.09,Morning,Water
+41,22.78,86.08,Morning,No Water
+6,37.57,88.72,Evening,Water
+73,35.44,49.72,Morning,No Water
+99,34.27,36.88,Morning,No Water
+88,34.01,66.05,Morning,No Water
+24,27.3,46.76,Morning,Water
+2,16.83,77.93,Evening,Water
+50,23.72,46.19,Midday,Water
+75,36.97,55.46,Morning,No Water
+28,18.9,92.38,Midday,Water
+100,18.44,20.99,Midday,No Water
+20,26.27,31.05,Midday,Water
+5,37.65,53.3,Morning,Water
+23,36.73,46.02,Morning,Water
+94,31.62,89.19,Evening,No Water
+39,15.66,57.57,Morning,No Water
+25,20.46,72.52,Evening,Water
+59,28.99,36.28,Evening,Water
+65,31.2,88.76,Evening,No Water
+17,25.69,90.7,Evening,Water
+8,22.95,71.74,Midday,Water
+66,39.87,74.3,Morning,No Water
+10,17.06,26.81,Morning,Water
+20,39.1,30.27,Evening,Water
+10,37.43,66.21,Midday,Water
+82,26.0,69.47,Evening,No Water
+98,35.22,29.07,Morning,No Water
+41,25.43,31.58,Midday,Water
+53,18.88,88.09,Morning,No Water
+58,24.12,34.67,Midday,Water
+47,34.44,95.63,Midday,Water
+65,26.48,40.02,Morning,No Water
+54,38.83,23.94,Morning,Water
+87,37.71,28.45,Evening,No Water
+42,25.27,77.76,Evening,No Water
+64,35.37,60.2,Midday,No Water
+33,37.56,90.8,Morning,Water
+15,39.9,60.2,Morning,Water
+22,32.25,46.53,Midday,Water
+58,26.59,40.81,Evening,Water
+51,23.43,52.66,Midday,No Water
+58,20.09,40.7,Midday,Water
+100,31.48,74.88,Midday,No Water
+92,25.56,41.24,Evening,No Water
+97,32.16,85.55,Morning,No Water
+49,21.81,86.37,Midday,No Water
+36,37.53,25.33,Evening,Water
+95,20.63,59.66,Evening,No Water
+73,18.55,62.39,Midday,No Water
+54,28.38,69.71,Evening,No Water
+90,36.16,69.77,Morning,No Water
+50,16.41,88.99,Evening,No Water
+27,21.16,41.35,Evening,Water
+51,33.42,92.11,Evening,Water
+64,28.52,33.41,Midday,No Water
+81,26.88,63.37,Morning,No Water
+17,18.8,45.38,Morning,Water
+35,36.93,83.5,Midday,Water
+72,37.23,58.74,Midday,No Water
+34,22.68,73.78,Midday,No Water
+27,32.64,99.28,Morning,Water
+54,39.66,99.16,Evening,Water
+73,34.2,72.87,Midday,No Water
+69,27.74,86.73,Evening,No Water
+49,31.79,25.64,Evening,Water
+27,31.43,91.54,Evening,Water
+8,19.59,40.89,Morning,Water
+3,21.78,86.72,Midday,Water
+7,28.33,82.48,Midday,Water
+15,18.05,34.54,Evening,Water
+98,28.14,89.54,Evening,No Water
+19,22.08,65.16,Midday,Water
+4,24.78,34.43,Midday,Water
+84,28.82,45.43,Morning,No Water
+63,34.54,36.43,Morning,No Water
+42,21.68,32.85,Evening,Water
+70,23.96,21.1,Evening,No Water
+7,34.82,40.63,Evening,Water
+19,36.69,98.04,Midday,Water
+56,18.42,66.19,Evening,No Water
+3,35.86,28.79,Morning,Water
+41,27.5,34.52,Evening,Water
+41,26.79,55.54,Morning,No Water
+1,24.37,28.06,Morning,Water
+85,24.83,33.35,Midday,No Water
+84,34.47,41.07,Evening,No Water
+43,30.73,91.58,Morning,Water
+83,30.38,48.28,Morning,No Water
+62,36.21,63.3,Midday,No Water
+54,23.61,66.77,Evening,No Water
+47,35.94,98.68,Morning,Water
+60,33.67,96.97,Morning,No Water
+96,17.1,67.95,Midday,No Water
+59,19.39,59.4,Morning,No Water
+38,34.1,57.17,Evening,Water
+61,31.14,61.44,Evening,No Water
+1,21.57,63.53,Morning,Water
+44,33.15,32.63,Morning,Water
+50,31.22,41.49,Midday,Water
+9,15.89,74.14,Evening,Water
+15,19.27,39.78,Midday,Water
+27,28.9,36.11,Morning,Water
+87,23.58,54.7,Morning,No Water
+98,17.31,75.7,Midday,No Water
+57,35.46,73.97,Evening,Water
+84,20.88,97.96,Morning,No Water
+2,39.06,95.38,Morning,Water
+78,25.37,36.6,Morning,No Water
+89,20.99,36.06,Midday,No Water
+13,30.79,43.54,Evening,Water
+78,34.56,59.3,Midday,No Water
+55,28.59,57.44,Evening,No Water
+80,37.19,23.43,Midday,No Water
+33,15.85,95.26,Evening,No Water
+76,15.06,44.18,Midday,No Water
+51,39.17,37.07,Midday,Water
+72,24.79,65.47,Midday,No Water
+81,33.6,24.0,Midday,No Water
+95,21.59,26.03,Morning,No Water
+48,35.14,63.22,Morning,Water
+41,28.72,83.23,Evening,No Water
+60,19.2,43.66,Midday,No Water
+21,21.43,29.33,Midday,Water
+62,27.36,27.44,Evening,No Water
+35,31.91,26.7,Morning,Water
+55,33.15,89.88,Midday,Water
+98,16.17,86.31,Evening,No Water
+61,27.59,71.37,Evening,No Water
+73,35.86,23.35,Evening,No Water
+3,35.7,28.29,Midday,Water
+40,31.2,54.02,Evening,Water
+33,37.2,83.62,Midday,Water
+38,29.77,44.98,Midday,Water
+48,37.08,40.11,Evening,Water
+36,16.68,98.21,Evening,No Water
+51,28.31,64.9,Midday,No Water
+0,34.13,43.76,Evening,Water
+21,27.41,98.97,Midday,Water
+49,39.29,35.12,Evening,Water
+39,27.42,45.32,Evening,Water
+9,37.67,92.44,Midday,Water
+82,21.94,84.43,Midday,No Water
+96,39.03,40.2,Morning,No Water
+38,17.87,59.49,Midday,No Water
+61,15.87,38.94,Morning,No Water
+90,39.5,25.85,Morning,No Water
+48,26.99,99.02,Evening,No Water
+2,27.69,90.26,Morning,Water
+58,27.4,98.07,Morning,No Water
+28,20.91,70.65,Morning,Water
+27,39.51,64.81,Evening,Water
+18,16.35,29.92,Midday,Water
+78,26.01,77.67,Morning,No Water
+67,26.38,49.74,Evening,No Water
+76,29.78,81.68,Evening,No Water
+51,23.81,41.13,Midday,Water
+89,29.77,79.78,Midday,No Water
+27,34.83,93.49,Midday,Water
+88,36.15,92.14,Evening,No Water
+8,37.49,52.27,Midday,Water
+22,38.41,38.62,Evening,Water
+29,26.56,99.91,Morning,Water
+60,30.97,45.92,Midday,No Water
+84,31.57,83.81,Evening,No Water
+26,39.05,48.9,Evening,Water
+35,22.66,71.45,Midday,No Water
+33,26.79,22.36,Morning,Water
+66,25.77,53.9,Morning,No Water
+28,31.19,55.09,Evening,Water
+29,30.57,50.48,Evening,Water
+74,16.45,73.06,Midday,No Water
+98,34.32,43.4,Midday,No Water
+73,26.32,95.84,Morning,No Water
+71,35.02,33.27,Evening,No Water
+41,31.53,79.71,Evening,Water
+14,34.31,54.73,Morning,Water
+100,38.99,31.25,Midday,No Water
+26,34.43,60.1,Evening,Water
+36,29.71,76.58,Morning,No Water
+82,38.21,34.77,Midday,No Water
+26,31.96,66.88,Morning,Water
+9,16.18,55.77,Midday,Water
+50,26.24,52.72,Evening,No Water
+34,23.9,61.76,Evening,No Water
+1,26.38,32.1,Midday,Water
+40,16.84,28.36,Morning,Water
+81,28.2,97.25,Midday,No Water
+41,32.61,80.41,Morning,Water
+73,29.35,51.84,Morning,No Water
+95,26.85,35.19,Midday,No Water
+29,15.52,46.9,Evening,Water
+39,16.75,77.7,Evening,No Water
+50,20.66,61.39,Morning,No Water
+36,27.58,85.5,Midday,No Water
+26,33.44,78.21,Midday,Water
+91,16.82,36.59,Morning,No Water
+10,37.15,65.25,Morning,Water
+91,25.24,29.69,Morning,No Water
+98,28.13,73.73,Midday,No Water
+94,33.28,81.75,Midday,No Water
+69,25.52,39.39,Midday,No Water
+28,16.8,85.43,Midday,Water
+59,27.64,84.84,Midday,No Water
+89,30.52,99.59,Morning,No Water
+80,29.91,23.76,Midday,No Water
+14,26.05,25.09,Morning,Water
+14,17.2,34.18,Midday,Water
+100,17.6,59.32,Evening,No Water
+70,23.45,31.34,Morning,No Water
+13,24.08,46.65,Midday,Water
+31,34.47,41.19,Morning,Water
+53,30.66,64.88,Midday,Water
+17,17.64,37.53,Midday,Water
+71,33.99,87.11,Evening,No Water
+53,27.46,39.2,Midday,Water
+43,24.74,92.92,Midday,No Water
+23,27.76,24.62,Morning,Water
+32,25.22,73.69,Midday,No Water
+3,36.83,62.78,Morning,Water
+26,34.29,28.21,Evening,Water
+45,25.25,67.95,Evening,No Water
+94,19.11,60.17,Evening,No Water
+56,23.81,84.71,Midday,No Water
+50,23.98,47.12,Evening,Water
+86,33.22,46.14,Midday,No Water
+46,28.81,49.95,Midday,Water
+6,20.38,67.69,Evening,Water
+42,16.83,45.54,Midday,Water
+43,23.26,84.1,Midday,No Water
+85,21.35,81.73,Evening,No Water
+70,30.49,78.67,Morning,No Water
+78,28.07,33.96,Evening,No Water
+36,35.27,41.21,Evening,Water
+52,17.51,64.51,Evening,No Water
+73,25.24,22.41,Evening,No Water
+21,26.35,50.68,Evening,Water
+13,35.65,50.58,Evening,Water
+15,16.9,34.94,Evening,Water
+64,27.56,45.11,Evening,No Water
+55,28.87,27.51,Evening,Water
+57,22.72,84.35,Morning,No Water
+8,36.65,35.97,Evening,Water
+64,28.94,98.84,Evening,No Water
+17,31.71,73.85,Midday,Water
+18,24.64,91.76,Midday,Water
+99,39.1,96.68,Evening,No Water
+39,17.05,81.74,Morning,No Water
+76,16.06,68.49,Evening,No Water
+1,25.11,95.9,Morning,Water
+21,22.66,76.36,Midday,Water
+56,16.22,50.38,Evening,No Water
+53,22.19,88.27,Midday,No Water
+32,23.08,73.68,Midday,No Water
+53,36.62,48.46,Evening,Water
+33,20.05,82.65,Evening,No Water
+57,28.58,49.69,Evening,Water
+49,36.8,51.64,Midday,Water
+57,24.15,46.93,Morning,Water
+91,25.65,59.8,Evening,No Water
+25,29.56,33.54,Evening,Water
+15,35.29,31.79,Morning,Water
+49,29.71,89.81,Evening,No Water
+48,35.07,30.68,Morning,Water
+33,34.49,34.74,Midday,Water
+99,27.16,64.9,Morning,No Water
+88,21.11,48.29,Midday,No Water
+52,34.54,24.72,Evening,Water
+89,17.75,56.55,Midday,No Water
+4,23.39,35.79,Morning,Water
+28,33.93,77.09,Morning,Water
+30,15.77,98.1,Evening,No Water
+12,22.98,23.63,Morning,Water
+71,33.37,31.29,Evening,No Water
+62,37.43,92.53,Midday,No Water
+78,25.32,63.47,Morning,No Water
+23,29.56,64.36,Midday,Water
+47,38.72,59.3,Morning,Water
+25,39.16,56.34,Midday,Water
+59,38.19,88.68,Morning,Water
+52,26.78,63.79,Evening,No Water
+67,28.78,38.42,Evening,No Water
+35,34.18,78.34,Evening,Water
+95,25.38,64.17,Midday,No Water
+78,35.86,43.17,Morning,No Water
+31,34.04,26.4,Evening,Water
+17,34.81,95.15,Evening,Water
+34,27.08,65.88,Midday,No Water
+26,28.06,99.28,Morning,Water
+78,35.9,36.84,Midday,No Water
+50,33.94,59.14,Evening,Water
+43,29.15,72.61,Midday,No Water
+68,17.36,85.41,Morning,No Water
+52,19.06,25.56,Morning,Water
+14,29.25,44.32,Morning,Water
+100,35.8,98.7,Morning,No Water
+35,38.16,82.95,Morning,Water
+4,25.12,89.75,Evening,Water
+10,30.07,39.04,Evening,Water
+63,38.22,96.45,Midday,No Water
+57,15.24,67.2,Midday,No Water
+100,31.77,46.6,Morning,No Water
+77,35.84,37.69,Midday,No Water
+54,21.31,46.81,Midday,Water
+31,29.88,78.29,Evening,No Water
+17,22.14,28.25,Midday,Water
+4,35.71,77.22,Midday,Water
+85,33.23,40.22,Evening,No Water
+68,30.06,87.04,Midday,No Water
+91,34.36,57.84,Morning,No Water
+7,34.31,88.77,Evening,Water
+39,24.64,39.53,Evening,Water
+97,39.75,34.07,Evening,No Water
+91,22.87,81.12,Morning,No Water
+53,36.72,22.74,Midday,Water
+6,23.31,56.08,Midday,Water
+59,38.67,84.75,Evening,Water
+98,33.08,95.41,Midday,No Water
+74,15.2,70.15,Midday,No Water
+66,17.23,82.92,Morning,No Water
+1,34.59,25.41,Morning,Water
+91,39.87,97.21,Midday,No Water
+35,23.25,23.39,Morning,Water
+44,33.9,33.74,Evening,Water
+58,25.73,59.59,Midday,No Water
+58,33.36,39.32,Midday,Water
+76,35.87,82.34,Morning,No Water
+56,24.71,60.15,Midday,No Water
+48,20.6,49.58,Midday,Water
+26,16.93,64.24,Morning,Water
+51,20.66,31.5,Morning,Water
+7,27.67,80.77,Morning,Water
+24,36.46,41.34,Midday,Water
+31,17.72,76.61,Evening,No Water
+27,35.39,27.8,Evening,Water
+59,32.67,45.69,Midday,Water
+81,39.16,98.77,Midday,No Water
+9,21.79,85.05,Evening,Water
+13,21.98,39.15,Evening,Water
+95,38.42,26.69,Midday,No Water
+24,23.5,58.53,Morning,Water
+39,16.16,46.04,Evening,Water
+55,20.54,79.73,Morning,No Water
+80,29.56,62.72,Morning,No Water
+54,38.06,21.63,Evening,Water
+77,26.66,22.3,Morning,No Water
+32,15.82,99.99,Morning,No Water
+71,39.98,30.85,Midday,No Water
+41,32.73,21.12,Midday,Water
+79,21.37,93.92,Midday,No Water
+87,29.67,87.54,Evening,No Water
+60,39.63,54.75,Evening,No Water
+20,29.7,54.05,Morning,Water
+86,24.64,45.37,Midday,No Water
+50,16.28,98.52,Morning,No Water
+55,37.04,71.27,Morning,Water
+60,15.64,78.04,Evening,No Water
+77,20.66,27.87,Midday,No Water
+26,28.94,74.38,Morning,Water
+54,37.19,42.72,Morning,Water
+25,39.47,75.06,Midday,Water
+67,30.59,80.08,Evening,No Water
+23,27.08,38.33,Morning,Water
+92,25.64,39.82,Morning,No Water
+85,20.99,53.75,Evening,No Water
+25,39.73,78.18,Morning,Water
+24,28.37,24.55,Midday,Water
+48,30.49,79.2,Evening,Water
+44,32.2,45.41,Morning,Water
+1,17.38,37.22,Evening,Water
+85,31.27,27.33,Morning,No Water
+30,25.56,79.8,Morning,No Water
+94,37.86,38.98,Morning,No Water
+49,35.24,87.11,Morning,Water
+61,35.74,72.07,Evening,No Water
+66,24.73,61.96,Midday,No Water
+68,30.07,62.08,Morning,No Water
+90,18.94,36.54,Evening,No Water
+56,37.66,49.72,Morning,Water
+61,28.98,30.88,Midday,No Water
+11,31.97,85.01,Midday,Water
+79,30.88,80.39,Evening,No Water
+81,34.59,58.99,Midday,No Water
+17,36.25,87.72,Evening,Water
+82,23.52,40.63,Morning,No Water
+44,15.27,73.8,Midday,No Water
+38,20.06,67.67,Midday,No Water
+5,19.8,63.23,Midday,Water
+32,22.62,34.47,Morning,Water
+7,39.87,51.99,Midday,Water
+72,33.53,28.99,Evening,No Water
+93,35.51,70.71,Midday,No Water
+94,17.43,82.17,Morning,No Water
+2,28.58,78.19,Morning,Water
+77,28.38,49.2,Evening,No Water
+59,25.68,64.37,Evening,No Water
+62,33.43,72.89,Midday,No Water
+12,23.78,56.13,Evening,Water
+3,29.08,88.23,Midday,Water
+99,30.42,76.48,Evening,No Water
+9,38.19,73.89,Evening,Water
+60,24.77,31.31,Midday,No Water
+50,32.28,26.48,Midday,Water
+27,17.72,52.36,Midday,Water
+6,28.99,67.0,Midday,Water
+86,25.02,39.48,Evening,No Water
+95,25.49,93.66,Morning,No Water
+86,17.76,64.4,Morning,No Water
+27,29.66,24.99,Midday,Water
+79,34.43,85.76,Evening,No Water
+26,16.19,37.57,Midday,Water
+65,24.39,94.57,Midday,No Water
+2,15.44,51.32,Morning,Water
+92,31.43,43.5,Midday,No Water
+51,26.05,95.22,Morning,No Water
+74,26.15,27.1,Midday,No Water
+20,16.62,68.18,Morning,Water
+93,25.18,42.0,Midday,No Water
+51,17.09,78.42,Midday,No Water
+9,16.91,75.17,Midday,Water
+86,23.03,52.06,Morning,No Water
+60,32.77,89.54,Morning,No Water
+91,24.55,47.13,Evening,No Water
+70,21.26,92.47,Evening,No Water
+65,38.87,50.38,Midday,No Water
+1,37.26,96.74,Evening,Water
+24,37.29,41.09,Morning,Water
+99,16.68,77.94,Evening,No Water
+21,25.97,77.27,Evening,Water
+64,29.78,65.51,Morning,No Water
+9,36.35,55.42,Morning,Water
+19,35.02,29.03,Morning,Water
+93,36.77,21.91,Morning,No Water
+67,30.8,45.03,Midday,No Water
+17,26.06,94.92,Evening,Water
+54,29.46,71.83,Morning,No Water
+85,18.0,39.74,Morning,No Water
+46,24.7,23.87,Morning,Water
+44,39.26,56.78,Evening,Water
+13,29.49,67.49,Evening,Water
+91,22.64,92.21,Morning,No Water
+68,32.33,79.89,Evening,No Water
+81,18.27,26.19,Midday,No Water
+87,24.98,72.7,Evening,No Water
+98,17.28,34.14,Evening,No Water
+9,35.84,89.93,Morning,Water
+14,24.92,75.31,Evening,Water
+72,24.25,85.27,Morning,No Water
+85,27.72,33.73,Morning,No Water
+22,17.65,86.45,Morning,Water
+59,27.26,38.96,Evening,Water
+80,17.63,76.53,Midday,No Water
+39,37.63,44.48,Evening,Water
+30,35.96,43.43,Evening,Water
+87,27.49,46.59,Midday,No Water
+11,16.98,22.6,Midday,Water
+84,32.85,51.61,Morning,No Water
+89,27.23,63.39,Morning,No Water
+20,23.93,56.95,Morning,Water
+33,29.46,97.72,Evening,No Water
+75,25.9,56.78,Midday,No Water
+30,26.14,54.49,Morning,No Water
+47,37.15,25.23,Morning,Water
+23,23.5,21.83,Midday,Water
+96,31.87,88.81,Midday,No Water
+47,16.07,30.92,Evening,Water
+27,20.35,28.47,Midday,Water
+49,35.35,27.63,Morning,Water
+60,21.84,25.75,Evening,No Water
+54,23.61,75.78,Midday,No Water
+54,18.94,48.74,Evening,Water
+36,20.54,46.87,Evening,Water
+41,37.97,40.27,Midday,Water
+13,19.28,96.67,Midday,Water
+36,25.12,37.66,Evening,Water
+66,37.15,57.67,Midday,No Water
+23,22.9,53.04,Midday,Water
+35,28.08,48.09,Midday,Water
+39,33.9,90.06,Midday,Water
+44,26.68,50.46,Evening,No Water
+74,35.09,27.14,Evening,No Water
+17,23.77,84.29,Morning,Water
+47,34.64,65.85,Morning,Water
+72,24.07,81.6,Evening,No Water
+94,27.51,36.99,Midday,No Water
+38,22.72,77.87,Morning,No Water
+26,17.16,46.95,Morning,Water
+60,30.37,24.82,Morning,No Water
+44,32.02,92.03,Evening,Water
+92,16.03,51.05,Midday,No Water
+61,25.21,45.83,Morning,No Water
+2,35.39,80.06,Morning,Water
+99,28.16,72.54,Morning,No Water
+68,27.62,48.67,Morning,No Water
+11,32.91,38.48,Evening,Water
+0,22.61,90.67,Evening,Water
+90,39.67,49.01,Midday,No Water
+66,29.04,44.31,Evening,No Water
+44,17.82,69.35,Midday,No Water
+46,23.5,55.59,Evening,No Water
+65,18.95,50.93,Midday,No Water
+17,15.5,75.13,Midday,Water
+55,37.77,91.67,Morning,Water
+26,30.66,33.63,Midday,Water
+78,30.66,81.18,Midday,No Water
+69,36.67,25.14,Midday,No Water
+34,31.38,96.67,Morning,Water
+22,39.41,42.02,Morning,Water
+47,20.58,47.66,Midday,Water
+78,23.24,62.16,Evening,No Water
+84,28.78,88.26,Morning,No Water
+51,21.3,66.57,Evening,No Water
+45,37.11,52.05,Morning,Water
+80,36.49,92.37,Midday,No Water
+64,32.6,87.26,Morning,No Water
+4,18.14,68.39,Morning,Water
+61,35.39,60.82,Evening,No Water
+31,38.94,43.15,Morning,Water
+71,39.9,65.45,Midday,No Water
+87,38.26,33.41,Morning,No Water
+0,25.87,53.97,Midday,Water
+42,24.9,42.2,Midday,Water
+87,19.5,95.54,Morning,No Water
+98,35.73,93.39,Morning,No Water
+55,35.8,80.27,Evening,Water
+59,26.96,86.6,Morning,No Water
+84,17.24,73.4,Morning,No Water
+94,19.82,64.29,Midday,No Water
+16,23.28,47.92,Evening,Water
+77,33.44,89.35,Evening,No Water
+94,15.05,46.41,Morning,No Water
+0,20.75,23.27,Midday,Water
+4,27.85,39.33,Morning,Water
+79,32.67,37.64,Midday,No Water
+2,19.17,92.52,Morning,Water
+46,15.05,20.65,Evening,Water
+85,25.42,50.5,Morning,No Water
+45,34.16,85.5,Morning,Water
+88,32.21,52.84,Midday,No Water
+63,35.76,60.62,Midday,No Water
+67,17.32,24.74,Evening,No Water
+10,22.17,47.47,Evening,Water
+39,21.99,31.08,Midday,Water
+0,27.55,87.41,Midday,Water
+65,35.19,70.77,Midday,No Water
+18,22.11,54.9,Morning,Water
+71,36.17,80.33,Midday,No Water
+11,22.44,61.48,Evening,Water
+62,28.1,57.68,Morning,No Water
+52,26.41,29.11,Evening,Water
+56,39.91,37.33,Morning,Water
+66,34.04,20.82,Midday,No Water
+44,24.17,68.48,Midday,No Water
+58,27.34,62.91,Evening,No Water
+36,29.24,28.36,Morning,Water
+30,35.59,80.32,Evening,Water
+48,35.86,36.37,Morning,Water
+41,37.26,61.21,Evening,Water
+93,17.87,54.33,Midday,No Water
+67,30.33,91.13,Evening,No Water
+34,24.13,56.52,Evening,No Water
+70,31.69,47.4,Morning,No Water
+4,27.85,56.77,Morning,Water
+71,28.36,31.2,Evening,No Water
+33,21.77,85.28,Morning,No Water
+77,28.93,82.53,Evening,No Water
+19,34.94,64.0,Evening,Water
+42,38.49,56.12,Morning,Water
+75,38.21,72.09,Evening,No Water
+93,38.44,51.63,Midday,No Water
+21,37.89,96.68,Morning,Water
+41,16.49,60.01,Evening,No Water
+70,37.11,72.91,Morning,No Water
+41,24.74,66.65,Morning,No Water
+36,24.37,87.99,Midday,No Water
+96,38.67,50.42,Morning,No Water
+9,23.5,21.22,Morning,Water
+37,24.38,92.78,Midday,No Water
+86,30.95,91.98,Midday,No Water
+46,30.46,69.38,Evening,Water
+88,33.06,80.18,Morning,No Water
+37,30.35,81.79,Morning,Water
+56,25.09,95.45,Morning,No Water
+37,28.02,71.53,Morning,No Water
+19,15.67,49.92,Morning,Water
+98,18.37,92.85,Evening,No Water
+51,17.15,49.92,Midday,Water
+53,30.32,99.56,Morning,Water
+72,27.55,98.71,Midday,No Water
+77,33.74,94.38,Evening,No Water
+86,30.29,80.09,Midday,No Water
+1,21.87,96.45,Morning,Water
+22,33.32,95.06,Midday,Water
+23,24.12,73.26,Morning,Water
+61,15.78,26.02,Midday,No Water
+73,33.85,32.64,Midday,No Water
+36,29.17,51.36,Midday,No Water
+46,26.09,51.14,Morning,No Water
+64,17.57,65.61,Morning,No Water
+53,25.19,69.44,Midday,No Water
+94,31.89,63.76,Midday,No Water
+21,35.39,82.2,Morning,Water
+82,31.1,77.49,Morning,No Water
+77,17.96,93.38,Evening,No Water
+8,28.13,74.19,Midday,Water
+26,39.54,72.51,Evening,Water
+61,26.3,65.27,Midday,No Water
+82,24.93,67.0,Midday,No Water
+0,28.62,44.31,Morning,Water
+58,32.67,85.69,Morning,Water
+80,29.36,34.68,Morning,No Water
+8,15.72,31.02,Morning,Water
+47,27.72,43.97,Midday,Water
+82,22.0,53.69,Morning,No Water
+5,26.55,72.42,Morning,Water
+19,34.91,77.15,Evening,Water
+84,28.3,76.09,Midday,No Water
+17,38.52,96.68,Midday,Water
+41,26.05,51.11,Morning,No Water
+48,22.52,23.5,Midday,Water
+8,28.99,85.41,Morning,Water
+63,33.12,53.66,Midday,No Water
+67,35.08,47.54,Midday,No Water
+43,25.56,90.88,Midday,No Water
+99,15.3,43.72,Midday,No Water
+54,39.12,60.34,Morning,Water
+45,16.88,24.77,Evening,Water
+21,28.86,44.43,Evening,Water
+10,24.9,77.14,Midday,Water
+24,32.33,45.05,Evening,Water
+56,21.54,40.74,Midday,Water
+65,39.56,60.39,Morning,No Water
+94,39.85,91.74,Morning,No Water
+30,39.59,37.44,Morning,Water
+62,21.09,31.35,Morning,No Water
+36,21.78,43.12,Morning,Water
+48,25.12,66.67,Midday,No Water
+28,27.46,21.06,Morning,Water
+66,36.14,68.68,Morning,No Water
+17,23.25,69.93,Morning,Water
+47,21.63,26.49,Midday,Water
+29,19.55,53.17,Morning,Water
+42,29.46,96.24,Evening,No Water
+73,38.29,36.42,Evening,No Water
+2,34.86,59.1,Evening,Water
+95,15.87,30.35,Midday,No Water
+90,19.68,65.09,Morning,No Water
+71,18.33,97.03,Morning,No Water
+11,23.81,69.21,Morning,Water
+94,34.98,74.96,Evening,No Water
+62,27.72,55.49,Morning,No Water
+71,16.19,52.03,Midday,No Water
+22,24.59,40.75,Morning,Water
+87,31.46,93.65,Midday,No Water
+15,29.91,93.74,Evening,Water
+53,27.32,26.38,Midday,Water
+4,35.81,91.84,Midday,Water
+91,19.08,99.76,Evening,No Water
+71,39.83,63.38,Morning,No Water
+7,26.8,38.73,Midday,Water
+8,34.31,80.03,Evening,Water
+35,38.83,36.75,Midday,Water
+18,20.1,95.95,Morning,Water
+82,28.44,52.02,Morning,No Water
+79,37.09,75.62,Morning,No Water
+91,35.88,70.6,Midday,No Water
+21,23.47,64.34,Midday,Water
+33,37.53,84.03,Evening,Water
+85,39.77,90.44,Evening,No Water
+53,30.96,26.59,Evening,Water
+39,18.41,40.72,Evening,Water
+8,37.64,80.95,Evening,Water
+43,19.08,70.3,Midday,No Water
+82,19.3,79.12,Evening,No Water
+70,24.04,60.27,Midday,No Water
+56,28.46,95.02,Midday,No Water
+56,16.86,87.23,Morning,No Water
+35,38.53,70.47,Midday,Water
+44,26.03,40.3,Midday,Water
+37,19.64,91.85,Midday,No Water
+87,19.67,22.88,Midday,No Water
+90,29.37,67.84,Evening,No Water
+42,27.38,37.75,Midday,Water
+75,30.22,91.62,Evening,No Water
+22,24.03,33.61,Midday,Water
+97,33.88,41.79,Morning,No Water
+33,28.87,21.68,Morning,Water
+74,23.89,84.1,Evening,No Water
+6,31.58,45.45,Evening,Water
+88,35.63,89.57,Midday,No Water
+23,20.29,86.14,Evening,Water
+6,35.77,37.72,Evening,Water
+31,29.53,84.15,Evening,No Water
+20,32.43,96.03,Morning,Water
+44,30.53,99.79,Midday,Water
+69,17.87,38.69,Morning,No Water
+0,27.44,74.41,Evening,Water
+74,31.71,35.38,Evening,No Water
+63,22.71,72.22,Morning,No Water
+0,25.34,67.06,Evening,Water
+38,30.57,55.66,Midday,Water
+30,19.54,63.44,Midday,No Water
+8,31.16,64.2,Midday,Water
+67,19.09,83.02,Midday,No Water
+84,24.6,74.82,Midday,No Water
+87,26.92,48.84,Evening,No Water
+57,38.43,45.58,Midday,Water
+38,25.19,29.22,Morning,Water
+0,22.19,83.45,Midday,Water
+55,33.09,48.16,Evening,Water
+82,22.7,97.87,Evening,No Water
+80,38.84,88.96,Morning,No Water
+55,22.71,40.04,Evening,Water
+85,27.02,24.07,Morning,No Water
+15,25.11,44.12,Morning,Water
+72,16.15,24.39,Midday,No Water
+54,28.63,70.94,Midday,No Water
+56,17.8,47.96,Morning,Water
+27,38.56,85.78,Evening,Water
+43,18.02,54.97,Evening,No Water
+89,38.9,48.53,Midday,No Water
+99,39.2,79.01,Morning,No Water
+82,22.82,95.58,Morning,No Water
+43,35.77,20.27,Morning,Water
+85,19.42,63.67,Evening,No Water
+97,34.26,73.85,Midday,No Water
+54,22.87,56.8,Midday,No Water
+5,36.68,74.27,Midday,Water
+30,37.06,98.26,Morning,Water
+84,23.44,88.12,Morning,No Water
+68,37.81,31.97,Morning,No Water
+47,24.24,83.86,Evening,No Water
+6,16.02,79.37,Morning,Water
+81,31.98,49.16,Morning,No Water
+96,18.9,88.22,Midday,No Water
+38,28.5,63.68,Midday,No Water
+77,34.27,83.73,Evening,No Water
+59,21.64,48.32,Evening,Water
+30,26.76,31.61,Morning,Water
+35,20.89,42.1,Evening,Water
+28,26.97,27.73,Evening,Water
+36,34.02,21.4,Evening,Water
+18,39.01,99.5,Evening,Water
+45,32.35,54.78,Morning,Water
+45,30.2,98.2,Midday,Water
+73,15.44,32.47,Morning,No Water
+63,31.09,49.31,Evening,No Water
+90,35.2,99.39,Morning,No Water
+25,26.94,49.64,Evening,Water
+11,24.28,36.46,Midday,Water
+89,18.02,53.98,Midday,No Water
+40,27.74,40.46,Evening,Water
+67,28.38,86.24,Midday,No Water
+33,25.56,68.86,Midday,No Water
+34,37.41,56.55,Morning,Water
+36,35.84,20.61,Evening,Water
+61,25.97,85.59,Evening,No Water
+1,15.49,82.58,Morning,Water
+34,18.98,31.02,Evening,Water
+20,39.39,43.18,Morning,Water
+20,23.97,88.5,Midday,Water
+11,26.19,21.65,Midday,Water
+54,16.29,53.13,Midday,No Water
+16,15.24,72.13,Morning,Water
+72,27.61,32.36,Midday,No Water
+33,36.21,20.51,Evening,Water
+83,33.52,65.05,Midday,No Water
+41,35.92,79.61,Morning,Water
+84,32.17,73.07,Midday,No Water
+51,36.14,48.23,Morning,Water
+65,24.07,41.71,Midday,No Water
+93,30.52,34.92,Evening,No Water
+29,20.97,61.31,Evening,Water
+32,37.91,77.45,Evening,Water
+44,25.97,59.25,Morning,No Water
+57,19.94,58.84,Morning,No Water
+63,24.87,74.27,Morning,No Water
+21,33.01,95.1,Midday,Water
+80,18.74,20.42,Morning,No Water
+25,18.83,71.06,Morning,Water
+11,33.97,60.02,Evening,Water
+71,30.8,43.19,Evening,No Water
+54,30.06,97.72,Midday,Water
+59,36.15,38.19,Midday,Water
+61,19.87,53.59,Midday,No Water
+96,29.31,75.02,Midday,No Water
+35,24.99,75.93,Morning,No Water
+18,26.74,86.27,Evening,Water
+97,18.32,77.87,Evening,No Water
+86,34.01,89.59,Morning,No Water
+81,39.59,28.35,Morning,No Water
+34,34.8,67.57,Evening,Water
+81,36.08,95.84,Midday,No Water
+56,25.24,73.03,Evening,No Water
+42,32.54,90.28,Evening,Water
+5,30.84,23.25,Morning,Water
+43,34.97,38.85,Morning,Water
+40,39.29,81.25,Morning,Water
+73,36.78,20.49,Midday,No Water
+0,23.1,98.79,Morning,Water
+42,34.38,25.4,Evening,Water
+29,25.19,65.59,Morning,Water
+80,17.24,86.34,Midday,No Water
+26,34.41,41.67,Morning,Water
+29,37.18,37.77,Midday,Water
+18,37.32,69.7,Evening,Water
+52,30.56,71.94,Midday,Water
+82,25.33,57.81,Evening,No Water
+18,15.52,23.92,Evening,Water
+20,31.58,66.66,Morning,Water
+32,22.26,30.72,Evening,Water
+45,22.8,44.6,Evening,Water
+32,33.86,24.04,Morning,Water
+14,16.48,23.73,Evening,Water
+24,34.52,98.1,Midday,Water
+51,15.0,33.45,Midday,Water
+22,33.0,68.68,Evening,Water
+2,30.13,92.74,Midday,Water
+8,21.9,73.93,Evening,Water
+7,26.83,56.66,Midday,Water
+52,25.45,64.71,Morning,No Water
+60,28.15,77.71,Morning,No Water
+50,37.58,41.01,Midday,Water
+74,19.62,64.47,Morning,No Water
+93,17.27,49.55,Evening,No Water
+41,34.17,75.24,Midday,Water
+57,31.24,69.68,Morning,Water
+80,23.35,71.36,Morning,No Water
+76,26.33,34.25,Morning,No Water
+89,16.05,50.81,Morning,No Water
+70,32.79,32.15,Evening,No Water
+14,39.02,62.59,Morning,Water
+20,35.59,73.72,Evening,Water
+74,18.05,52.09,Morning,No Water
+29,20.27,30.49,Morning,Water
+47,22.9,68.58,Morning,No Water
+98,34.7,25.64,Midday,No Water
+40,16.61,44.38,Midday,Water
+32,36.74,24.04,Morning,Water
+47,16.85,27.71,Midday,Water
+76,30.9,49.03,Evening,No Water
+96,37.2,69.76,Evening,No Water
+27,26.33,38.89,Midday,Water
+5,37.92,64.13,Morning,Water
+59,24.9,92.88,Midday,No Water
+53,29.28,89.94,Evening,No Water
+32,19.87,52.42,Morning,No Water
+68,25.32,20.8,Midday,No Water
+73,38.97,76.76,Midday,No Water
+42,28.67,74.42,Evening,No Water
+71,35.37,79.36,Morning,No Water
+32,27.6,65.93,Morning,No Water
+9,38.58,63.1,Midday,Water
+15,29.67,51.84,Morning,Water
+66,16.07,69.16,Morning,No Water
+36,25.14,26.25,Morning,Water
+87,18.04,84.8,Midday,No Water
+53,38.03,22.51,Midday,Water
+40,23.93,93.07,Midday,No Water
+89,22.19,85.98,Evening,No Water
+37,16.1,93.29,Midday,No Water
+32,30.46,58.99,Midday,Water
+54,31.92,63.89,Evening,Water
+75,35.11,57.55,Midday,No Water
+9,19.91,40.54,Midday,Water
+28,15.74,68.14,Evening,Water
+85,29.71,94.21,Morning,No Water
+94,29.14,78.48,Midday,No Water
+59,28.29,69.94,Morning,No Water
+87,19.11,21.69,Midday,No Water
+40,33.01,69.63,Midday,Water
+3,18.12,97.91,Midday,Water
+37,20.2,22.1,Evening,Water
+61,18.49,43.54,Midday,No Water
+23,26.5,96.22,Midday,Water
+45,31.55,35.85,Evening,Water
+72,32.85,34.11,Evening,No Water
+74,27.41,31.72,Evening,No Water
+29,29.02,88.85,Midday,Water
+13,39.97,79.56,Midday,Water
+8,31.31,69.87,Morning,Water
+76,32.47,69.59,Midday,No Water
+63,21.43,25.32,Midday,No Water
+95,36.96,95.36,Evening,No Water
+95,23.11,97.31,Evening,No Water
+26,24.9,34.78,Morning,Water
+25,17.25,53.35,Morning,Water
+2,38.28,34.38,Evening,Water
+41,18.73,58.88,Midday,No Water
+47,37.25,53.31,Midday,Water
+5,20.32,68.13,Evening,Water
+30,33.63,55.75,Midday,Water
+17,36.07,50.46,Morning,Water
+27,19.91,35.89,Morning,Water
+96,27.77,36.33,Evening,No Water
+25,26.2,68.52,Midday,Water
+91,23.14,27.8,Midday,No Water
+64,23.74,63.47,Evening,No Water
+89,38.3,79.22,Midday,No Water
+20,25.46,52.84,Midday,Water
+63,17.66,26.3,Midday,No Water
+94,34.38,93.74,Morning,No Water
+44,35.56,88.19,Midday,Water
+27,21.69,91.59,Evening,Water
+76,20.73,28.73,Evening,No Water
+93,25.47,63.03,Midday,No Water
+38,30.27,28.96,Midday,Water
+40,17.56,23.84,Morning,Water
+31,32.79,35.77,Morning,Water
+94,15.44,22.67,Midday,No Water
+2,16.03,83.97,Evening,Water
+53,38.47,59.94,Midday,Water
+92,25.38,93.04,Evening,No Water
+100,37.63,77.84,Morning,No Water
+45,16.02,32.88,Midday,Water
+95,28.5,65.12,Evening,No Water
+18,19.51,61.24,Midday,Water
+65,17.95,72.04,Evening,No Water
+36,25.15,24.08,Evening,Water
+82,32.4,33.3,Evening,No Water
+20,23.88,30.27,Morning,Water
+84,22.79,82.56,Morning,No Water
+87,31.06,59.81,Midday,No Water
+35,20.25,65.4,Evening,No Water
+22,31.26,77.72,Evening,Water
+89,29.82,30.91,Morning,No Water
+14,16.34,68.3,Morning,Water
+68,26.73,90.25,Midday,No Water
+43,25.08,94.57,Morning,No Water
+42,15.31,25.11,Midday,Water
+16,39.38,76.77,Midday,Water
+25,18.94,34.09,Morning,Water
+62,17.88,72.01,Morning,No Water
+12,32.58,76.86,Midday,Water
+97,36.26,39.1,Morning,No Water
+76,23.53,38.41,Evening,No Water
+60,37.22,27.84,Morning,No Water
+35,39.09,63.79,Morning,Water
+55,36.75,54.41,Evening,Water
+20,20.42,21.37,Midday,Water
+13,17.37,33.66,Morning,Water
+4,39.51,29.03,Midday,Water
+63,24.76,89.14,Morning,No Water
+88,35.25,83.36,Evening,No Water
+21,36.15,90.33,Midday,Water
+61,35.29,44.92,Morning,No Water
+18,16.73,44.24,Morning,Water
+59,36.48,76.58,Midday,Water
+16,32.9,67.29,Midday,Water
+61,39.6,24.73,Midday,No Water
+59,27.39,77.13,Evening,No Water
+77,28.32,84.0,Evening,No Water
+8,24.75,81.7,Morning,Water
+13,33.16,26.12,Evening,Water
+59,24.69,56.38,Evening,No Water
+18,29.9,89.59,Evening,Water
+90,25.82,90.56,Evening,No Water
+100,26.97,60.1,Midday,No Water
+48,19.3,76.74,Midday,No Water
+96,15.94,51.08,Evening,No Water
+40,33.21,57.0,Midday,Water
+5,38.61,84.62,Evening,Water
+6,36.09,73.92,Evening,Water
+69,23.18,51.8,Evening,No Water
+27,33.54,90.95,Midday,Water
+55,19.39,80.97,Morning,No Water
+60,30.35,98.58,Midday,No Water
+46,39.28,65.67,Midday,Water
+70,26.13,90.8,Morning,No Water
+36,27.38,30.16,Morning,Water
+6,21.32,26.21,Evening,Water
+88,31.58,73.84,Evening,No Water
+53,36.85,97.36,Midday,Water
+43,37.04,63.55,Evening,Water
+37,27.91,30.98,Evening,Water
+19,21.05,85.42,Morning,Water
+77,29.35,34.64,Midday,No Water
+3,38.61,28.6,Evening,Water
+29,17.59,65.26,Midday,Water
+46,38.46,94.33,Midday,Water
+77,34.99,86.38,Morning,No Water
+38,23.16,32.07,Midday,Water
+88,15.78,38.63,Morning,No Water
+89,20.78,41.8,Evening,No Water
+98,25.96,69.66,Midday,No Water
+3,37.31,79.28,Midday,Water
+74,25.86,40.36,Morning,No Water
+98,24.13,40.72,Morning,No Water
+76,21.93,97.74,Morning,No Water
+30,20.13,51.62,Evening,No Water
+33,29.14,33.34,Evening,Water
+16,38.6,44.73,Morning,Water
+80,32.25,75.79,Midday,No Water
+92,25.21,93.09,Morning,No Water
+19,26.61,70.5,Evening,Water
+60,17.12,60.11,Morning,No Water
+37,38.62,31.39,Midday,Water
+12,37.67,20.56,Morning,Water
+21,30.97,60.29,Midday,Water
+98,22.33,23.98,Evening,No Water
+42,36.27,71.41,Evening,Water
+10,23.68,82.22,Midday,Water
+51,18.01,26.1,Evening,Water
+82,38.69,98.37,Morning,No Water
+36,31.4,50.55,Midday,Water
+15,15.39,44.17,Evening,Water
+1,24.94,83.61,Evening,Water
+84,31.51,48.79,Midday,No Water
+14,31.94,68.82,Morning,Water
+2,19.61,63.51,Morning,Water
+60,17.1,62.82,Morning,No Water
+59,27.07,45.06,Midday,Water
+57,26.84,97.87,Evening,No Water
+40,39.85,37.85,Midday,Water
+95,31.26,45.26,Evening,No Water
+89,35.99,89.38,Evening,No Water
+73,19.09,88.34,Midday,No Water
+44,20.37,54.71,Midday,No Water
+12,18.0,24.52,Midday,Water
+97,25.19,96.17,Midday,No Water
+75,18.12,23.38,Evening,No Water
+26,31.47,58.76,Morning,Water
+24,15.17,49.29,Evening,Water
+4,21.01,26.26,Midday,Water
+58,16.85,76.43,Morning,No Water
+35,17.61,98.81,Evening,No Water
+44,29.58,27.45,Morning,Water
+55,39.02,87.95,Midday,Water
+0,25.27,39.68,Midday,Water
+64,23.24,24.95,Morning,No Water
+34,23.94,47.94,Evening,Water
+16,38.13,79.57,Evening,Water
+76,18.42,54.65,Evening,No Water
+56,18.46,26.21,Evening,Water
+39,34.25,61.58,Midday,Water
+26,21.69,58.67,Evening,Water
+40,30.83,62.52,Midday,Water
+50,33.06,62.87,Midday,Water
+41,16.91,80.4,Evening,No Water
+86,34.46,42.75,Evening,No Water
+40,38.88,21.29,Midday,Water
+62,28.01,64.43,Midday,No Water
+77,24.54,95.27,Midday,No Water
+48,27.69,30.86,Morning,Water
+55,37.29,83.3,Midday,Water
+61,23.35,27.69,Morning,No Water
+51,37.31,67.04,Morning,Water
+82,24.82,24.04,Evening,No Water
+59,35.57,31.99,Morning,Water
+0,31.48,27.42,Midday,Water
+88,37.65,70.24,Evening,No Water
+92,15.5,35.97,Evening,No Water
+30,18.54,77.3,Morning,No Water
+18,17.66,91.01,Morning,Water
+54,37.67,57.39,Evening,Water
+17,16.93,94.74,Morning,Water
+78,36.26,55.7,Morning,No Water
+39,30.18,79.95,Evening,Water
+50,36.45,58.47,Evening,Water
+97,15.76,94.99,Morning,No Water
+50,23.03,73.14,Evening,No Water
+48,24.17,23.13,Midday,Water
+29,29.48,46.81,Midday,Water
+51,37.61,89.31,Morning,Water
+8,16.59,59.65,Evening,Water
+12,17.51,77.19,Morning,Water
+82,24.61,71.34,Midday,No Water
+78,18.79,70.7,Midday,No Water
+19,32.13,65.92,Midday,Water
+12,27.84,41.7,Morning,Water
+11,15.94,78.4,Midday,Water
+89,36.7,96.96,Evening,No Water
+14,27.43,58.52,Morning,Water
+96,24.93,84.21,Evening,No Water
+89,30.81,46.25,Midday,No Water
+88,26.22,28.16,Midday,No Water
+76,18.07,84.28,Morning,No Water
+5,15.11,60.62,Evening,Water
+49,28.13,72.76,Midday,No Water
+50,22.7,81.34,Morning,No Water
+21,38.8,43.77,Midday,Water
+1,27.78,83.96,Morning,Water
+48,24.96,63.58,Midday,No Water
+79,15.6,65.68,Midday,No Water
+25,19.87,96.63,Morning,Water
+47,34.69,69.6,Midday,Water
+57,27.18,85.98,Morning,No Water
+0,32.99,59.25,Midday,Water
+83,18.59,85.93,Evening,No Water
+65,18.2,71.72,Morning,No Water
+25,38.74,47.32,Morning,Water
+57,39.21,84.58,Morning,Water
+60,39.82,44.24,Morning,No Water
+56,23.13,76.59,Midday,No Water
+21,28.53,50.01,Morning,Water
+53,32.15,96.05,Morning,Water
+21,37.91,37.8,Midday,Water
+11,18.81,87.61,Morning,Water
+77,22.14,99.55,Midday,No Water
+73,19.79,26.62,Midday,No Water
+7,17.1,59.46,Midday,Water
+83,28.82,87.09,Midday,No Water
+25,33.93,20.94,Morning,Water
+44,35.9,77.71,Morning,Water
+3,31.55,23.77,Morning,Water
+87,38.6,83.89,Midday,No Water
+29,38.81,85.14,Morning,Water
+23,39.0,37.46,Evening,Water
+43,21.87,63.88,Midday,No Water
+62,27.6,46.49,Morning,No Water
+0,34.49,23.19,Morning,Water
+37,31.99,68.35,Evening,Water
+2,15.73,33.69,Evening,Water
+99,16.59,36.23,Morning,No Water
+3,26.55,43.79,Evening,Water
+76,34.15,23.16,Midday,No Water
+82,32.67,95.77,Midday,No Water
+58,33.87,88.36,Midday,Water
+98,16.41,47.63,Midday,No Water
+54,27.73,92.24,Morning,No Water
+12,21.67,69.57,Morning,Water
+65,17.35,87.39,Evening,No Water
+7,31.83,88.07,Morning,Water
+63,27.48,39.59,Midday,No Water
+58,34.74,44.03,Morning,Water
+92,25.63,44.66,Evening,No Water
+41,21.19,90.0,Midday,No Water
+14,15.26,64.92,Morning,Water
+33,23.71,70.05,Morning,No Water
+25,15.71,82.28,Evening,Water
+16,37.89,69.32,Morning,Water
+42,15.24,41.0,Evening,Water
+87,18.31,46.15,Morning,No Water
+21,33.0,68.68,Midday,Water
+46,28.95,83.09,Midday,No Water
+98,30.22,24.34,Evening,No Water
+49,32.53,52.97,Midday,Water
+79,27.27,49.62,Midday,No Water
+53,30.05,36.54,Midday,Water
+82,28.2,91.08,Evening,No Water
+74,37.22,69.35,Evening,No Water
+74,27.01,79.67,Midday,No Water
+9,18.7,31.53,Morning,Water
+34,36.91,50.95,Morning,Water
+18,27.45,50.33,Morning,Water
+16,39.61,86.37,Midday,Water
+44,19.41,57.08,Evening,No Water
+89,19.57,89.65,Morning,No Water
+61,33.77,60.96,Morning,No Water
+79,35.23,31.94,Midday,No Water
+36,20.19,43.78,Evening,Water
+23,19.01,57.51,Midday,Water
+46,33.33,62.14,Evening,Water
+73,32.58,28.09,Midday,No Water
+26,20.74,31.13,Evening,Water
+37,16.92,68.38,Morning,No Water
+15,28.13,47.0,Evening,Water
+24,39.9,80.6,Morning,Water
+98,17.44,91.84,Midday,No Water
+70,32.8,24.96,Morning,No Water
+19,25.48,66.04,Morning,Water
+21,29.18,95.2,Evening,Water
+94,34.97,26.03,Evening,No Water
+19,21.09,60.3,Midday,Water
+4,37.23,56.03,Morning,Water
+46,23.88,87.06,Evening,No Water
+97,37.63,74.13,Morning,No Water
+34,15.45,20.81,Midday,Water
+83,22.92,57.17,Midday,No Water
+21,23.24,98.02,Morning,Water
+5,21.81,51.59,Midday,Water
+5,31.62,30.64,Midday,Water
+69,34.84,96.57,Midday,No Water
+62,39.44,97.54,Midday,No Water
+77,18.56,71.12,Morning,No Water
+43,15.9,53.31,Morning,No Water
+12,25.83,23.12,Morning,Water
+20,29.55,30.63,Morning,Water
+26,21.2,86.8,Midday,Water
+48,27.37,98.11,Midday,No Water
+83,20.81,22.19,Morning,No Water
+46,15.58,48.97,Morning,Water
+79,19.1,62.26,Evening,No Water
+20,20.99,82.35,Midday,Water
+77,18.75,97.56,Evening,No Water
+62,20.13,64.75,Morning,No Water
+8,15.53,87.21,Midday,Water
+76,39.52,44.64,Evening,No Water
+95,29.0,69.62,Midday,No Water
+87,32.78,21.99,Evening,No Water
+75,30.13,78.17,Evening,No Water
+62,21.52,95.83,Evening,No Water
+71,24.02,82.11,Morning,No Water
+74,31.9,95.64,Midday,No Water
+19,16.89,54.74,Evening,Water
+4,25.22,28.5,Midday,Water
+21,38.61,91.03,Midday,Water
+35,23.94,37.49,Midday,Water
+56,27.22,77.94,Evening,No Water
+23,30.27,34.45,Morning,Water
+7,20.47,60.11,Evening,Water
+80,15.2,84.6,Midday,No Water
+96,36.08,45.29,Morning,No Water
+82,21.39,20.53,Evening,No Water
+43,31.73,25.78,Morning,Water
+72,33.38,72.97,Midday,No Water
+94,20.96,49.8,Morning,No Water
+94,23.41,36.16,Evening,No Water
+71,28.21,79.34,Morning,No Water
+26,35.35,84.72,Midday,Water
+35,37.38,50.13,Morning,Water
+85,29.46,88.68,Midday,No Water
+75,28.6,93.0,Morning,No Water
+68,28.75,98.27,Midday,No Water
+33,36.68,91.98,Midday,Water
+46,20.12,96.54,Evening,No Water
+15,25.23,80.32,Morning,Water
+27,31.0,56.25,Morning,Water
+64,34.13,36.46,Midday,No Water
+30,21.0,32.08,Evening,Water
+95,23.68,72.38,Midday,No Water
+10,24.75,70.07,Evening,Water
+19,22.19,56.45,Morning,Water
+62,25.02,73.9,Evening,No Water
+77,26.57,79.14,Morning,No Water
+62,33.04,48.02,Evening,No Water
+22,27.6,46.98,Evening,Water
+51,24.28,81.39,Midday,No Water
+82,16.12,34.93,Morning,No Water
+43,30.61,81.95,Midday,Water
+7,36.83,42.01,Midday,Water
+40,26.19,91.85,Morning,No Water
+79,19.37,36.44,Midday,No Water
+60,37.79,23.47,Midday,No Water
+30,28.44,52.66,Morning,No Water
+39,21.71,47.28,Morning,Water
+62,23.85,92.99,Midday,No Water
+70,18.64,78.61,Midday,No Water
+68,37.17,38.91,Midday,No Water
+50,23.76,77.13,Evening,No Water
+24,29.62,94.8,Midday,Water
+88,35.6,47.83,Evening,No Water
+91,27.03,96.19,Midday,No Water
+98,32.55,83.76,Midday,No Water
+46,36.23,27.99,Morning,Water
+44,33.88,33.57,Evening,Water
+37,27.02,66.2,Evening,No Water
+46,23.43,25.93,Midday,Water
+97,33.78,32.38,Evening,No Water
+52,25.07,76.96,Evening,No Water
+0,29.73,85.38,Evening,Water
+68,23.64,90.19,Morning,No Water
+50,25.14,34.34,Evening,Water
+0,17.99,24.99,Morning,Water
+33,24.81,28.13,Evening,Water
+58,15.17,50.02,Evening,No Water
+84,37.81,36.63,Midday,No Water
+100,25.89,70.8,Morning,No Water
+96,37.99,74.02,Midday,No Water
+73,34.57,57.06,Evening,No Water
+30,28.07,40.0,Midday,Water
+70,33.49,72.18,Evening,No Water
+46,18.04,45.13,Midday,Water
+79,15.88,79.34,Midday,No Water
+31,20.68,48.23,Evening,Water
+32,28.38,34.16,Midday,Water
+8,32.62,39.76,Midday,Water
+8,37.35,32.41,Midday,Water
+61,21.8,94.45,Morning,No Water
+9,32.21,58.54,Evening,Water
+79,17.73,22.85,Evening,No Water
+77,26.44,38.33,Midday,No Water
+73,32.05,38.91,Midday,No Water
+35,33.41,77.38,Midday,Water
+94,38.73,97.19,Midday,No Water
+36,30.91,92.48,Morning,Water
+13,23.74,87.98,Evening,Water
+5,29.97,91.66,Evening,Water
+62,29.9,21.24,Morning,No Water
+58,31.71,42.82,Morning,Water
+32,32.3,21.86,Morning,Water
+5,33.17,31.41,Evening,Water
+2,25.76,39.46,Evening,Water
+34,17.88,98.93,Midday,No Water
+36,28.1,69.12,Midday,No Water
+11,15.91,43.55,Evening,Water
+8,37.77,53.98,Morning,Water
+60,33.87,76.9,Midday,No Water
+34,34.79,23.02,Midday,Water
+47,15.67,41.02,Midday,Water
+19,33.02,84.1,Midday,Water
+6,31.3,51.78,Midday,Water
+69,27.68,58.0,Morning,No Water
+71,30.92,66.07,Morning,No Water
+80,15.62,97.85,Evening,No Water
+5,23.87,66.49,Midday,Water
+39,23.62,29.84,Midday,Water
+21,19.2,31.03,Morning,Water
+53,33.63,91.93,Morning,Water
+68,16.22,95.08,Midday,No Water
+78,36.6,93.21,Evening,No Water
+77,17.83,92.09,Midday,No Water
+82,31.47,79.41,Midday,No Water
+41,35.79,85.62,Midday,Water
+32,20.49,42.5,Midday,Water
+16,28.09,71.98,Midday,Water
+85,23.96,77.15,Midday,No Water
+54,34.84,84.22,Evening,Water
+15,34.32,94.37,Morning,Water
+51,27.86,64.47,Midday,No Water
+47,36.46,49.75,Midday,Water
+15,26.28,50.17,Midday,Water
+64,38.57,49.23,Midday,No Water
+0,23.57,82.4,Evening,Water
+91,28.25,96.97,Morning,No Water
+56,33.34,91.06,Midday,Water
+53,15.28,47.93,Evening,Water
+74,22.78,69.75,Evening,No Water
+4,35.38,34.58,Morning,Water
+16,23.21,62.0,Evening,Water
+44,19.01,27.85,Evening,Water
+94,23.05,39.43,Midday,No Water
+78,20.18,67.93,Morning,No Water
+90,32.35,53.92,Midday,No Water
+25,16.07,77.69,Evening,Water
+30,21.65,70.75,Morning,No Water
+56,21.91,55.3,Evening,No Water
+93,37.46,35.45,Midday,No Water
+41,20.56,94.18,Morning,No Water
+21,36.14,99.74,Midday,Water
+58,37.56,65.91,Midday,Water
+4,39.64,71.58,Morning,Water
+74,30.02,22.41,Midday,No Water
+34,20.5,78.63,Midday,No Water
+91,20.35,54.98,Morning,No Water
+37,39.81,79.95,Evening,Water
+99,34.01,88.86,Midday,No Water
+57,24.09,79.07,Evening,No Water
+53,19.64,20.94,Morning,Water
+87,32.72,96.96,Midday,No Water
+68,35.88,36.43,Morning,No Water
+3,36.72,39.79,Evening,Water
+60,21.46,76.97,Midday,No Water
+11,35.49,41.14,Midday,Water
+41,21.84,62.61,Morning,No Water
+46,27.24,63.51,Midday,No Water
+16,22.22,80.98,Midday,Water
+29,28.98,38.87,Midday,Water
+1,27.56,28.76,Evening,Water
+84,23.49,74.74,Morning,No Water
+53,23.12,71.19,Evening,No Water
+99,24.83,96.65,Morning,No Water
+55,21.53,97.84,Midday,No Water
+32,32.14,62.35,Morning,Water
+44,38.49,48.51,Morning,Water
+62,24.11,63.41,Morning,No Water
+52,18.26,58.5,Morning,No Water
+6,16.58,35.74,Morning,Water
+62,19.49,21.16,Evening,No Water
+89,28.34,48.55,Evening,No Water
+86,17.11,85.62,Evening,No Water
+36,29.44,60.24,Evening,No Water
+95,23.54,52.85,Evening,No Water
+93,27.15,55.99,Morning,No Water
+67,15.36,21.67,Morning,No Water
+39,33.14,20.67,Midday,Water
+53,35.67,60.04,Morning,Water
+96,17.82,55.15,Midday,No Water
+6,30.23,49.24,Morning,Water
+46,29.71,88.25,Midday,No Water
+27,17.02,79.54,Midday,Water
+39,27.94,57.8,Morning,No Water
+99,37.18,70.53,Morning,No Water
+33,37.21,64.7,Morning,Water
+91,33.91,97.89,Morning,No Water
+100,17.37,63.8,Midday,No Water
+100,35.62,52.32,Morning,No Water
+20,15.9,53.15,Evening,Water
+70,28.52,85.65,Morning,No Water
+41,30.8,58.76,Evening,Water
+73,19.95,66.96,Morning,No Water
+65,19.37,40.65,Evening,No Water
+42,25.28,91.2,Morning,No Water
+33,29.51,78.15,Midday,No Water
+39,21.08,37.81,Midday,Water
+24,38.46,41.34,Evening,Water
+72,35.75,52.86,Midday,No Water
+88,23.18,97.93,Evening,No Water
+60,34.65,35.19,Midday,No Water
+96,26.56,62.35,Morning,No Water
+77,19.52,22.6,Evening,No Water
+90,37.63,30.11,Midday,No Water
+99,36.28,77.58,Evening,No Water
+86,24.86,93.34,Midday,No Water
+86,28.27,47.29,Evening,No Water
+12,17.29,43.07,Midday,Water
+42,26.69,75.35,Morning,No Water
+6,22.38,74.58,Evening,Water
+37,27.76,28.71,Midday,Water
+28,15.26,23.7,Morning,Water
+33,37.06,75.18,Evening,Water
+8,21.96,23.25,Morning,Water
+26,20.06,31.57,Evening,Water
+81,28.66,24.74,Midday,No Water
+79,35.0,87.07,Morning,No Water
+45,30.89,97.65,Evening,Water
+34,21.29,58.15,Evening,No Water
+67,19.49,52.67,Morning,No Water
+28,27.71,57.14,Morning,Water
+89,23.48,59.51,Evening,No Water
+28,34.12,42.28,Midday,Water
+12,32.46,92.93,Morning,Water
+99,37.32,64.12,Midday,No Water
+12,19.75,73.6,Midday,Water
+55,15.12,80.82,Morning,No Water
+34,19.85,52.86,Morning,No Water
+4,25.11,43.16,Midday,Water
+42,39.56,33.4,Evening,Water
+3,32.67,43.48,Midday,Water
+52,15.36,45.84,Midday,Water
+47,17.7,27.83,Midday,Water
+77,33.74,40.78,Morning,No Water
+44,34.15,75.27,Evening,Water
+65,20.11,86.18,Midday,No Water
+1,18.89,98.82,Morning,Water
+98,32.33,33.32,Evening,No Water
+97,29.66,70.57,Morning,No Water
+9,21.65,37.98,Morning,Water
+3,15.18,34.84,Midday,Water
+72,29.21,66.38,Evening,No Water
+27,34.94,47.08,Evening,Water
+76,33.29,60.71,Evening,No Water
+32,19.11,56.45,Evening,No Water
+44,27.83,29.01,Evening,Water
+6,36.6,89.51,Evening,Water
+96,31.27,37.72,Morning,No Water
+6,39.68,45.21,Morning,Water
+11,33.32,62.74,Evening,Water
+48,39.42,54.14,Midday,Water
+64,31.31,83.38,Evening,No Water
+18,15.71,91.28,Morning,Water
+6,36.44,95.89,Morning,Water
+92,24.27,45.56,Midday,No Water
+23,29.75,42.72,Morning,Water
+98,20.65,51.94,Midday,No Water
+23,23.99,33.24,Midday,Water
+37,16.16,29.74,Midday,Water
+39,34.19,60.98,Morning,Water
+87,18.02,65.2,Evening,No Water
+44,39.35,35.17,Morning,Water
+97,18.25,95.85,Morning,No Water
+25,22.27,29.37,Evening,Water
+68,26.07,61.27,Evening,No Water
+36,16.91,44.8,Evening,Water
+34,35.81,97.47,Midday,Water
+51,19.23,97.57,Midday,No Water
+30,15.32,82.27,Evening,No Water
+9,28.27,78.47,Morning,Water
+18,28.78,97.31,Evening,Water
+80,34.13,95.53,Morning,No Water
+11,21.59,54.82,Midday,Water
+1,30.59,58.45,Morning,Water
+5,17.31,83.62,Midday,Water
+84,36.58,69.5,Evening,No Water
+9,30.72,30.97,Morning,Water
+15,34.14,77.33,Evening,Water
+60,30.11,42.72,Morning,No Water
+1,23.46,21.03,Midday,Water
+97,17.38,99.62,Evening,No Water
+12,26.76,61.86,Evening,Water
+100,28.52,24.99,Midday,No Water
+96,17.53,84.79,Morning,No Water
+29,19.45,36.22,Evening,Water
+22,27.3,48.47,Morning,Water
+100,32.23,98.54,Evening,No Water
+1,24.24,72.66,Morning,Water
+2,39.64,80.83,Midday,Water
+57,30.33,87.11,Morning,Water
+81,33.41,93.32,Evening,No Water
+86,28.75,28.54,Morning,No Water
+81,18.97,85.57,Midday,No Water
+54,25.99,96.38,Evening,No Water
+1,26.96,39.32,Morning,Water
+84,15.68,69.57,Morning,No Water
+38,37.62,76.53,Evening,Water
+11,38.12,98.01,Midday,Water
+94,25.22,94.22,Midday,No Water
+68,27.4,64.04,Midday,No Water
+46,22.51,83.36,Morning,No Water
+47,27.42,24.5,Midday,Water
+40,30.52,51.59,Evening,Water
+4,29.39,36.6,Morning,Water
+81,29.91,48.11,Midday,No Water
+87,20.29,22.82,Morning,No Water
+4,25.43,40.93,Evening,Water
+82,35.56,48.3,Evening,No Water
+89,17.73,58.09,Morning,No Water
+80,21.23,80.54,Midday,No Water
+89,36.43,68.71,Midday,No Water
+24,36.04,57.77,Morning,Water
+4,26.37,60.32,Evening,Water
+30,35.43,52.75,Morning,Water
+86,20.98,20.04,Midday,No Water
+89,31.0,97.1,Midday,No Water
+9,20.09,97.91,Evening,Water
+14,35.8,22.14,Morning,Water
+2,36.96,69.13,Midday,Water
+28,34.53,65.4,Evening,Water
+27,37.59,60.53,Morning,Water
+75,28.92,56.07,Evening,No Water
+96,29.36,61.92,Morning,No Water
+22,24.53,45.38,Evening,Water
+54,22.93,91.2,Evening,No Water
+29,36.5,26.3,Evening,Water
+57,36.17,72.2,Morning,Water
+21,18.72,27.15,Midday,Water
+13,29.59,64.16,Evening,Water
+67,20.59,49.35,Midday,No Water
+27,25.33,54.68,Morning,Water
+43,16.82,79.86,Midday,No Water
+26,22.02,53.81,Evening,Water
+45,22.83,67.07,Midday,No Water
+59,16.63,86.08,Midday,No Water
+67,37.06,37.96,Evening,No Water
+73,26.98,95.96,Midday,No Water
+96,18.67,47.86,Morning,No Water
+16,27.9,33.92,Evening,Water
+13,17.72,82.09,Midday,Water
+90,25.24,20.29,Morning,No Water
+71,22.92,43.06,Evening,No Water
+27,21.32,42.8,Midday,Water
+66,36.13,22.59,Midday,No Water
+74,29.27,67.64,Midday,No Water
+81,30.93,79.12,Midday,No Water
+57,23.17,83.67,Evening,No Water
+29,38.97,34.56,Evening,Water
+79,21.51,79.47,Evening,No Water
+51,38.13,49.2,Evening,Water
+46,32.94,76.85,Midday,Water
+46,27.39,24.56,Midday,Water
+7,31.18,91.25,Evening,Water
+59,18.46,92.95,Midday,No Water
+50,24.16,21.04,Midday,Water
+79,15.59,89.33,Morning,No Water
+41,23.35,76.11,Midday,No Water
+53,21.86,56.88,Evening,No Water
+45,17.27,76.07,Morning,No Water
+83,32.37,65.57,Evening,No Water
+11,37.79,72.7,Midday,Water
+44,19.96,59.15,Evening,No Water
+47,24.73,83.96,Morning,No Water
+47,19.64,26.98,Evening,Water
+10,33.38,50.74,Midday,Water
+33,24.66,24.37,Evening,Water
+94,33.14,31.56,Midday,No Water
+44,20.78,29.6,Morning,Water
+34,26.88,35.3,Morning,Water
+61,39.16,96.26,Midday,No Water
+2,23.65,92.27,Midday,Water
+84,22.5,36.7,Morning,No Water
+20,33.67,79.05,Midday,Water
+74,33.97,68.2,Midday,No Water
+80,37.2,36.54,Midday,No Water
+4,33.8,97.36,Midday,Water
+39,21.98,46.3,Morning,Water
+67,28.02,86.45,Midday,No Water
+83,17.47,31.77,Midday,No Water
+9,37.33,84.39,Morning,Water
+45,28.65,83.04,Morning,No Water
+14,33.73,92.04,Morning,Water
+31,38.51,78.84,Midday,Water
+30,32.69,44.22,Evening,Water
+5,23.23,66.5,Morning,Water
+76,28.15,59.21,Morning,No Water
+84,24.04,20.69,Midday,No Water
+55,37.11,45.67,Evening,Water
+55,26.65,41.99,Evening,Water
+1,31.7,93.19,Midday,Water
+26,19.06,64.66,Evening,Water
+79,19.79,79.6,Morning,No Water
+39,36.88,29.76,Midday,Water
+75,38.54,94.39,Morning,No Water
+35,33.38,97.1,Midday,Water
+15,26.19,31.67,Midday,Water
+5,29.31,64.74,Morning,Water
+13,23.68,85.22,Evening,Water
+31,22.42,78.39,Midday,No Water
+26,30.52,61.46,Midday,Water
+38,36.09,49.73,Morning,Water
+56,19.55,50.51,Morning,No Water
+87,20.46,88.68,Morning,No Water
+47,31.14,93.65,Midday,Water
+93,18.49,77.05,Evening,No Water
+66,29.78,35.69,Midday,No Water
+7,37.21,70.09,Evening,Water
+80,20.75,27.42,Evening,No Water
+14,21.06,80.6,Midday,Water
+91,32.06,32.78,Morning,No Water
+82,38.15,92.19,Midday,No Water
+85,34.45,76.23,Midday,No Water
+80,18.08,64.37,Evening,No Water
+7,23.45,90.64,Evening,Water
+93,29.18,97.57,Evening,No Water
+80,31.65,68.78,Evening,No Water
+13,25.37,25.85,Morning,Water
+73,21.97,28.83,Morning,No Water
+16,17.31,74.36,Evening,Water
+88,39.28,68.0,Morning,No Water
+80,35.88,96.55,Midday,No Water
+65,36.51,27.61,Morning,No Water
+99,16.2,92.22,Midday,No Water
+64,22.9,86.28,Midday,No Water
+69,30.41,53.57,Evening,No Water
+83,21.13,26.67,Evening,No Water
+43,17.83,34.48,Morning,Water
+98,39.55,76.4,Morning,No Water
+46,15.32,59.95,Midday,No Water
+37,15.39,33.77,Evening,Water
+52,30.53,72.45,Midday,Water
+5,15.07,74.42,Evening,Water
+17,23.22,93.22,Evening,Water
+23,37.51,59.72,Midday,Water
+63,29.48,34.05,Midday,No Water
+70,19.74,97.96,Evening,No Water
+31,20.58,85.78,Midday,No Water
+86,23.35,43.94,Morning,No Water
+49,22.18,77.53,Morning,No Water
+60,30.5,45.63,Midday,No Water
+89,27.75,60.01,Morning,No Water
+62,22.07,33.58,Morning,No Water
+15,29.74,30.13,Morning,Water
+61,33.36,84.18,Morning,No Water
+32,20.69,98.35,Midday,No Water
+85,16.94,61.3,Midday,No Water
+98,21.24,41.2,Morning,No Water
+35,20.07,98.1,Morning,No Water
+79,35.86,52.36,Evening,No Water
+16,29.17,63.36,Morning,Water
+42,28.4,38.86,Evening,Water
+28,17.39,21.43,Evening,Water
+53,37.98,81.05,Midday,Water
+94,39.26,63.23,Midday,No Water
+83,39.52,49.64,Morning,No Water
+8,31.41,93.84,Midday,Water
+66,32.41,50.78,Evening,No Water
+64,20.83,56.76,Evening,No Water
+44,26.87,55.45,Midday,No Water
+36,28.59,65.19,Evening,No Water
+13,28.48,62.32,Morning,Water
+72,33.36,95.75,Morning,No Water
+21,35.18,86.85,Evening,Water
+16,33.15,31.99,Evening,Water
+12,22.76,50.11,Morning,Water
+41,19.09,84.17,Evening,No Water
+63,38.86,76.42,Midday,No Water
+71,37.92,80.94,Evening,No Water
+93,17.07,79.93,Evening,No Water
+90,15.95,85.39,Evening,No Water
+25,38.33,40.19,Midday,Water
+47,30.59,80.61,Midday,Water
+39,36.11,53.51,Morning,Water
+29,22.54,21.44,Midday,Water
+51,23.02,20.95,Evening,Water
+5,27.72,96.46,Morning,Water
+85,24.51,56.92,Midday,No Water
+88,30.28,90.27,Evening,No Water
+14,30.33,85.59,Midday,Water
+44,31.2,49.02,Evening,Water
+13,30.67,51.95,Morning,Water
+4,31.79,97.62,Morning,Water
+63,38.82,92.51,Evening,No Water
+35,36.69,86.0,Morning,Water
+20,16.13,37.61,Morning,Water
+96,22.86,69.59,Evening,No Water
+80,25.83,58.91,Evening,No Water
+71,26.46,69.35,Morning,No Water
+35,35.88,51.22,Midday,Water
+90,15.06,93.44,Midday,No Water
+28,15.2,96.46,Midday,Water
+85,28.15,72.99,Evening,No Water
+31,20.39,88.34,Morning,No Water
+93,39.2,87.14,Midday,No Water
+9,35.68,50.04,Midday,Water
+51,39.49,74.14,Evening,Water
+35,32.23,69.47,Midday,Water
+79,23.16,46.55,Evening,No Water
+86,23.66,33.93,Morning,No Water
+14,15.7,72.12,Midday,Water
+27,16.25,59.7,Evening,Water
+0,33.94,74.46,Evening,Water
+97,18.71,94.91,Evening,No Water
+28,19.46,63.67,Evening,Water
+69,27.47,71.64,Midday,No Water
+54,16.48,45.45,Morning,Water
+5,15.93,24.4,Evening,Water
+76,27.48,28.16,Morning,No Water
+68,29.39,31.75,Evening,No Water
+88,18.5,57.16,Evening,No Water
+61,34.4,72.6,Morning,No Water
+90,37.69,95.16,Midday,No Water
+41,22.58,91.74,Morning,No Water
+1,26.59,60.67,Evening,Water
+52,23.9,26.73,Midday,Water
+8,16.62,62.59,Midday,Water
+40,35.2,28.55,Morning,Water
+38,39.79,50.95,Evening,Water
+28,20.46,97.16,Midday,Water
+47,29.66,56.67,Midday,No Water
+66,28.61,99.46,Midday,No Water
+81,28.21,96.52,Evening,No Water
+92,37.34,30.91,Evening,No Water
+96,23.73,53.79,Evening,No Water
+23,24.8,66.1,Midday,Water
+74,17.95,31.09,Midday,No Water
+6,17.5,33.14,Evening,Water
+95,35.52,45.12,Morning,No Water
+89,27.44,31.4,Midday,No Water
+3,31.63,85.97,Morning,Water
+63,17.94,43.54,Evening,No Water
+91,27.67,79.95,Morning,No Water
+56,33.5,32.34,Evening,Water
+39,35.49,62.57,Evening,Water
+5,22.5,86.0,Midday,Water
+17,36.93,75.37,Morning,Water
+36,16.17,34.13,Morning,Water
+74,36.06,44.98,Midday,No Water
+78,27.91,30.75,Midday,No Water
+59,18.2,97.23,Morning,No Water
+17,18.56,74.94,Evening,Water
+39,38.6,35.46,Midday,Water
+6,27.1,75.28,Midday,Water
+58,15.44,77.01,Evening,No Water
+51,23.67,27.03,Morning,Water
+47,22.55,46.91,Evening,Water
+33,21.19,80.74,Morning,No Water
+38,37.61,77.24,Midday,Water
+89,37.87,33.28,Evening,No Water
+60,16.11,49.33,Midday,No Water
+71,17.93,95.65,Evening,No Water
+9,35.0,27.44,Midday,Water
+84,33.59,41.75,Evening,No Water
+39,20.93,21.38,Evening,Water
+93,28.25,25.31,Evening,No Water
+18,16.21,84.11,Morning,Water
+9,35.38,76.43,Midday,Water
+81,36.51,44.03,Evening,No Water
+39,19.55,69.06,Morning,No Water
+41,26.62,92.78,Evening,No Water
+5,38.18,84.28,Morning,Water
+10,28.7,33.24,Midday,Water
+46,30.93,50.33,Midday,Water
+13,16.82,56.48,Midday,Water
+53,39.48,77.54,Morning,Water
+37,32.36,35.8,Morning,Water
+47,38.74,28.42,Morning,Water
+48,40.0,67.7,Morning,Water
+66,15.54,57.83,Midday,No Water
+55,25.47,30.51,Evening,Water
+40,26.18,29.38,Evening,Water
+8,30.76,87.2,Evening,Water
+25,26.32,94.31,Morning,Water
+81,30.37,36.79,Evening,No Water
+55,26.12,60.76,Morning,No Water
+14,25.72,78.45,Morning,Water
+42,32.23,38.53,Evening,Water
+88,21.39,27.47,Evening,No Water
+8,20.13,53.56,Midday,Water
+92,36.5,42.56,Morning,No Water
+100,34.32,40.16,Morning,No Water
+84,26.83,80.87,Midday,No Water
+6,19.55,93.3,Midday,Water
+84,19.95,71.87,Midday,No Water
+18,32.64,27.39,Morning,Water
+67,36.51,34.6,Morning,No Water
+83,32.49,26.1,Morning,No Water
+90,31.07,86.78,Evening,No Water
+39,25.34,82.65,Evening,No Water
+52,28.37,72.07,Morning,No Water
+76,26.82,86.39,Evening,No Water
+17,33.33,93.7,Midday,Water
+8,38.65,91.58,Morning,Water
+58,25.19,31.96,Evening,Water
+82,33.31,34.43,Morning,No Water
+89,28.17,63.58,Morning,No Water
+19,17.89,63.62,Morning,Water
+21,27.08,49.88,Evening,Water
+40,36.12,61.9,Evening,Water
+96,23.48,42.93,Morning,No Water
+94,19.06,89.3,Midday,No Water
+10,32.17,61.39,Evening,Water
+0,18.3,26.47,Midday,Water
+76,25.95,70.72,Evening,No Water
+59,21.74,75.1,Evening,No Water
+34,38.48,79.21,Morning,Water
+0,38.31,44.99,Evening,Water
+76,30.19,44.33,Midday,No Water
+94,19.2,88.72,Midday,No Water
+43,38.5,20.15,Morning,Water
+75,27.32,52.29,Morning,No Water
+83,39.49,48.75,Evening,No Water
+6,15.8,88.57,Midday,Water
+50,21.05,33.46,Midday,Water
+27,37.59,57.84,Evening,Water
+28,36.23,35.8,Morning,Water
+19,39.93,72.42,Midday,Water
+79,33.81,85.12,Morning,No Water
+100,29.26,97.12,Morning,No Water
+23,20.22,56.46,Morning,Water
+76,25.61,46.65,Evening,No Water
+53,32.8,87.22,Midday,Water
+7,32.46,24.45,Midday,Water
+33,15.61,75.45,Evening,No Water
+39,39.22,98.6,Evening,Water
+48,29.55,45.91,Evening,Water
+18,35.23,57.29,Morning,Water
+77,34.95,24.23,Morning,No Water
+46,28.12,95.33,Morning,No Water
+55,28.8,97.32,Evening,No Water
+91,28.98,89.09,Morning,No Water
+8,38.64,57.01,Morning,Water
+88,22.54,65.34,Evening,No Water
+4,39.43,56.11,Midday,Water
+85,23.05,34.12,Morning,No Water
+24,38.59,46.25,Midday,Water
+52,35.21,65.71,Morning,Water
+6,35.86,85.46,Midday,Water
+28,32.33,50.77,Morning,Water
+66,31.52,92.03,Evening,No Water
+9,16.28,45.56,Evening,Water
+55,30.81,27.49,Morning,Water
+100,16.23,30.15,Evening,No Water
+21,36.53,54.13,Midday,Water
+39,21.45,78.95,Evening,No Water
+42,33.01,58.51,Morning,Water
+16,18.8,95.73,Midday,Water
+43,30.3,73.33,Evening,Water
+67,20.04,66.06,Morning,No Water
+43,26.49,87.67,Midday,No Water
+61,36.96,96.62,Evening,No Water
+97,35.72,39.83,Midday,No Water
+99,38.81,43.78,Morning,No Water
+59,36.42,27.53,Morning,Water
+27,32.9,94.64,Evening,Water
+41,33.78,62.75,Midday,Water
+77,21.76,85.43,Evening,No Water
+23,17.44,99.81,Midday,Water
+78,16.43,43.66,Morning,No Water
+68,15.83,99.52,Morning,No Water
+8,17.68,77.2,Morning,Water
+27,28.09,62.43,Morning,Water
+62,37.55,21.19,Evening,No Water
+57,37.65,89.49,Evening,Water
+97,25.24,95.24,Midday,No Water
+77,39.6,86.21,Morning,No Water
+0,17.77,42.94,Morning,Water
+88,31.48,43.57,Evening,No Water
+76,34.47,89.76,Midday,No Water
+0,17.88,91.22,Morning,Water
+81,21.72,63.24,Evening,No Water
+30,17.91,48.68,Midday,Water
+77,26.75,93.02,Midday,No Water
+15,19.99,47.04,Morning,Water
+92,35.51,20.14,Evening,No Water
+99,31.42,40.76,Midday,No Water
+21,21.27,95.4,Evening,Water
+98,33.01,21.44,Evening,No Water
+50,37.34,53.66,Evening,Water
+22,27.88,22.82,Evening,Water
+18,27.49,38.68,Midday,Water
+8,24.12,81.54,Midday,Water
+86,16.89,69.4,Evening,No Water
+82,34.21,67.8,Morning,No Water
+63,15.87,98.03,Morning,No Water
+11,27.16,64.21,Morning,Water
+23,26.79,64.27,Evening,Water
+5,37.31,76.01,Evening,Water
+69,27.04,37.25,Midday,No Water
+18,28.87,60.88,Evening,Water
+70,18.58,64.34,Evening,No Water
+88,30.74,32.44,Evening,No Water
+58,27.83,38.08,Midday,Water
+28,33.25,79.41,Midday,Water
+63,28.49,58.84,Evening,No Water
+95,19.12,90.76,Evening,No Water
+68,36.45,99.63,Morning,No Water
+89,16.81,40.61,Evening,No Water
+24,29.92,89.24,Midday,Water
+49,23.83,94.7,Evening,No Water
+23,35.57,85.88,Morning,Water
+100,21.16,74.79,Morning,No Water
+57,27.54,77.38,Evening,No Water
+80,26.57,54.64,Morning,No Water
+56,29.19,82.3,Evening,No Water
+17,33.05,39.13,Morning,Water
+3,39.77,58.49,Midday,Water
+91,29.03,85.63,Midday,No Water
+39,25.95,53.77,Midday,No Water
+95,37.41,77.23,Morning,No Water
+70,39.65,58.75,Midday,No Water
+84,38.09,54.02,Midday,No Water
+78,25.08,91.91,Midday,No Water
+27,24.89,76.01,Evening,Water
+59,28.2,30.79,Midday,Water
+2,23.35,72.29,Evening,Water
+54,23.9,99.14,Evening,No Water
+29,15.77,32.74,Morning,Water
+15,34.36,33.62,Midday,Water
+73,17.32,42.67,Morning,No Water
+7,18.95,23.53,Morning,Water
+78,22.31,97.66,Morning,No Water
+43,39.58,51.57,Midday,Water
+40,24.27,93.92,Evening,No Water
+77,18.98,37.59,Evening,No Water
+1,37.99,88.34,Morning,Water
+59,35.44,52.62,Midday,Water
+15,16.21,85.06,Evening,Water
+80,31.36,48.73,Evening,No Water
+66,33.75,28.53,Morning,No Water
+59,17.11,49.96,Evening,Water
+8,31.11,81.72,Midday,Water
+2,20.29,90.29,Evening,Water
+40,31.07,97.91,Midday,Water
+12,29.08,83.28,Evening,Water
+55,34.47,72.69,Evening,Water
+42,16.45,44.47,Evening,Water
+10,27.52,54.32,Evening,Water
+56,17.72,93.54,Evening,No Water
+68,39.92,39.2,Evening,No Water
+7,16.16,97.33,Morning,Water
+57,33.18,61.64,Midday,Water
+78,35.27,79.54,Midday,No Water
+15,24.61,91.24,Midday,Water
+5,22.49,64.77,Midday,Water
+35,32.24,95.25,Midday,Water
+55,22.31,53.75,Evening,No Water
+23,26.96,27.11,Evening,Water
+2,37.82,20.07,Evening,Water
+84,22.76,96.67,Evening,No Water
+2,34.54,82.27,Evening,Water
+95,31.25,84.77,Midday,No Water
+58,23.83,72.51,Morning,No Water
+56,26.33,96.05,Evening,No Water
+14,36.99,98.19,Midday,Water
+34,17.16,55.97,Midday,No Water
+45,15.33,77.52,Evening,No Water
+65,39.33,35.86,Evening,No Water
+80,27.88,55.42,Morning,No Water
+39,28.21,74.61,Morning,No Water
+51,27.25,81.59,Evening,No Water
+68,33.5,67.62,Morning,No Water
+65,23.51,46.93,Midday,No Water
+56,29.7,22.62,Evening,Water
+38,31.87,90.88,Morning,Water
+96,24.03,90.61,Midday,No Water
+68,31.79,46.55,Midday,No Water
+43,38.8,74.61,Evening,Water
+79,15.46,91.5,Evening,No Water
+80,39.31,51.12,Midday,No Water
+71,39.76,60.64,Midday,No Water
+18,26.6,33.03,Midday,Water
+59,36.19,32.57,Morning,Water
+95,36.56,81.26,Midday,No Water
+5,24.98,69.61,Morning,Water
+98,15.65,50.15,Morning,No Water
+52,17.54,89.86,Morning,No Water
+42,23.87,42.77,Morning,Water
+89,39.46,99.32,Midday,No Water
+64,16.51,94.19,Evening,No Water
+45,23.08,48.63,Midday,Water
+44,16.69,60.86,Morning,No Water
+40,28.47,47.89,Evening,Water
+100,30.86,21.21,Evening,No Water
+61,33.42,82.35,Midday,No Water
+16,27.38,58.65,Midday,Water
+30,36.81,68.69,Evening,Water
+88,38.97,78.29,Evening,No Water
+0,23.96,50.66,Evening,Water
+11,15.95,23.51,Evening,Water
+87,23.15,72.41,Evening,No Water
+12,36.43,49.9,Evening,Water
+63,17.32,57.08,Midday,No Water
+93,24.4,59.26,Midday,No Water
+62,35.14,96.79,Evening,No Water
+30,32.91,95.23,Midday,Water
+1,32.89,42.52,Evening,Water
+36,24.74,88.29,Midday,No Water
+52,36.59,73.56,Midday,Water
+57,22.48,93.83,Midday,No Water
+15,35.97,54.92,Evening,Water
+39,19.47,67.68,Evening,No Water
+54,24.05,32.82,Midday,Water
+65,17.48,60.77,Morning,No Water
+26,38.01,96.12,Morning,Water
+42,18.1,24.37,Morning,Water
+78,28.75,63.59,Midday,No Water
+39,21.65,53.7,Midday,No Water
+43,33.81,86.63,Morning,Water
+58,29.94,62.89,Midday,No Water
+76,32.16,47.22,Morning,No Water
+93,22.86,98.13,Evening,No Water
+60,19.57,25.26,Midday,No Water
+7,37.77,33.59,Midday,Water
+89,28.79,72.67,Evening,No Water
+64,37.86,51.11,Morning,No Water
+92,28.8,93.8,Evening,No Water
+17,18.73,39.17,Morning,Water
+90,23.62,79.2,Morning,No Water
+50,35.66,68.66,Midday,Water
+49,22.61,21.49,Evening,Water
+28,32.34,55.12,Morning,Water
+20,25.33,42.39,Midday,Water
+5,17.9,74.26,Midday,Water
+57,19.89,84.3,Morning,No Water
+0,31.23,56.8,Evening,Water
+64,21.86,87.28,Evening,No Water
+100,21.9,93.87,Midday,No Water
+40,23.15,66.56,Evening,No Water
+9,34.08,47.61,Midday,Water
+26,39.01,88.52,Evening,Water
+94,32.32,35.94,Morning,No Water
+35,23.02,83.79,Midday,No Water
+19,20.98,47.11,Evening,Water
+46,20.88,78.52,Evening,No Water
+95,27.72,78.34,Morning,No Water
+77,37.61,25.21,Midday,No Water
+82,37.92,21.14,Morning,No Water
+27,36.64,37.83,Midday,Water
+80,16.97,40.75,Evening,No Water
+68,18.99,34.17,Midday,No Water
+73,22.47,71.83,Evening,No Water
+96,29.81,62.45,Morning,No Water
+16,27.57,72.47,Morning,Water
+33,27.14,37.63,Morning,Water
+88,16.7,45.59,Midday,No Water
+88,30.62,26.19,Midday,No Water
+56,36.19,77.63,Morning,Water
+60,28.33,22.32,Midday,No Water
+50,37.58,50.49,Evening,Water
+90,36.57,56.95,Morning,No Water
+38,25.14,37.8,Morning,Water
+87,37.57,89.8,Evening,No Water
+8,38.86,24.8,Morning,Water
+92,32.84,42.56,Midday,No Water
+65,20.28,68.98,Midday,No Water
+36,21.78,20.52,Midday,Water
+93,26.24,31.25,Morning,No Water
+63,37.28,65.58,Evening,No Water
+62,36.56,52.16,Morning,No Water
+38,31.53,71.05,Evening,Water
+3,18.39,29.13,Midday,Water
+73,35.41,35.66,Evening,No Water
+45,34.62,42.08,Midday,Water
+9,22.43,52.98,Morning,Water
+62,35.13,98.71,Morning,No Water
+14,15.57,91.98,Midday,Water
+66,34.3,40.97,Morning,No Water
+61,29.65,82.91,Morning,No Water
+70,34.11,93.11,Evening,No Water
+36,22.67,27.33,Morning,Water
+72,31.54,34.95,Midday,No Water
+72,21.28,98.8,Evening,No Water
+39,19.11,71.49,Midday,No Water
+60,33.04,57.69,Evening,No Water
+85,29.51,90.63,Morning,No Water
+19,31.26,83.8,Morning,Water
+12,36.54,72.68,Evening,Water
+34,35.15,38.03,Morning,Water
+79,36.42,87.14,Morning,No Water
+9,34.32,57.11,Evening,Water
+34,32.27,49.59,Midday,Water
+58,37.24,34.67,Evening,Water
+26,33.07,42.15,Morning,Water
+23,30.4,38.53,Morning,Water
+91,29.48,45.29,Evening,No Water
+2,16.95,47.12,Morning,Water
+51,35.6,21.68,Midday,Water
+76,19.97,21.37,Morning,No Water
+43,30.8,74.58,Morning,Water
+85,24.21,83.12,Midday,No Water
+19,32.1,90.54,Midday,Water
+47,21.6,30.37,Midday,Water
+15,20.99,22.22,Evening,Water
+52,32.89,69.44,Midday,Water
+61,33.01,40.94,Morning,No Water
+16,36.86,42.03,Morning,Water
+36,15.86,35.83,Evening,Water
+26,22.65,81.85,Evening,Water
+23,36.21,77.18,Morning,Water
+42,22.17,79.42,Evening,No Water
+80,15.34,96.6,Morning,No Water
+87,32.78,33.21,Midday,No Water
+48,21.72,67.63,Evening,No Water
+40,23.73,31.82,Evening,Water
+11,20.5,36.27,Midday,Water
+0,36.71,91.53,Evening,Water
+28,15.47,88.73,Midday,Water
+4,20.8,71.0,Evening,Water
+22,24.24,27.66,Evening,Water
+88,15.31,87.42,Midday,No Water
+58,17.88,51.84,Midday,No Water
+95,31.44,99.54,Midday,No Water
+27,29.8,77.51,Morning,Water
+78,26.31,66.7,Midday,No Water
+43,32.19,38.95,Morning,Water
+30,30.31,98.41,Morning,Water
+20,28.48,63.05,Midday,Water
+17,21.63,55.8,Midday,Water
+73,33.19,76.32,Morning,No Water
+4,20.88,32.42,Evening,Water
+75,29.84,45.14,Evening,No Water
+15,32.94,65.15,Morning,Water
+23,33.94,57.67,Evening,Water
+44,37.14,73.04,Evening,Water
+79,18.59,63.93,Morning,No Water
+65,35.45,73.4,Midday,No Water
+72,26.6,21.81,Morning,No Water
+39,22.99,73.51,Evening,No Water
+75,15.8,73.2,Morning,No Water
+88,33.69,49.59,Evening,No Water
+78,34.54,28.0,Midday,No Water
+85,33.64,39.52,Evening,No Water
+96,24.43,85.76,Morning,No Water
+81,34.72,57.71,Midday,No Water
+60,15.85,75.6,Midday,No Water
+97,28.32,55.17,Midday,No Water
+57,37.99,31.95,Midday,Water
+57,38.74,59.08,Evening,Water
+57,28.4,85.5,Evening,No Water
+53,24.85,23.37,Evening,Water
+14,15.05,27.86,Evening,Water
+57,19.76,30.95,Evening,Water
+49,36.38,89.44,Morning,Water
+59,36.59,63.54,Evening,Water
+40,19.52,87.08,Morning,No Water
+24,23.48,76.31,Midday,Water
+34,19.83,67.62,Midday,No Water
+95,38.84,29.32,Morning,No Water
+89,35.81,72.4,Morning,No Water
+67,27.19,78.43,Evening,No Water
+34,37.18,52.87,Midday,Water
+95,15.01,38.51,Morning,No Water
+9,21.89,48.51,Morning,Water
+59,18.39,58.41,Midday,No Water
+50,21.62,37.35,Midday,Water
+61,27.98,22.15,Evening,No Water
+17,28.15,20.7,Evening,Water
+64,35.21,46.55,Evening,No Water
+65,36.53,60.89,Evening,No Water
+85,28.15,68.5,Morning,No Water
+57,24.36,55.12,Morning,No Water
+60,38.04,23.45,Midday,No Water
+10,22.39,40.93,Midday,Water
+35,20.18,78.61,Evening,No Water
+3,23.24,22.71,Midday,Water
+12,30.67,52.81,Morning,Water
+92,31.3,68.66,Morning,No Water
+34,26.35,69.58,Morning,No Water
+94,21.31,96.37,Evening,No Water
+1,33.42,84.65,Morning,Water
+91,27.29,20.5,Midday,No Water
+17,39.2,52.53,Morning,Water
+3,21.94,22.86,Evening,Water
+16,36.03,93.56,Morning,Water
+69,37.76,52.69,Morning,No Water
+56,22.8,67.71,Morning,No Water
+79,27.66,54.94,Evening,No Water
+69,35.43,27.33,Morning,No Water
+31,25.92,31.45,Morning,Water
+30,30.49,44.7,Evening,Water
+35,25.44,70.7,Midday,No Water
+75,27.23,75.6,Evening,No Water
+21,23.25,56.91,Morning,Water
+53,19.18,45.12,Midday,Water
+16,27.95,72.58,Midday,Water
+98,18.73,80.66,Midday,No Water
+67,21.0,45.56,Morning,No Water
+55,28.33,86.73,Morning,No Water
+68,34.97,81.36,Evening,No Water
+46,31.15,24.07,Morning,Water
+60,29.32,53.96,Midday,No Water
+10,38.72,76.32,Evening,Water
+35,32.77,73.87,Evening,Water
+17,31.63,63.45,Evening,Water
+64,19.63,76.46,Morning,No Water
+68,23.95,38.65,Morning,No Water
+90,28.81,90.92,Morning,No Water
+73,39.82,33.63,Evening,No Water
+52,24.92,46.79,Midday,Water
+49,24.08,85.74,Evening,No Water
+64,35.78,69.7,Morning,No Water
+5,15.4,34.45,Evening,Water
+47,18.7,50.25,Evening,No Water
+49,31.25,59.49,Evening,Water
+42,22.73,62.96,Morning,No Water
+28,24.39,93.95,Midday,Water
+55,19.23,56.33,Midday,No Water
+1,25.59,22.52,Morning,Water
+57,20.56,26.23,Morning,Water
+94,15.36,69.57,Evening,No Water
+91,39.09,90.49,Morning,No Water
+13,38.69,75.71,Midday,Water
+70,17.57,48.34,Midday,No Water
+79,16.88,88.65,Morning,No Water
+18,29.05,98.38,Evening,Water
+11,21.62,92.56,Midday,Water
+89,22.91,74.98,Morning,No Water
+9,32.22,95.09,Evening,Water
+3,32.87,73.82,Evening,Water
+65,37.84,41.48,Midday,No Water
+55,38.54,44.17,Morning,Water
+6,32.29,45.9,Evening,Water
+2,23.31,94.9,Morning,Water
+6,22.67,65.05,Midday,Water
+11,36.49,65.52,Morning,Water
+27,19.33,28.38,Morning,Water
+84,37.18,26.73,Morning,No Water
+3,20.71,49.74,Midday,Water
+53,35.88,64.14,Midday,Water
+28,17.25,24.42,Evening,Water
+69,35.45,98.0,Evening,No Water
+87,30.57,25.43,Evening,No Water
+95,32.66,69.13,Evening,No Water
+29,36.59,67.95,Evening,Water
+68,35.44,81.98,Evening,No Water
+80,27.85,21.94,Midday,No Water
+40,27.92,38.13,Morning,Water
+82,31.74,70.86,Evening,No Water
+42,28.36,45.94,Morning,Water
+86,28.49,96.62,Morning,No Water
+34,21.51,20.46,Evening,Water
+79,16.73,59.11,Midday,No Water
+26,27.41,32.8,Morning,Water
+88,30.68,74.91,Midday,No Water
+35,20.21,71.4,Morning,No Water
+50,36.89,44.83,Evening,Water
+90,31.23,57.29,Evening,No Water
+76,39.86,38.48,Evening,No Water
+4,37.39,51.44,Evening,Water
+25,35.72,90.91,Morning,Water
+14,32.17,70.42,Evening,Water
+64,19.64,33.6,Midday,No Water
+96,22.28,48.81,Evening,No Water
+33,37.99,21.34,Evening,Water
+41,16.68,36.08,Morning,Water
+1,16.27,36.87,Evening,Water
+25,26.34,81.74,Midday,Water
+59,26.11,54.77,Evening,No Water
+83,39.76,94.22,Evening,No Water
+53,36.19,68.12,Evening,Water
+34,24.91,48.36,Midday,Water
+76,18.26,29.6,Evening,No Water
+38,25.74,98.86,Evening,No Water
+56,16.62,52.01,Morning,No Water
+26,33.22,25.56,Morning,Water
+25,33.71,65.47,Evening,Water
+6,25.58,41.76,Morning,Water
+39,16.5,50.15,Midday,No Water
+34,39.23,34.62,Midday,Water
+14,30.83,87.38,Morning,Water
+17,33.37,98.23,Evening,Water
+95,33.69,69.82,Evening,No Water
+87,29.17,47.43,Morning,No Water
+15,39.05,53.64,Midday,Water
+14,32.19,95.34,Morning,Water
+68,21.99,24.45,Evening,No Water
+27,21.63,73.54,Morning,Water
+12,17.47,40.03,Midday,Water
+10,33.71,67.2,Midday,Water
+86,31.63,91.01,Morning,No Water
+24,23.89,90.93,Midday,Water
+79,18.18,32.32,Midday,No Water
+86,38.49,34.02,Morning,No Water
+45,30.02,50.51,Evening,Water
+10,17.8,45.04,Evening,Water
+7,35.39,53.75,Morning,Water
+48,20.48,86.13,Midday,No Water
+79,36.43,63.53,Midday,No Water
+33,28.31,48.58,Midday,Water
+32,27.39,35.93,Evening,Water
+61,36.08,52.46,Midday,No Water
+36,29.25,69.03,Evening,No Water
+10,17.4,41.03,Morning,Water
+73,38.51,54.64,Midday,No Water
+31,28.45,25.38,Midday,Water
+66,38.96,35.98,Midday,No Water
+31,20.43,87.7,Evening,No Water
+15,17.54,25.51,Evening,Water
+65,16.79,82.01,Evening,No Water
+44,21.06,70.3,Morning,No Water
+31,16.76,46.41,Midday,Water
+83,24.48,21.22,Evening,No Water
+9,33.82,57.2,Morning,Water
+73,35.39,98.03,Midday,No Water
+68,39.34,84.22,Evening,No Water
+81,37.98,53.98,Midday,No Water
+77,21.68,88.0,Evening,No Water
+60,34.4,70.66,Evening,No Water
+45,35.72,51.26,Evening,Water
+4,28.62,86.4,Midday,Water
+2,32.6,65.99,Midday,Water
+42,22.87,89.8,Midday,No Water
+14,35.35,95.51,Midday,Water
+57,24.02,60.69,Evening,No Water
+0,26.64,67.98,Evening,Water
+28,20.13,30.51,Evening,Water
+2,25.82,51.54,Evening,Water
+35,34.02,40.26,Evening,Water
+67,36.73,53.6,Midday,No Water
+58,33.87,77.56,Evening,Water
+3,23.5,45.12,Morning,Water
+24,33.71,75.86,Midday,Water
+55,39.01,48.19,Morning,Water
+96,37.0,85.58,Midday,No Water
+19,39.65,56.85,Evening,Water
+62,22.43,43.07,Midday,No Water
+46,21.29,41.89,Midday,Water
+14,15.99,84.42,Evening,Water
+50,22.28,53.17,Morning,No Water
+96,21.68,80.37,Evening,No Water
+37,22.31,71.34,Evening,No Water
+41,22.34,38.58,Morning,Water
+68,33.05,94.25,Midday,No Water
+80,18.69,49.23,Evening,No Water
+91,31.56,34.38,Evening,No Water
+40,25.89,84.17,Morning,No Water
+25,20.79,41.3,Evening,Water
+30,31.38,35.47,Morning,Water
+12,36.99,77.65,Evening,Water
+7,37.5,85.92,Morning,Water
+81,34.43,92.61,Midday,No Water
+37,28.64,38.41,Midday,Water
+26,29.61,97.36,Evening,Water
+13,26.69,85.7,Midday,Water
+95,28.28,21.51,Evening,No Water
+64,23.63,56.96,Evening,No Water
+73,18.4,37.92,Evening,No Water
+96,21.56,85.23,Evening,No Water
+0,24.15,54.88,Midday,Water
+81,17.67,97.71,Morning,No Water
+15,17.51,40.13,Morning,Water
+38,37.34,97.21,Morning,Water
+3,33.7,55.44,Morning,Water
+60,24.5,90.55,Midday,No Water
+61,22.95,36.38,Morning,No Water
+22,31.25,39.62,Morning,Water
+42,21.96,26.44,Morning,Water
+51,29.07,34.93,Midday,Water
+91,15.23,92.4,Evening,No Water
+5,27.38,49.18,Evening,Water
+57,22.33,74.08,Midday,No Water
+70,37.31,46.24,Midday,No Water
+73,18.71,38.93,Midday,No Water
+42,39.73,22.12,Midday,Water
+80,17.65,38.03,Midday,No Water
+67,23.07,65.36,Evening,No Water
+71,16.46,58.21,Evening,No Water
+2,36.01,65.69,Evening,Water
+64,31.59,65.27,Evening,No Water
+68,15.95,86.38,Morning,No Water
+12,34.66,24.93,Morning,Water
+41,24.95,46.17,Midday,Water
+61,23.24,68.21,Morning,No Water
+85,16.22,88.86,Midday,No Water
+4,34.65,86.72,Midday,Water
+39,23.81,91.79,Midday,No Water
+46,37.87,40.48,Evening,Water
+12,23.59,35.93,Midday,Water
+56,32.81,59.37,Morning,Water
+81,33.49,44.1,Morning,No Water
+26,17.63,68.51,Midday,Water
+30,38.93,44.93,Evening,Water
+100,18.15,61.82,Evening,No Water
+95,36.8,82.58,Morning,No Water
+78,22.1,35.99,Evening,No Water
+1,19.83,72.34,Midday,Water
+22,26.7,23.45,Midday,Water
+45,35.69,96.9,Morning,Water
+98,35.54,53.85,Midday,No Water
+2,25.81,78.67,Midday,Water
+99,39.2,51.3,Morning,No Water
+32,36.33,53.86,Midday,Water
+42,25.08,40.86,Midday,Water
+60,29.65,42.67,Evening,No Water
+62,16.37,66.06,Evening,No Water
+43,22.25,65.06,Morning,No Water
+4,23.99,82.89,Morning,Water
+20,17.46,74.47,Midday,Water
+5,19.66,97.54,Morning,Water
+20,16.3,67.78,Morning,Water
+40,35.02,40.81,Morning,Water
+57,30.78,81.1,Morning,Water
+78,21.94,24.14,Morning,No Water
+99,35.87,38.88,Midday,No Water
+80,37.83,28.86,Midday,No Water
+0,29.76,53.76,Evening,Water
+64,24.77,33.43,Midday,No Water
+90,27.49,29.73,Evening,No Water
+49,31.08,65.24,Midday,Water
+15,35.18,87.25,Midday,Water
+66,37.74,92.98,Midday,No Water
+34,25.48,97.21,Evening,No Water
+8,37.61,85.89,Evening,Water
+16,36.27,90.93,Morning,Water
+93,15.67,35.39,Morning,No Water
+22,21.19,88.2,Morning,Water
+78,24.28,73.98,Morning,No Water
+47,26.03,27.41,Evening,Water
+56,35.56,87.38,Midday,Water
+19,29.65,82.99,Midday,Water
+40,21.35,78.76,Midday,No Water
+37,25.37,21.55,Midday,Water
+24,37.92,77.31,Morning,Water
+41,19.96,25.52,Midday,Water
+31,29.14,32.14,Midday,Water
+63,18.74,70.04,Evening,No Water
+45,28.81,22.62,Evening,Water
+47,29.42,68.01,Morning,No Water
+91,29.14,36.29,Morning,No Water
+41,34.46,34.07,Evening,Water
+63,35.98,29.96,Morning,No Water
+64,32.01,26.83,Midday,No Water
+10,26.95,55.52,Morning,Water
+84,22.27,23.62,Morning,No Water
+29,21.23,81.21,Morning,Water
+19,19.97,22.03,Evening,Water
+95,17.94,81.43,Midday,No Water
+89,24.6,63.69,Midday,No Water
+32,21.47,97.34,Midday,No Water
+16,27.6,41.2,Evening,Water
+89,38.03,84.45,Midday,No Water
+63,15.19,83.58,Evening,No Water
+30,23.08,39.5,Midday,Water
+86,30.74,59.45,Midday,No Water
+41,39.04,94.4,Morning,Water
+43,37.44,72.93,Midday,Water
+75,39.82,36.48,Midday,No Water
+27,23.48,28.16,Midday,Water
+72,26.55,77.76,Morning,No Water
+100,23.7,95.37,Evening,No Water
+22,39.71,52.67,Evening,Water
+97,27.49,65.32,Evening,No Water
+12,30.89,82.93,Evening,Water
+34,22.49,55.06,Evening,No Water
+28,32.17,60.25,Evening,Water
+63,30.57,79.5,Morning,No Water
+90,38.86,22.39,Morning,No Water
+70,21.77,52.59,Midday,No Water
+68,34.22,81.14,Evening,No Water
+72,17.7,28.39,Evening,No Water
+40,23.21,48.25,Evening,Water
+86,38.28,83.94,Evening,No Water
+47,32.53,79.51,Evening,Water
+10,25.87,27.35,Morning,Water
+46,35.3,44.74,Evening,Water
+20,36.57,59.76,Evening,Water
+28,23.22,25.89,Midday,Water
+39,34.82,27.88,Midday,Water
+22,19.3,40.57,Midday,Water
+52,30.83,80.1,Morning,Water
+88,28.6,31.08,Morning,No Water
+90,27.35,71.46,Morning,No Water
+37,32.91,37.43,Morning,Water
+18,16.54,46.26,Midday,Water
+52,16.07,91.21,Midday,No Water
+94,15.85,54.87,Morning,No Water
+27,20.56,24.59,Morning,Water
+31,34.48,24.63,Morning,Water
+52,19.61,73.74,Morning,No Water
+16,28.83,24.24,Morning,Water
+36,30.92,77.52,Morning,Water
+72,39.29,75.04,Evening,No Water
+48,28.9,80.83,Morning,No Water
+65,21.66,30.47,Midday,No Water
+53,29.57,78.25,Evening,No Water
+97,24.91,50.95,Morning,No Water
+11,23.59,95.04,Midday,Water
+52,18.05,78.6,Midday,No Water
+49,30.97,89.95,Evening,Water
+28,20.38,65.67,Morning,Water
+15,28.99,58.67,Evening,Water
+79,30.0,21.96,Morning,No Water
+9,26.82,53.32,Evening,Water
+92,22.21,83.45,Morning,No Water
+6,26.21,56.22,Morning,Water
+57,18.33,99.98,Midday,No Water
+34,31.8,54.87,Morning,Water
+13,17.7,49.74,Midday,Water
+99,38.65,45.06,Morning,No Water
+24,27.09,20.23,Morning,Water
+76,20.46,25.05,Midday,No Water
+76,38.69,81.51,Morning,No Water
+52,21.82,70.07,Evening,No Water
+76,28.29,61.19,Morning,No Water
+9,29.9,58.51,Morning,Water
+65,27.22,96.72,Midday,No Water
+72,27.87,53.61,Evening,No Water
+17,31.63,68.8,Morning,Water
+32,17.87,46.44,Evening,Water
+26,30.45,29.48,Evening,Water
+61,29.72,40.73,Evening,No Water
+49,38.78,93.64,Evening,Water
+88,15.23,47.58,Morning,No Water
+76,30.96,79.62,Midday,No Water
+42,23.81,70.2,Evening,No Water
+12,39.98,78.98,Morning,Water
+31,21.62,23.81,Midday,Water
+14,19.71,55.09,Morning,Water
+24,38.53,70.01,Evening,Water
+4,31.68,72.03,Morning,Water
+54,28.25,81.6,Morning,No Water
+45,38.32,69.13,Midday,Water
+46,39.94,98.39,Morning,Water
+36,39.33,65.17,Midday,Water
+41,15.2,92.19,Evening,No Water
+39,36.59,77.81,Evening,Water
+39,31.58,79.74,Midday,Water
+12,18.97,93.01,Evening,Water
+96,36.68,91.91,Morning,No Water
+57,18.53,84.0,Midday,No Water
+48,37.03,51.69,Midday,Water
+21,20.73,40.88,Evening,Water
+67,38.44,57.77,Midday,No Water
+84,30.01,56.09,Midday,No Water
+12,21.43,97.87,Evening,Water
+3,15.44,32.01,Evening,Water
+31,24.43,98.15,Evening,No Water
+17,17.99,28.83,Midday,Water
+90,25.97,64.72,Evening,No Water
+1,20.3,40.95,Midday,Water
+7,23.97,99.31,Morning,Water
+29,17.25,43.82,Evening,Water
+97,16.41,30.31,Midday,No Water
+93,33.91,70.21,Midday,No Water
+34,37.09,40.99,Midday,Water
+69,15.15,85.91,Midday,No Water
+81,29.42,33.61,Morning,No Water
+84,20.43,45.33,Evening,No Water
+74,19.09,81.25,Evening,No Water
+11,35.37,78.42,Evening,Water
+98,38.07,45.68,Evening,No Water
+44,26.0,81.2,Midday,No Water
+75,34.76,90.09,Morning,No Water
+86,27.21,79.54,Evening,No Water
+69,38.51,81.54,Midday,No Water
+98,20.0,55.64,Midday,No Water
+74,26.86,64.9,Evening,No Water
+76,15.09,23.42,Evening,No Water
+17,24.58,29.06,Morning,Water
+17,17.64,46.25,Midday,Water
+15,25.35,76.25,Morning,Water
+65,24.29,73.02,Midday,No Water
+69,22.76,55.71,Evening,No Water
+50,28.55,72.06,Morning,No Water
+62,26.34,33.71,Morning,No Water
+44,25.45,80.82,Evening,No Water
+24,16.26,69.85,Midday,Water
+27,18.9,87.93,Midday,Water
+24,32.79,59.75,Midday,Water
+88,23.26,45.4,Evening,No Water
+90,30.98,66.35,Evening,No Water
+32,19.09,67.09,Midday,No Water
+62,15.26,86.76,Morning,No Water
+70,27.01,33.32,Midday,No Water
+48,21.48,78.69,Morning,No Water
+58,18.64,71.88,Midday,No Water
+92,28.96,36.61,Evening,No Water
+7,33.44,46.38,Evening,Water
+19,33.54,37.87,Evening,Water
+26,31.75,57.58,Morning,Water
+70,18.58,79.77,Midday,No Water
+29,22.43,82.16,Morning,Water
+55,36.52,79.19,Midday,Water
+30,33.23,66.3,Evening,Water
+45,38.02,87.13,Midday,Water
+38,28.64,54.7,Evening,No Water
+17,17.52,51.81,Midday,Water
+100,35.42,42.1,Midday,No Water
+57,33.39,72.69,Evening,Water
+16,15.76,98.76,Midday,Water
+18,38.33,69.82,Midday,Water
+31,36.35,83.61,Morning,Water
+31,34.04,65.03,Midday,Water
+17,29.72,50.0,Evening,Water
+65,20.49,21.75,Morning,No Water
+52,16.95,59.0,Morning,No Water
+81,28.55,29.12,Morning,No Water
+52,17.14,58.13,Midday,No Water
+51,36.19,95.15,Midday,Water
+78,34.47,54.23,Morning,No Water
+87,30.92,71.07,Morning,No Water
+48,23.96,45.94,Morning,Water
+60,34.45,46.45,Midday,No Water
+71,29.15,70.44,Midday,No Water
+44,26.98,39.29,Morning,Water
+74,22.35,78.83,Evening,No Water
+59,28.67,94.97,Midday,No Water
+1,20.43,73.36,Evening,Water
+49,35.83,64.89,Midday,Water
+20,34.12,44.3,Evening,Water
+55,37.11,56.85,Morning,Water
+99,26.69,46.61,Evening,No Water
+1,17.25,31.01,Morning,Water
+33,21.84,54.31,Midday,No Water
+59,34.34,20.68,Midday,Water
+90,15.5,53.94,Midday,No Water
+16,29.44,35.1,Evening,Water
+70,27.81,37.04,Midday,No Water
+45,24.16,21.51,Morning,Water
+21,28.86,86.11,Morning,Water
+50,33.78,89.23,Evening,Water
+73,37.65,22.1,Midday,No Water
+47,22.81,79.66,Morning,No Water
+17,18.0,59.58,Midday,Water
+42,22.08,41.07,Midday,Water
+17,28.13,42.32,Evening,Water
+78,29.29,62.11,Evening,No Water
+80,35.11,94.98,Midday,No Water
+14,33.85,26.78,Evening,Water
+63,28.8,78.58,Morning,No Water
+71,28.97,38.75,Morning,No Water
+53,18.06,38.18,Morning,Water
+47,15.8,91.9,Evening,No Water
+76,25.99,96.5,Morning,No Water
+87,36.0,65.43,Evening,No Water
+15,15.39,50.43,Morning,Water
+66,25.7,97.56,Morning,No Water
+31,18.59,90.57,Evening,No Water
+21,23.08,89.91,Morning,Water
+51,26.56,85.3,Midday,No Water
+62,30.79,23.13,Morning,No Water
+81,34.92,43.2,Evening,No Water
+51,25.03,84.71,Morning,No Water
+42,37.62,68.58,Midday,Water
+8,29.54,97.26,Morning,Water
+54,37.63,85.81,Morning,Water
+52,23.78,69.47,Morning,No Water
+86,29.27,80.31,Evening,No Water
+11,18.51,48.02,Morning,Water
+44,32.82,70.82,Midday,Water
+35,21.42,85.57,Morning,No Water
+53,16.44,75.22,Midday,No Water
+21,38.62,22.47,Morning,Water
+60,24.57,25.06,Evening,No Water
+9,35.52,38.94,Morning,Water
+25,15.68,68.26,Evening,Water
+72,26.87,33.69,Midday,No Water
+23,22.81,76.74,Morning,Water
+26,21.11,52.02,Morning,Water
+7,39.55,20.34,Midday,Water
+74,31.39,57.71,Morning,No Water
+35,32.11,21.72,Evening,Water
+19,19.51,44.65,Midday,Water
+5,31.74,65.14,Morning,Water
+87,31.32,70.95,Midday,No Water
+70,33.97,54.6,Evening,No Water
+34,37.28,46.01,Midday,Water
+92,22.75,39.94,Evening,No Water
+20,24.72,77.89,Morning,Water
+89,26.31,90.81,Morning,No Water
+91,33.59,43.21,Morning,No Water
+61,18.07,44.02,Evening,No Water
+30,17.64,45.12,Evening,Water
+95,17.74,59.92,Morning,No Water
+8,23.67,93.13,Evening,Water
+43,18.39,26.39,Midday,Water
+43,36.55,81.99,Morning,Water
+38,35.38,50.59,Evening,Water
+20,23.17,75.6,Midday,Water
+34,18.57,65.02,Midday,No Water
+10,29.26,36.2,Evening,Water
+100,23.93,31.83,Midday,No Water
+38,26.41,20.17,Midday,Water
+40,16.7,56.92,Evening,No Water
+79,36.73,73.94,Midday,No Water
+7,17.67,75.09,Morning,Water
+91,23.41,62.42,Evening,No Water
+10,36.3,36.86,Evening,Water
+100,17.8,44.66,Midday,No Water
+68,33.61,42.44,Midday,No Water
+52,33.34,62.24,Morning,Water
+29,29.39,93.27,Morning,Water
+11,37.36,52.75,Evening,Water
+73,17.41,50.95,Midday,No Water
+66,15.6,91.03,Evening,No Water
+15,28.05,45.27,Midday,Water
+8,36.17,72.85,Midday,Water
+27,29.19,40.57,Midday,Water
+65,18.68,74.57,Midday,No Water
+3,26.52,68.69,Midday,Water
+8,24.07,69.09,Evening,Water
+100,35.2,80.55,Evening,No Water
+90,19.59,34.9,Midday,No Water
+8,30.07,53.45,Midday,Water
+10,27.2,47.75,Midday,Water
+54,36.51,31.69,Midday,Water
+39,36.29,66.56,Evening,Water
+82,27.36,33.43,Midday,No Water
+9,17.78,31.11,Morning,Water
+12,15.11,58.54,Evening,Water
+84,34.71,41.97,Evening,No Water
+4,27.71,55.1,Morning,Water
+22,38.04,48.31,Evening,Water
+33,29.62,93.9,Evening,No Water
+28,33.4,85.24,Morning,Water
+37,25.92,22.11,Evening,Water
+76,37.0,77.67,Midday,No Water
+99,24.63,40.34,Morning,No Water
+9,31.52,73.59,Evening,Water
+72,27.47,84.33,Morning,No Water
+1,23.37,63.71,Midday,Water
+17,34.52,64.55,Morning,Water
+49,35.56,62.28,Midday,Water
+73,20.62,30.57,Evening,No Water
+42,35.09,57.49,Evening,Water
+41,23.22,68.93,Midday,No Water
+60,20.28,38.42,Morning,No Water
+74,24.85,75.1,Morning,No Water
+63,24.03,34.25,Midday,No Water
+92,32.67,91.5,Evening,No Water
+26,19.39,43.56,Morning,Water
+32,27.41,69.06,Evening,No Water
+76,23.4,84.51,Evening,No Water
+27,23.89,49.88,Evening,Water
+39,29.42,23.86,Morning,Water
+89,15.4,97.34,Evening,No Water
+27,27.6,33.9,Evening,Water
+56,34.43,86.08,Morning,Water
+74,16.96,70.08,Midday,No Water
+37,36.45,62.56,Evening,Water
+6,20.81,49.81,Evening,Water
+55,21.75,84.8,Evening,No Water
+94,30.65,62.59,Midday,No Water
+23,32.78,73.11,Morning,Water
+85,34.93,75.06,Evening,No Water
+45,18.52,33.29,Morning,Water
+46,18.02,83.2,Midday,No Water
+91,26.08,59.94,Evening,No Water
+30,25.88,25.91,Morning,Water
+77,20.53,78.44,Evening,No Water
+43,33.46,78.86,Morning,Water
+85,35.69,54.6,Evening,No Water
+27,30.4,22.91,Midday,Water
+28,35.14,88.81,Midday,Water
+84,24.59,97.82,Evening,No Water
+63,28.35,43.27,Midday,No Water
+91,29.98,90.28,Midday,No Water
+22,29.04,47.43,Midday,Water
+30,23.04,73.78,Midday,No Water
+59,21.14,39.24,Evening,Water
+33,32.94,61.87,Evening,Water
+79,22.95,66.99,Midday,No Water
+62,38.23,63.4,Evening,No Water
+44,37.41,54.27,Evening,Water
+10,19.6,49.45,Morning,Water
+94,24.67,55.58,Midday,No Water
+34,25.73,24.57,Morning,Water
+51,35.5,90.62,Evening,Water
+19,23.72,71.95,Midday,Water
+40,16.42,42.95,Evening,Water
+56,18.29,26.88,Evening,Water
+71,26.46,46.13,Midday,No Water
+96,39.07,92.29,Midday,No Water
+16,25.72,65.43,Morning,Water
+67,27.34,78.71,Evening,No Water
+28,19.2,88.94,Evening,Water
+5,29.75,47.68,Midday,Water
+87,25.77,67.9,Morning,No Water
+31,26.32,62.23,Evening,No Water
+53,26.54,57.41,Evening,No Water
+78,23.63,62.31,Midday,No Water
+78,25.65,61.44,Evening,No Water
+54,23.1,24.11,Evening,Water
+85,39.1,37.45,Evening,No Water
+49,32.82,60.99,Evening,Water
+72,25.57,55.7,Evening,No Water
+27,38.44,81.4,Morning,Water
+59,19.14,58.96,Morning,No Water
+52,18.06,40.87,Morning,Water
+73,30.8,57.19,Morning,No Water
+21,30.8,96.91,Midday,Water
+84,19.69,40.47,Midday,No Water
+41,28.01,49.77,Midday,Water
+25,18.53,80.42,Midday,Water
+53,35.99,71.83,Midday,Water
+96,31.34,62.17,Midday,No Water
+32,18.58,46.91,Morning,Water
+59,16.89,80.25,Morning,No Water
+91,17.16,62.01,Midday,No Water
+85,20.09,87.51,Midday,No Water
+0,31.13,50.54,Evening,Water
+46,33.9,23.51,Morning,Water
+48,19.29,82.85,Morning,No Water
+55,36.53,55.84,Morning,Water
+48,39.31,86.94,Evening,Water
+0,16.75,75.14,Midday,Water
+94,26.1,60.6,Evening,No Water
+16,29.87,54.8,Morning,Water
+91,22.9,71.0,Evening,No Water
+78,36.51,47.18,Evening,No Water
+64,34.76,81.93,Midday,No Water
+19,31.3,66.78,Morning,Water
+7,36.84,66.62,Midday,Water
+29,26.98,27.79,Midday,Water
+59,28.23,21.07,Midday,Water
+72,34.92,41.05,Midday,No Water
+28,17.96,93.53,Midday,Water
+10,24.74,31.81,Morning,Water
+96,19.18,84.84,Morning,No Water
+27,15.3,69.17,Midday,Water
+53,36.36,25.05,Midday,Water
+9,16.69,54.48,Morning,Water
+91,33.06,25.93,Morning,No Water
+45,16.61,67.76,Evening,No Water
+45,36.48,40.66,Evening,Water
+63,20.01,49.02,Evening,No Water
+12,26.22,84.39,Midday,Water
+21,16.39,25.34,Evening,Water
+24,38.95,38.34,Evening,Water
+14,19.99,38.52,Midday,Water
+61,28.14,40.27,Midday,No Water
+71,34.79,53.32,Midday,No Water
+15,35.19,47.5,Morning,Water
+60,27.23,93.8,Evening,No Water
+58,36.69,63.16,Midday,Water
+29,31.46,23.33,Morning,Water
+99,37.65,22.87,Morning,No Water
+83,32.14,84.54,Evening,No Water
+17,32.22,49.94,Midday,Water
+39,18.49,40.48,Morning,Water
+88,20.37,29.03,Midday,No Water
+84,32.14,59.08,Evening,No Water
+84,38.87,21.2,Evening,No Water
+7,26.2,33.43,Midday,Water
+14,34.24,32.06,Evening,Water
+10,25.9,54.18,Midday,Water
+75,37.12,30.45,Midday,No Water
+42,31.74,26.53,Morning,Water
+99,35.97,97.78,Morning,No Water
+74,15.0,58.26,Morning,No Water
+98,18.75,73.17,Midday,No Water
+16,36.16,42.88,Morning,Water
+89,22.32,78.21,Morning,No Water
+87,35.34,72.42,Evening,No Water
+92,33.93,41.33,Midday,No Water
+14,16.71,90.21,Evening,Water
+53,35.83,28.22,Midday,Water
+34,15.74,43.2,Evening,Water
+14,26.15,68.69,Morning,Water
+23,20.45,25.09,Midday,Water
+8,16.65,85.19,Midday,Water
+50,16.43,58.18,Midday,No Water
+51,35.96,69.74,Evening,Water
+9,37.66,94.53,Midday,Water
+22,16.35,56.67,Evening,Water
+59,37.83,88.41,Midday,Water
+30,35.67,72.57,Morning,Water
+79,26.38,61.65,Morning,No Water
+73,19.14,27.37,Evening,No Water
+68,23.0,58.32,Midday,No Water
+88,16.59,49.87,Evening,No Water
+63,23.11,94.15,Evening,No Water
+35,15.4,59.87,Evening,No Water
+13,36.72,77.58,Evening,Water
+82,34.06,74.69,Midday,No Water
+54,26.97,42.17,Morning,Water
+99,37.79,51.67,Evening,No Water
+37,38.56,42.24,Evening,Water
+31,20.6,52.88,Morning,No Water
+60,31.64,97.66,Evening,No Water
+29,20.79,96.12,Midday,Water
+36,30.14,88.37,Morning,Water
+39,30.89,86.51,Midday,Water
+36,27.67,63.97,Evening,No Water
+30,30.0,84.34,Midday,Water
+71,35.67,61.09,Morning,No Water
+86,18.42,66.81,Midday,No Water
+11,39.51,57.64,Morning,Water
+35,18.4,98.88,Midday,No Water
+37,17.59,25.98,Evening,Water
+37,37.98,73.04,Evening,Water
+2,30.1,91.42,Evening,Water
+81,39.94,96.29,Morning,No Water
+74,21.92,69.18,Midday,No Water
+15,21.17,48.68,Morning,Water
+86,36.07,47.13,Midday,No Water
+49,26.42,35.6,Evening,Water
+18,39.5,96.28,Evening,Water
+17,20.76,42.84,Morning,Water
+38,34.85,37.84,Morning,Water
+43,24.99,51.87,Evening,No Water
+95,22.45,56.94,Morning,No Water
+75,20.3,23.85,Midday,No Water
+68,37.56,45.33,Midday,No Water
+15,17.47,67.64,Morning,Water
+90,36.17,61.3,Morning,No Water
+87,28.21,49.18,Midday,No Water
+80,29.9,28.07,Midday,No Water
+16,24.59,64.57,Evening,Water
+50,28.16,74.14,Midday,No Water
+79,26.65,37.48,Evening,No Water
+67,29.15,64.11,Midday,No Water
+91,35.08,92.47,Morning,No Water
+25,36.88,54.45,Midday,Water
+37,23.38,52.23,Midday,No Water
+34,34.98,41.22,Morning,Water
+10,22.24,35.89,Evening,Water
+61,23.19,72.56,Morning,No Water
+60,19.39,83.71,Morning,No Water
+32,16.68,82.96,Morning,No Water
+47,22.15,51.58,Midday,No Water
+34,27.37,20.89,Evening,Water
+51,34.73,35.6,Evening,Water
+90,26.19,25.78,Evening,No Water
+50,38.75,32.01,Midday,Water
+7,37.25,73.76,Morning,Water
+78,27.74,86.94,Morning,No Water
+20,23.24,41.57,Evening,Water
+1,31.13,32.98,Midday,Water
+1,39.33,70.99,Morning,Water
+34,29.04,59.01,Morning,No Water
+56,37.62,51.85,Midday,Water
+25,26.56,95.79,Evening,Water
+64,36.03,72.89,Midday,No Water
+61,34.37,53.22,Morning,No Water
+95,29.47,22.03,Morning,No Water
+31,38.96,39.07,Evening,Water
+88,28.49,31.87,Evening,No Water
+19,27.92,81.67,Evening,Water
+62,17.15,79.45,Morning,No Water
+66,34.68,53.72,Evening,No Water
+88,39.39,91.85,Evening,No Water
+70,35.35,23.07,Morning,No Water
+21,19.69,46.95,Morning,Water
+49,39.39,20.25,Evening,Water
+43,23.79,35.27,Midday,Water
+85,30.23,76.91,Evening,No Water
+50,33.8,70.46,Midday,Water
+14,38.79,80.98,Midday,Water
+91,19.08,52.47,Evening,No Water
+35,22.04,36.19,Midday,Water
+32,29.12,74.12,Midday,No Water
+68,39.9,43.73,Evening,No Water
+42,30.06,89.63,Morning,Water
+90,35.15,69.4,Midday,No Water
+67,16.65,77.33,Midday,No Water
+16,39.6,28.53,Morning,Water
