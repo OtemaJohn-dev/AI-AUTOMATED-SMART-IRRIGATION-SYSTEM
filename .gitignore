@@ -18,3 +18,4 @@ assistant_decisions.jsonl
 
 # Streamlit secrets
 .streamlit/secrets.toml
+TomatoDataset/
